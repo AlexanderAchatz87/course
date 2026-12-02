@@ -1,0 +1,550 @@
+{
+  "id": "l01",
+  "nummer": 1,
+  "titel": "Auf dem Forum Romanum",
+  "untertitel": "Nominativ der a- und o-Deklination · 3. Person Präsens · esse",
+  "einstieg": {
+    "titel": "Rom – vom Dorf am Tiber zur Hauptstadt eines Weltreichs",
+    "abschnitte": [
+      {
+        "ueberschrift": "Eine Stadt mit einer Sage",
+        "text": "Der Sage nach gründete **Romulus** die Stadt Rom im Jahr **753 v. Chr.** – Generationen von Schülern haben sich das mit dem Spruch „Sieben-fünf-drei, Rom kroch aus dem Ei“ gemerkt. Romulus und sein Zwillingsbruder Remus sollen als Säuglinge ausgesetzt und von einer Wölfin gesäugt worden sein. Später gerieten die Brüder in Streit, und Romulus tötete Remus. Die Stadt trägt seinen Namen: *Roma*.\n\nDie Archäologie erzählt eine nüchternere Geschichte: Auf den Hügeln am Tiber lebten schon lange vor 753 v. Chr. Menschen in einfachen Hütten. Aus mehreren kleinen Siedlungen wuchs nach und nach eine Stadt zusammen."
+      },
+      {
+        "ueberschrift": "Latium, Latini – und das Latein",
+        "text": "Rom lag in der Landschaft **Latium** in Mittelitalien. Ihre Bewohner nannte man *Latini* – daher der Name ihrer Sprache: *lingua Latina*. Latein war also zunächst die Sprache einer kleinen Region. Mit dem Aufstieg Roms verbreitete es sich über den ganzen Mittelmeerraum und weit nach Norden – bis an Rhein und Donau, wo es auf die Vorfahren der Deutschen traf."
+      },
+      {
+        "ueberschrift": "Das Forum Romanum",
+        "text": "Zwischen den Hügeln Roms lag eine sumpfige Senke. Erst als man sie entwässerte – unter anderem durch einen großen Abwasserkanal, die *Cloaca Maxima* –, entstand dort der zentrale Platz der Stadt: das **Forum**. Hier standen Tempel (*templa*), Statuen (*statuae*), große Markt- und Gerichtshallen (*basilicae*) und Läden (*tabernae*). Auf dem Forum wurde gehandelt, gestritten, Politik gemacht und Gericht gehalten. Heute kann man seine Ruinen mitten in Rom besichtigen – und genau dort spielt der Lesetext dieser Lektion."
+      },
+      {
+        "ueberschrift": "Drei Sprachen, eine Familie",
+        "text": "Latein, Deutsch und Englisch gehören zur **indogermanischen Sprachfamilie**. Deshalb gibt es zwischen ihnen drei Arten von Zusammenhängen, die dir in diesem Kurs bei jeder Vokabel begegnen:\n\n**verwandt** – Die Wörter stammen von einem gemeinsamen Vorfahren ab und haben sich in jeder Sprache eigenständig entwickelt: *est* – *ist* – *is*, *videre* – *wissen* – *wit*. Niemand hat hier vom anderen abgeschrieben.\n\n**Lehnwort** – Das Wort wurde früh aus dem Lateinischen übernommen und so gründlich angepasst, dass man es kaum noch als fremd erkennt: *vinum* → *Wein*, *murus* → *Mauer*, *fenestra* → *Fenster*, (*via*) *strata* → *Straße*. Viele davon brachten römische Händler und Soldaten an Rhein und Donau mit.\n\n**Fremdwort** – Das Wort wurde später übernommen und wirkt noch erkennbar „lateinisch“: *Forum*, *Statue*, *Video*, *Aquarium*.\n\nIm Englischen ist der lateinische Anteil besonders groß: Nach gängigen Schätzungen gehen rund 60 % des englischen Wortschatzes auf das Lateinische zurück – oft über das Französische, das nach der normannischen Eroberung 1066 jahrhundertelang die Sprache der Oberschicht Englands war. Für englische Wörter unterscheiden wir deshalb nur **verwandt** und **Lehnwort**."
+      }
+    ],
+    "merkkasten": {
+      "titel": "Vorsicht, falsche Freunde!",
+      "text": "Nicht jede Ähnlichkeit ist echt. *habere* (haben, halten) sieht aus wie *haben* – die beiden sind aber gar nicht verwandt. Und manche Wörter haben im Lateinischen eine andere Bedeutung als ihr deutscher Nachfahre: Eine römische *familia* umfasste auch die Sklaven des Hauses. Solche Fälle sind im Kurs mit einem Warnhinweis markiert."
+    }
+  },
+  "vokabeln": [
+    {
+      "id": "roma", "lemma": "Rōma", "formen": "Rōma, Rōmae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "Róma", "bedeutung": ["Rom"],
+      "deutsch": [
+        { "wort": "Roman", "typ": "Fremdwort", "hinweis": "über altfranzösisch „romanz“: eine Erzählung in der Volkssprache statt in Latein" },
+        { "wort": "romanisch", "typ": "Fremdwort", "hinweis": "die romanischen Sprachen (Italienisch, Französisch, Spanisch …) stammen vom Latein ab" }
+      ],
+      "englisch": [
+        { "wort": "romance", "typ": "Lehnwort" },
+        { "wort": "romantic", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "forum", "lemma": "forum", "formen": "forum, forī n.", "wortart": "Substantiv", "genus": "n",
+      "betonung": "fórum", "bedeutung": ["Forum", "Marktplatz", "Platz"],
+      "deutsch": [{ "wort": "Forum", "typ": "Fremdwort" }],
+      "englisch": [
+        { "wort": "forum", "typ": "Lehnwort" },
+        { "wort": "forensic", "typ": "Lehnwort", "hinweis": "lat. forensis „zum Forum gehörig“ – auf dem Forum wurde Gericht gehalten" }
+      ]
+    },
+    {
+      "id": "via", "lemma": "via", "formen": "via, viae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "vía", "bedeutung": ["Weg", "Straße"],
+      "deutsch": [
+        { "wort": "via", "typ": "Fremdwort", "hinweis": "„über“: via Salzburg nach München" },
+        { "wort": "Viadukt", "typ": "Fremdwort" }
+      ],
+      "englisch": [
+        { "wort": "via", "typ": "Lehnwort" },
+        { "wort": "trivial", "typ": "Lehnwort", "hinweis": "trivium = Kreuzung dreier Wege: was man an jeder Straßenecke hört" }
+      ],
+      "hinweis": "Das deutsche „Straße“ stammt nicht von via, sondern von „via strata“ – gepflasterter Weg."
+    },
+    {
+      "id": "populus", "lemma": "populus", "formen": "populus, populī m.", "wortart": "Substantiv", "genus": "m",
+      "betonung": "pópulus", "bedeutung": ["Volk"],
+      "deutsch": [
+        { "wort": "populär", "typ": "Fremdwort" },
+        { "wort": "Population", "typ": "Fremdwort" },
+        { "wort": "Pöbel", "typ": "Lehnwort", "hinweis": "im Mittelalter über altfranzösisch „pueble“ übernommen" }
+      ],
+      "englisch": [
+        { "wort": "people", "typ": "Lehnwort", "hinweis": "über altfranzösisch „peuple“" },
+        { "wort": "popular", "typ": "Lehnwort" },
+        { "wort": "population", "typ": "Lehnwort" }
+      ],
+      "hinweis": "Nicht verwechseln: pōpulus (mit langem ō, feminin) heißt „Pappel“ – daher englisch poplar."
+    },
+    {
+      "id": "turba", "lemma": "turba", "formen": "turba, turbae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "túrba", "bedeutung": ["Menschenmenge", "Menge", "Lärm", "Durcheinander"],
+      "deutsch": [{ "wort": "Turbulenz", "typ": "Fremdwort" }],
+      "englisch": [
+        { "wort": "turbulent", "typ": "Lehnwort" },
+        { "wort": "disturb", "typ": "Lehnwort", "hinweis": "dis-turbare: auseinanderwirbeln, stören" }
+      ]
+    },
+    {
+      "id": "amicus", "lemma": "amīcus", "formen": "amīcus, amīcī m.", "wortart": "Substantiv", "genus": "m",
+      "betonung": "amícus", "bedeutung": ["Freund"],
+      "deutsch": [{ "wort": "Amigo", "typ": "Fremdwort", "hinweis": "über das Spanische" }],
+      "englisch": [{ "wort": "amicable", "typ": "Lehnwort", "hinweis": "freundschaftlich, gütlich" }],
+      "hinweis": "Die Freundin heißt amīca, amīcae f."
+    },
+    {
+      "id": "servus", "lemma": "servus", "formen": "servus, servī m.", "wortart": "Substantiv", "genus": "m",
+      "betonung": "sérvus", "bedeutung": ["Sklave", "Diener"],
+      "deutsch": [
+        { "wort": "Servus", "typ": "Fremdwort", "hinweis": "der Gruß bedeutet eigentlich „(Ich bin dein) Diener“" },
+        { "wort": "servieren", "typ": "Fremdwort", "hinweis": "über französisch „servir“, von lat. servire „dienen“" }
+      ],
+      "englisch": [
+        { "wort": "servant", "typ": "Lehnwort" },
+        { "wort": "serve", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "dominus", "lemma": "dominus", "formen": "dominus, dominī m.", "wortart": "Substantiv", "genus": "m",
+      "betonung": "dóminus", "bedeutung": ["Herr", "Hausherr"],
+      "deutsch": [
+        { "wort": "dominieren", "typ": "Fremdwort" },
+        { "wort": "Dominanz", "typ": "Fremdwort" }
+      ],
+      "englisch": [
+        { "wort": "dominate", "typ": "Lehnwort" },
+        { "wort": "dominion", "typ": "Lehnwort" }
+      ],
+      "hinweis": "Auch der Titel „Don“ (italienisch, spanisch) geht auf dominus zurück."
+    },
+    {
+      "id": "templum", "lemma": "templum", "formen": "templum, templī n.", "wortart": "Substantiv", "genus": "n",
+      "betonung": "témplum", "bedeutung": ["Tempel"],
+      "deutsch": [{ "wort": "Tempel", "typ": "Lehnwort" }],
+      "englisch": [{ "wort": "temple", "typ": "Lehnwort" }]
+    },
+    {
+      "id": "statua", "lemma": "statua", "formen": "statua, statuae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "státua", "bedeutung": ["Statue", "Standbild"],
+      "deutsch": [{ "wort": "Statue", "typ": "Fremdwort" }],
+      "englisch": [{ "wort": "statue", "typ": "Lehnwort" }],
+      "hinweis": "Gehört zur Wortfamilie von stare „stehen“: ein Standbild."
+    },
+    {
+      "id": "taberna", "lemma": "taberna", "formen": "taberna, tabernae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "tabérna", "bedeutung": ["Laden", "Werkstatt", "Gasthaus", "Bude", "Taverne"],
+      "deutsch": [{ "wort": "Taverne", "typ": "Fremdwort" }],
+      "englisch": [{ "wort": "tavern", "typ": "Lehnwort" }],
+      "falscherFreund": "Eine taberna ist zuerst eine Bude, ein Laden oder eine Werkstatt – eine Schenke ist nur eine Art davon."
+    },
+    {
+      "id": "aqua", "lemma": "aqua", "formen": "aqua, aquae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "áqua", "bedeutung": ["Wasser"],
+      "deutsch": [
+        { "wort": "Aquarium", "typ": "Fremdwort" },
+        { "wort": "Aquädukt", "typ": "Fremdwort", "hinweis": "aquae ductus: Wasserleitung" },
+        { "wort": "Aquarell", "typ": "Fremdwort", "hinweis": "über italienisch „acquerello“: Wasserfarbenbild" }
+      ],
+      "englisch": [
+        { "wort": "aquatic", "typ": "Lehnwort" },
+        { "wort": "aqueduct", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "vinum", "lemma": "vīnum", "formen": "vīnum, vīnī n.", "wortart": "Substantiv", "genus": "n",
+      "betonung": "vínum", "bedeutung": ["Wein"],
+      "deutsch": [{ "wort": "Wein", "typ": "Lehnwort", "hinweis": "schon in germanischer Zeit von römischen Händlern übernommen" }],
+      "englisch": [
+        { "wort": "wine", "typ": "Lehnwort" },
+        { "wort": "vine", "typ": "Lehnwort", "hinweis": "Weinrebe, über das Französische" }
+      ]
+    },
+    {
+      "id": "circus", "lemma": "circus", "formen": "circus, circī m.", "wortart": "Substantiv", "genus": "m",
+      "betonung": "círcus", "aussprache": "Zírkus", "bedeutung": ["Kreis", "Rennbahn", "Zirkus"],
+      "deutsch": [
+        { "wort": "Zirkus", "typ": "Fremdwort" },
+        { "wort": "Zirkel", "typ": "Lehnwort", "hinweis": "von circulus, „kleiner Kreis“" }
+      ],
+      "englisch": [
+        { "wort": "circus", "typ": "Lehnwort" },
+        { "wort": "circle", "typ": "Lehnwort" }
+      ],
+      "falscherFreund": "Der römische circus war keine Manege mit Clowns, sondern eine lang gestreckte Rennbahn für Wagenrennen – die größte war der Circus Maximus.",
+      "hinweis": "Schulaussprache: c vor i wird wie „z“ gesprochen."
+    },
+    {
+      "id": "basilica", "lemma": "basilica", "formen": "basilica, basilicae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "basílica", "bedeutung": ["Basilika", "Markthalle", "Halle"],
+      "deutsch": [{ "wort": "Basilika", "typ": "Fremdwort" }],
+      "englisch": [{ "wort": "basilica", "typ": "Lehnwort" }],
+      "hinweis": "Ursprünglich griechisch: basilikē (stoa) „königliche Halle“. Die Römer nutzten Basiliken für Handel und Gericht; später übernahmen christliche Kirchen die Bauform."
+    },
+    {
+      "id": "femina", "lemma": "fēmina", "formen": "fēmina, fēminae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "fémina", "bedeutung": ["Frau"],
+      "deutsch": [
+        { "wort": "feminin", "typ": "Fremdwort" },
+        { "wort": "Femininum", "typ": "Fremdwort" }
+      ],
+      "englisch": [
+        { "wort": "feminine", "typ": "Lehnwort" },
+        { "wort": "female", "typ": "Lehnwort", "hinweis": "über altfranzösisch „femelle“; die Schreibung wurde später an „male“ angeglichen" }
+      ]
+    },
+    {
+      "id": "filius", "lemma": "fīlius", "formen": "fīlius, fīliī m.", "wortart": "Substantiv", "genus": "m",
+      "betonung": "fílius", "bedeutung": ["Sohn"],
+      "deutsch": [{ "wort": "Filiale", "typ": "Fremdwort", "hinweis": "ein „Tochter“-Geschäft" }],
+      "englisch": [{ "wort": "filial", "typ": "Lehnwort", "hinweis": "kindlich, die Kinder betreffend" }],
+      "hinweis": "Die Tochter heißt fīlia, fīliae f."
+    },
+    {
+      "id": "familia", "lemma": "familia", "formen": "familia, familiae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "família", "bedeutung": ["Familie", "Hausgemeinschaft"],
+      "deutsch": [{ "wort": "Familie", "typ": "Fremdwort" }],
+      "englisch": [{ "wort": "family", "typ": "Lehnwort" }],
+      "falscherFreund": "Die römische familia umfasste alle Menschen unter der Gewalt des Hausvaters (pater familias) – auch die Sklaven. Lat. famulus heißt „Diener“."
+    },
+    {
+      "id": "villa", "lemma": "vīlla", "formen": "vīlla, vīllae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "vílla", "bedeutung": ["Landhaus", "Gutshof", "Villa"],
+      "deutsch": [{ "wort": "Villa", "typ": "Fremdwort" }],
+      "englisch": [
+        { "wort": "village", "typ": "Lehnwort" },
+        { "wort": "villain", "typ": "Lehnwort", "hinweis": "villanus = Landarbeiter auf dem Gutshof; erst später abwertend: Schurke" }
+      ]
+    },
+    {
+      "id": "stare", "lemma": "stāre", "formen": "stat – er/sie/es steht; stant – sie stehen", "wortart": "Verb",
+      "betonung": "stáre", "bedeutung": ["stehen"],
+      "deutsch": [
+        { "wort": "stehen", "typ": "verwandt", "hinweis": "gemeinsame indogermanische Wurzel *steh₂-" },
+        { "wort": "Station", "typ": "Fremdwort" },
+        { "wort": "stabil", "typ": "Fremdwort" }
+      ],
+      "englisch": [
+        { "wort": "stand", "typ": "verwandt" },
+        { "wort": "station", "typ": "Lehnwort" },
+        { "wort": "status", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "clamare", "lemma": "clāmāre", "formen": "clāmat – er/sie/es ruft; clāmant – sie rufen", "wortart": "Verb",
+      "betonung": "clamáre", "bedeutung": ["rufen", "schreien"],
+      "deutsch": [
+        { "wort": "Reklame", "typ": "Fremdwort", "hinweis": "über französisch „réclame“: das laute Anpreisen" },
+        { "wort": "reklamieren", "typ": "Fremdwort" },
+        { "wort": "Proklamation", "typ": "Fremdwort" }
+      ],
+      "englisch": [
+        { "wort": "claim", "typ": "Lehnwort" },
+        { "wort": "exclaim", "typ": "Lehnwort" },
+        { "wort": "proclaim", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "spectare", "lemma": "spectāre", "formen": "spectat – er/sie/es schaut an; spectant – sie schauen an", "wortart": "Verb",
+      "betonung": "spectáre", "bedeutung": ["betrachten", "anschauen", "zuschauen", "schauen"],
+      "deutsch": [{ "wort": "Spektakel", "typ": "Fremdwort", "hinweis": "lat. spectaculum: Schauspiel" }],
+      "englisch": [
+        { "wort": "spectator", "typ": "Lehnwort" },
+        { "wort": "spectacle", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "portare", "lemma": "portāre", "formen": "portat – er/sie/es trägt; portant – sie tragen", "wortart": "Verb",
+      "betonung": "portáre", "bedeutung": ["tragen", "bringen"],
+      "deutsch": [
+        { "wort": "Transport", "typ": "Fremdwort", "hinweis": "trans-portare: hinübertragen" },
+        { "wort": "Porto", "typ": "Fremdwort", "hinweis": "über italienisch: Gebühr fürs Befördern" },
+        { "wort": "Portemonnaie", "typ": "Fremdwort", "hinweis": "französisch: „trägt das Geld“" }
+      ],
+      "englisch": [
+        { "wort": "portable", "typ": "Lehnwort" },
+        { "wort": "export", "typ": "Lehnwort" },
+        { "wort": "transport", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "laborare", "lemma": "labōrāre", "formen": "labōrat – er/sie/es arbeitet; labōrant – sie arbeiten", "wortart": "Verb",
+      "betonung": "laboráre", "bedeutung": ["arbeiten", "sich anstrengen", "leiden"],
+      "deutsch": [{ "wort": "Labor", "typ": "Fremdwort", "hinweis": "von laboratorium: Arbeitsraum" }],
+      "englisch": [
+        { "wort": "labour", "typ": "Lehnwort", "hinweis": "amerikanisch: labor" },
+        { "wort": "laboratory", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "ambulare", "lemma": "ambulāre", "formen": "ambulat – er/sie/es geht spazieren; ambulant – sie gehen spazieren", "wortart": "Verb",
+      "betonung": "ambuláre", "bedeutung": ["spazieren gehen", "gehen", "spazieren"],
+      "deutsch": [
+        { "wort": "ambulant", "typ": "Fremdwort", "hinweis": "„umhergehend“: Behandlung ohne Aufenthalt im Spital" },
+        { "wort": "Ambulanz", "typ": "Fremdwort", "hinweis": "ursprünglich ein mitziehendes Feldlazarett" }
+      ],
+      "englisch": [
+        { "wort": "ambulance", "typ": "Lehnwort" },
+        { "wort": "amble", "typ": "Lehnwort", "hinweis": "gemächlich gehen" },
+        { "wort": "pram", "typ": "Lehnwort", "hinweis": "Kurzform von perambulator: Kinderwagen" }
+      ]
+    },
+    {
+      "id": "intrare", "lemma": "intrāre", "formen": "intrat – er/sie/es tritt ein; intrant – sie treten ein", "wortart": "Verb",
+      "betonung": "intráre", "bedeutung": ["eintreten", "betreten", "hineingehen"],
+      "deutsch": [{ "wort": "Entree", "typ": "Fremdwort", "hinweis": "über französisch „entrée“: Eingang" }],
+      "englisch": [
+        { "wort": "enter", "typ": "Lehnwort", "hinweis": "über altfranzösisch „entrer“" },
+        { "wort": "entrance", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "salutare", "lemma": "salūtāre", "formen": "salūtat – er/sie/es grüßt; salūtant – sie grüßen", "wortart": "Verb",
+      "betonung": "salutáre", "bedeutung": ["grüßen", "begrüßen"],
+      "deutsch": [
+        { "wort": "salutieren", "typ": "Fremdwort" },
+        { "wort": "Salut", "typ": "Fremdwort" }
+      ],
+      "englisch": [{ "wort": "salute", "typ": "Lehnwort" }],
+      "hinweis": "Der Gruß „Salvē!“ (Sei gegrüßt! Hallo!) gehört zur selben Wortfamilie: salus = Wohl, Gesundheit."
+    },
+    {
+      "id": "videre", "lemma": "vidēre", "formen": "videt – er/sie/es sieht; vident – sie sehen", "wortart": "Verb",
+      "betonung": "vidére", "bedeutung": ["sehen"],
+      "deutsch": [
+        { "wort": "wissen", "typ": "verwandt", "hinweis": "„gesehen haben“ → „wissen“: gemeinsame Wurzel *weyd-" },
+        { "wort": "Video", "typ": "Fremdwort", "hinweis": "wörtlich: „ich sehe“" },
+        { "wort": "Visum", "typ": "Fremdwort", "hinweis": "„das Gesehene“: der Sichtvermerk im Pass" }
+      ],
+      "englisch": [
+        { "wort": "wit", "typ": "verwandt" },
+        { "wort": "video", "typ": "Lehnwort" },
+        { "wort": "evident", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "sedere", "lemma": "sedēre", "formen": "sedet – er/sie/es sitzt; sedent – sie sitzen", "wortart": "Verb",
+      "betonung": "sedére", "bedeutung": ["sitzen"],
+      "deutsch": [
+        { "wort": "sitzen", "typ": "verwandt" },
+        { "wort": "Residenz", "typ": "Fremdwort", "hinweis": "re-sidere: sich niederlassen" },
+        { "wort": "Sediment", "typ": "Fremdwort", "hinweis": "das, was sich absetzt" }
+      ],
+      "englisch": [
+        { "wort": "sit", "typ": "verwandt" },
+        { "wort": "session", "typ": "Lehnwort", "hinweis": "lat. sessio: das Sitzen, die Sitzung" },
+        { "wort": "residence", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "habere", "lemma": "habēre", "formen": "habet – er/sie/es hat; habent – sie haben", "wortart": "Verb",
+      "betonung": "habére", "bedeutung": ["haben", "halten"],
+      "deutsch": [{ "wort": "Habitus", "typ": "Fremdwort", "hinweis": "Haltung, Erscheinungsbild" }],
+      "englisch": [
+        { "wort": "habit", "typ": "Lehnwort" },
+        { "wort": "inhabit", "typ": "Lehnwort" }
+      ],
+      "falscherFreund": "habere und haben (englisch have) sehen verwandt aus, sind es aber nicht: haben und have gehören zur Wurzel von lat. capere „fassen, nehmen“."
+    },
+    {
+      "id": "gaudere", "lemma": "gaudēre", "formen": "gaudet – er/sie/es freut sich; gaudent – sie freuen sich", "wortart": "Verb",
+      "betonung": "gaudére", "bedeutung": ["sich freuen", "freuen"],
+      "deutsch": [{ "wort": "Gaudi", "typ": "Lehnwort", "hinweis": "von gaudium „Freude“, über die Studentensprache ins Bairisch-Österreichische" }],
+      "englisch": [{ "wort": "joy", "typ": "Lehnwort", "hinweis": "über altfranzösisch „joie“ von lat. gaudia" }]
+    },
+    {
+      "id": "placere", "lemma": "placēre", "formen": "placet – er/sie/es gefällt; placent – sie gefallen", "wortart": "Verb",
+      "betonung": "placére", "aussprache": "plazére", "bedeutung": ["gefallen"],
+      "deutsch": [{ "wort": "Placebo", "typ": "Fremdwort", "hinweis": "wörtlich: „ich werde gefallen“" }],
+      "englisch": [
+        { "wort": "please", "typ": "Lehnwort", "hinweis": "über altfranzösisch „plaisir“" },
+        { "wort": "pleasure", "typ": "Lehnwort" },
+        { "wort": "placebo", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "esse", "lemma": "esse", "formen": "est – er/sie/es ist; sunt – sie sind", "wortart": "Verb",
+      "betonung": "ésse", "bedeutung": ["sein"],
+      "deutsch": [
+        { "wort": "ist", "typ": "verwandt" },
+        { "wort": "Essenz", "typ": "Fremdwort", "hinweis": "essentia: das Wesen einer Sache" }
+      ],
+      "englisch": [
+        { "wort": "is", "typ": "verwandt" },
+        { "wort": "essence", "typ": "Lehnwort" }
+      ],
+      "hinweis": "esse bedeutet auch „vorhanden sein, es gibt“: Ibi templa sunt. – Dort gibt es Tempel."
+    },
+    {
+      "id": "et", "lemma": "et", "formen": "Konjunktion", "wortart": "Partikel",
+      "betonung": "et", "bedeutung": ["und", "auch"],
+      "deutsch": [{ "wort": "etc.", "typ": "Fremdwort", "hinweis": "et cetera: „und die übrigen“" }],
+      "englisch": [{ "wort": "&", "typ": "Lehnwort", "hinweis": "Das Zeichen & ist eine zusammengezogene Schreibung von „et“." }]
+    },
+    {
+      "id": "sed", "lemma": "sed", "formen": "Konjunktion", "wortart": "Partikel",
+      "betonung": "sed", "bedeutung": ["aber", "sondern"],
+      "deutsch": [], "englisch": [],
+      "hinweis": "Kein Nachfahre im Deutschen oder Englischen – hier hilft nur Auswendiglernen. Merkhilfe: „sed“ klingt wie „setzt“ einen Gegensatz."
+    },
+    {
+      "id": "non", "lemma": "nōn", "formen": "Adverb", "wortart": "Partikel",
+      "betonung": "non", "bedeutung": ["nicht"],
+      "deutsch": [{ "wort": "Nonsens", "typ": "Fremdwort", "hinweis": "über das Englische" }],
+      "englisch": [
+        { "wort": "nonsense", "typ": "Lehnwort" },
+        { "wort": "non-", "typ": "Lehnwort", "hinweis": "Vorsilbe: non-stop, non-profit" }
+      ]
+    },
+    {
+      "id": "ibi", "lemma": "ibi", "formen": "Adverb", "wortart": "Partikel",
+      "betonung": "íbi", "bedeutung": ["dort", "da"],
+      "deutsch": [{ "wort": "ibidem", "typ": "Fremdwort", "hinweis": "„ebenda“ – in Quellenangaben als „ibd.“" }],
+      "englisch": [{ "wort": "ibid.", "typ": "Lehnwort" }]
+    },
+    {
+      "id": "ubi", "lemma": "ubi", "formen": "Fragewort", "wortart": "Partikel",
+      "betonung": "úbi", "bedeutung": ["wo"],
+      "deutsch": [{ "wort": "ubiquitär", "typ": "Fremdwort", "hinweis": "von ubique „überall“: allgegenwärtig" }],
+      "englisch": [{ "wort": "ubiquitous", "typ": "Lehnwort" }]
+    },
+    {
+      "id": "subito", "lemma": "subitō", "formen": "Adverb", "wortart": "Partikel",
+      "betonung": "súbito", "bedeutung": ["plötzlich", "sofort"],
+      "deutsch": [{ "wort": "subito", "typ": "Fremdwort", "hinweis": "über das Italienische: „sofort!“ (Musik, Umgangssprache)" }],
+      "englisch": [{ "wort": "sudden", "typ": "Lehnwort", "hinweis": "über altfranzösisch „sodain“" }]
+    }
+  ],
+  "grammatik": {
+    "titel": "Die ersten Bausteine",
+    "abschnitte": [
+      {
+        "ueberschrift": "Kein Artikel – aber Endungen",
+        "text": "Latein kennt keinen Artikel. *servus* heißt „der Sklave“ oder „ein Sklave“ – was passt, entscheidest du beim Übersetzen.\n\nWelche Rolle ein Wort im Satz spielt, zeigt im Lateinischen die **Endung**. In dieser Lektion lernst du den ersten Fall kennen: den **Nominativ** (1. Fall, Frage: *Wer oder was?*). Er ist der Fall des **Subjekts**."
+      },
+      {
+        "ueberschrift": "a- und o-Deklination: der Nominativ",
+        "text": "Die meisten Substantive dieser Lektion gehören zu zwei Gruppen (**Deklinationen**). Die Gruppe erkennst du an der Endung:\n\n– Wörter auf **-a** sind meist **feminin** (a-Deklination).\n– Wörter auf **-us** sind meist **maskulin**, Wörter auf **-um** sind **neutrum** (o-Deklination).\n\nIm Vokabelverzeichnis stehen immer zwei Formen und das Geschlecht: *servus, servī m.* Die zweite Form (Genitiv) lernst du später – sie verrät die Deklination auch bei schwierigen Wörtern.",
+        "tabellen": [
+          {
+            "titel": "Nominativ",
+            "kopf": ["", "a-Dekl. (meist f.)", "o-Dekl. (m.)", "o-Dekl. (n.)"],
+            "zeilen": [
+              ["Singular", "statu-a", "serv-us", "templ-um"],
+              ["Plural", "statu-ae", "serv-ī", "templ-a"]
+            ]
+          }
+        ],
+        "beispiele": [
+          { "la": "Statua stat. – Statuae stant.", "de": "Die Statue steht. – Die Statuen stehen." },
+          { "la": "Servus labōrat. – Servī labōrant.", "de": "Der Sklave arbeitet. – Die Sklaven arbeiten." },
+          { "la": "Templum est. – Templa sunt.", "de": "Es gibt einen Tempel. – Es gibt Tempel." }
+        ]
+      },
+      {
+        "ueberschrift": "Merkregel für die Neutra",
+        "text": "Neutra (sächliche Wörter) enden im Nominativ Plural **immer auf -a**: *templum → templa*, *forum → fora*, *vīnum → vīna*. Vorsicht: Dieses -a sieht aus wie ein Singular der a-Deklination! Ein Blick ins Vokabelverzeichnis klärt: *templum* ist neutrum, also ist *templa* Plural."
+      },
+      {
+        "ueberschrift": "Verben: die 3. Person Präsens",
+        "text": "Lateinische Verben zeigen die Person in der **Endung**. Ein eigenes Wort für „er“, „sie“ oder „es“ ist nicht nötig: *labōrat* heißt „er arbeitet“, „sie arbeitet“ oder „es arbeitet“.\n\nDie Grundform (**Infinitiv**) endet auf **-re**. Vor dem -re steht der **Kennvokal**, der die Gruppe (**Konjugation**) anzeigt: *labōrā-re* (a-Konjugation), *sedē-re* (e-Konjugation). Das unregelmäßige Verb *esse* „sein“ musst du gesondert lernen.",
+        "tabellen": [
+          {
+            "titel": "Präsens, 3. Person",
+            "kopf": ["", "a-Konjugation", "e-Konjugation", "esse"],
+            "zeilen": [
+              ["er / sie / es", "labōra-t", "sede-t", "est"],
+              ["sie (Plural)", "labōra-nt", "sede-nt", "sunt"]
+            ]
+          }
+        ]
+      },
+      {
+        "ueberschrift": "Satzbau: Das Verb steht am Ende",
+        "text": "Im lateinischen Satz steht das Verb meist **am Ende**. Ist das Subjekt ein Plural – oder sind es mehrere Subjekte –, steht auch das Verb im Plural.",
+        "beispiele": [
+          { "la": "Dominus sedet.", "de": "Der Herr sitzt." },
+          { "la": "Servī et fīliī labōrant.", "de": "Die Sklaven und die Söhne arbeiten." },
+          { "la": "Mārcus et Iūlia ambulant.", "de": "Marcus und Iulia gehen spazieren." },
+          { "la": "Subitō clāmat.", "de": "Plötzlich ruft er (oder sie)." }
+        ]
+      },
+      {
+        "ueberschrift": "Aussprache (Schulaussprache)",
+        "text": "Latein wird im Wesentlichen so gesprochen, wie es geschrieben wird. Einige Regeln:\n\n– **c** vor *e, i, ae, oe* wie „z“: *Cicero* → „Zízero“, *circus* → „Zírkus“, *Caesar* → „Zäsar“. Sonst wie „k“: *clāmāre*, *amīcus* – und das zweite c in *circus*.\n– **ae** wie „ä“, **oe** wie „ö“; **au** und **eu** wie im Deutschen.\n– **v** wie „w“: *via* → „wía“. **qu** wie „kw“: *aqua* → „ákwa“.\n– **ti** vor Vokal wie „zi“: *nātiō* → „názio“.\n\n**Betonung:** Zweisilbige Wörter werden auf der ersten Silbe betont (*fórum*). Bei längeren Wörtern hängt es von der vorletzten Silbe ab: Ist sie lang, wird sie betont (*amícus*), sonst die drittletzte (*dóminus*). Weil man das am Schriftbild nicht immer sieht, zeigt dir der Kurs bei jeder Vokabel die Betonung an.\n\nDie Striche über Vokalen (*ā, ē, ī, ō, ū*) markieren lange Vokale. Beim Eintippen musst du sie nicht schreiben."
+      }
+    ]
+  },
+  "grammatikuebungen": [
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Nominativ Plural:", "zusatz": "servus", "loesungen": ["servi"], "erklaerung": "o-Deklination maskulin: -us → -ī." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Nominativ Plural:", "zusatz": "statua", "loesungen": ["statuae"], "erklaerung": "a-Deklination: -a → -ae." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Nominativ Plural:", "zusatz": "templum", "loesungen": ["templa"], "erklaerung": "Neutra enden im Plural immer auf -a." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Nominativ Plural:", "zusatz": "taberna", "loesungen": ["tabernae"], "erklaerung": "a-Deklination: -a → -ae." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Nominativ Plural:", "zusatz": "forum", "loesungen": ["fora"], "erklaerung": "forum ist neutrum: -um → -a." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Nominativ Singular:", "zusatz": "amīcī", "loesungen": ["amicus"], "erklaerung": "o-Deklination maskulin: -ī → -us." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Nominativ Singular:", "zusatz": "vīna", "loesungen": ["vinum"], "erklaerung": "vīnum ist neutrum – vīna ist sein Plural." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde die 3. Person Plural:", "zusatz": "labōrat", "loesungen": ["laborant"], "erklaerung": "a-Konjugation: -at → -ant." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde die 3. Person Plural:", "zusatz": "sedet", "loesungen": ["sedent"], "erklaerung": "e-Konjugation: -et → -ent." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde die 3. Person Plural:", "zusatz": "est", "loesungen": ["sunt"], "erklaerung": "esse ist unregelmäßig: est → sunt." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde die 3. Person Singular:", "zusatz": "vident", "loesungen": ["videt"], "erklaerung": "e-Konjugation: -ent → -et." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Ergänze die Endung:", "zusatz": "Servī labōr___.", "platzhalter": "ganzes Verb, z. B. clamat", "loesungen": ["laborant"], "erklaerung": "Subjekt im Plural (servī) → Verb im Plural: labōrant." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Ergänze die Endung:", "zusatz": "Dominus sed___.", "platzhalter": "ganzes Verb, z. B. clamat", "loesungen": ["sedet"], "erklaerung": "Subjekt im Singular → sedet." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Ergänze die passende Form von esse:", "zusatz": "Templa et statuae ___.", "loesungen": ["sunt"], "erklaerung": "Mehrere Subjekte → Plural: sunt." },
+    { "typ": "mc", "kategorie": "grammatik", "frage": "Welche Form ist Nominativ Plural?", "optionen": ["servus", "servī", "templum", "statua"], "loesung": 1, "erklaerung": "servī ist der Plural von servus." },
+    { "typ": "mc", "kategorie": "grammatik", "frage": "Bestimme die Form:", "zusatz": "templa", "optionen": ["Nominativ Singular feminin", "Nominativ Plural neutrum", "Nominativ Plural feminin", "Nominativ Singular neutrum"], "loesung": 1, "fest": true, "erklaerung": "templum ist neutrum; Neutra enden im Plural auf -a." },
+    { "typ": "mc", "kategorie": "grammatik", "frage": "Bestimme die Form:", "zusatz": "tabernae", "optionen": ["Nominativ Singular feminin", "Nominativ Plural neutrum", "Nominativ Plural feminin", "Nominativ Plural maskulin"], "loesung": 2, "fest": true, "erklaerung": "a-Deklination: Plural auf -ae." },
+    { "typ": "mc", "kategorie": "uebersetzung", "frage": "Wähle die richtige Übersetzung:", "zusatz": "Servī labōrant.", "optionen": ["Die Sklaven arbeiten.", "Der Sklave arbeitet.", "Die Sklaven rufen.", "Die Herren arbeiten."], "loesung": 0 },
+    { "typ": "mc", "kategorie": "uebersetzung", "frage": "Wähle die richtige Übersetzung:", "zusatz": "Subitō turba clāmat.", "optionen": ["Plötzlich schreit die Menge.", "Die Menge schreit nicht.", "Plötzlich schreien die Freunde.", "Die Menge sitzt plötzlich."], "loesung": 0 },
+    { "typ": "mc", "kategorie": "uebersetzung", "frage": "Wähle die richtige Übersetzung:", "zusatz": "Ibi templa et statuae sunt.", "optionen": ["Dort gibt es Tempel und Statuen.", "Wo sind Tempel und Statuen?", "Dort ist ein Tempel mit einer Statue.", "Tempel und Statuen stehen nicht dort."], "loesung": 0 },
+    { "typ": "mc", "kategorie": "uebersetzung", "frage": "Wähle die richtige Übersetzung:", "zusatz": "Dominus nōn labōrat, sed sedet.", "optionen": ["Der Herr arbeitet nicht, sondern sitzt.", "Der Herr arbeitet und sitzt.", "Die Herren arbeiten nicht, sondern sitzen.", "Der Sklave arbeitet nicht, sondern sitzt."], "loesung": 0 },
+    { "typ": "mc", "kategorie": "falscherFreund", "frage": "Wer gehörte zu einer römischen familia?", "optionen": ["Alle Hausbewohner unter dem Hausvater – auch die Sklaven", "Nur Eltern und Kinder", "Nur die Großeltern", "Alle Bürger eines Stadtviertels"], "loesung": 0, "erklaerung": "familia umfasste alle Menschen unter der Gewalt des pater familias, einschließlich der Sklaven." },
+    { "typ": "mc", "kategorie": "falscherFreund", "frage": "Stammen „haben“ und „have“ von lateinisch habere ab?", "optionen": ["Nein – trotz der Ähnlichkeit sind sie nicht verwandt", "Ja, es sind Lehnwörter", "Ja, sie sind urverwandt", "Nur „have“, nicht „haben“"], "loesung": 0, "fest": true, "erklaerung": "haben und have gehören zur Wurzel von lat. capere „fassen“. Die Ähnlichkeit mit habere ist Zufall." },
+    { "typ": "mc", "kategorie": "falscherFreund", "frage": "Was fand im römischen circus statt?", "optionen": ["Wagenrennen", "Clown- und Tiernummern in einer Manege", "Theateraufführungen", "Senatssitzungen"], "loesung": 0, "erklaerung": "Der circus war eine lang gestreckte Rennbahn, etwa der Circus Maximus." }
+  ],
+  "lesetext": {
+    "titel": "In forō Rōmānō",
+    "einleitung": "Marcus und Iulia sind auf dem Forum unterwegs. Fahre mit der Maus über ein Wort, um Hilfe zu sehen. Neue Wörter, die nicht im Vokabelverzeichnis stehen, sind gestrichelt unterstrichen.",
+    "absaetze": [
+      "Ecce forum Rōmānum! Ibi templa et statuae sunt. Ibi etiam basilica et tabernae sunt.",
+      "Turba adest. Servī labōrant, dominus sedet et spectat. Subitō Mārcus clāmat: „Salvē, Iūlia!“",
+      "Iūlia amīca est. Iūlia rīdet et salūtat. Mārcus: „Ubi Quīntus est?“ Iūlia: „Quīntus nōn adest. Quīntus in tabernā sedet.“",
+      "Ibi vīnum et aqua sunt. Quīntus gaudet: Vīnum placet. Mārcus et Iūlia nōn sedent, sed ambulant. Rōma placet!"
+    ],
+    "uebersetzung": [
+      "Sieh da, das Forum Romanum! Dort gibt es Tempel und Statuen. Dort gibt es auch eine Basilika und Läden.",
+      "Eine Menschenmenge ist da. Sklaven arbeiten, ein Herr sitzt und schaut zu. Plötzlich ruft Marcus: „Hallo, Iulia!“",
+      "Iulia ist eine Freundin. Iulia lacht und grüßt. Marcus: „Wo ist Quintus?“ Iulia: „Quintus ist nicht da. Quintus sitzt in der Taverne.“",
+      "Dort gibt es Wein und Wasser. Quintus freut sich: Der Wein gefällt (ihm). Marcus und Iulia sitzen nicht, sondern gehen spazieren. Rom gefällt (ihnen)!"
+    ],
+    "formen": {
+      "forum": "forum", "templa": "templum", "statuae": "statua", "sunt": "esse", "basilica": "basilica",
+      "tabernae": "taberna", "taberna": "taberna", "turba": "turba", "servi": "servus", "laborant": "laborare",
+      "dominus": "dominus", "sedet": "sedere", "sedent": "sedere", "et": "et", "spectat": "spectare",
+      "subito": "subito", "clamat": "clamare", "amica": "amicus", "est": "esse", "salutat": "salutare",
+      "ubi": "ubi", "non": "non", "ibi": "ibi", "vinum": "vinum", "aqua": "aqua", "gaudet": "gaudere",
+      "placet": "placere", "sed": "sed", "ambulant": "ambulare", "roma": "roma"
+    },
+    "glossen": {
+      "ecce": "Sieh da! Schau!",
+      "romanum": "römisch (Adjektiv zu Rōma)",
+      "romano": "römisch (Adjektiv zu Rōma)",
+      "foro": "forō: Form von forum (Ablativ, kommt später)",
+      "in": "in (+ Ablativ): in, auf – wo?",
+      "etiam": "auch, sogar",
+      "adest": "ist da, ist anwesend (ad-esse)",
+      "salve": "Sei gegrüßt! Hallo!",
+      "ridet": "lacht",
+      "marcus": "Marcus – römischer Vorname",
+      "iulia": "Iulia – römischer Frauenname",
+      "quintus": "Quintus – römischer Vorname („der Fünfte“)"
+    },
+    "fragen": [
+      { "typ": "mc", "frage": "Wer arbeitet auf dem Forum?", "optionen": ["Die Sklaven", "Der Herr", "Iulia", "Quintus"], "loesung": 0 },
+      { "typ": "mc", "frage": "Wo ist Quintus?", "optionen": ["In der Taverne", "Im Tempel", "In der Basilika", "Im Circus"], "loesung": 0 },
+      { "typ": "mc", "frage": "Warum freut sich Quintus?", "optionen": ["Der Wein gefällt ihm.", "Iulia grüßt ihn.", "Er sieht Marcus.", "Die Menge ruft."], "loesung": 0 },
+      { "typ": "mc", "frage": "Was tun Marcus und Iulia am Ende?", "optionen": ["Sie gehen spazieren.", "Sie setzen sich in die Taverne.", "Sie arbeiten.", "Sie betreten den Tempel."], "loesung": 0 }
+    ]
+  },
+  "test": { "bestehenAb": 0.8 }
+}
