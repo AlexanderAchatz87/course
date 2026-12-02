@@ -1,0 +1,467 @@
+{
+  "id": "l03",
+  "nummer": 3,
+  "titel": "Im römischen Haus",
+  "untertitel": "Ablativ · Präpositionen · in + Ablativ oder Akkusativ",
+  "einstieg": {
+    "titel": "Domus und Insula – wie die Römer wohnten",
+    "abschnitte": [
+      {
+        "ueberschrift": "Die domus: das Stadthaus der Reichen",
+        "text": "Wohlhabende Römer lebten in einer **domus**, einem Stadthaus, das sich nach innen öffnete. Zur Straße hin hatte es kaum Fenster; die Räume an der Straßenseite wurden oft als Läden (*tabernae*) vermietet.\n\nDurch einen schmalen Gang betrat man das **ātrium**, die große Eingangshalle. In ihrem Dach war eine Öffnung, durch die Licht und Regenwasser einfielen; das Wasser sammelte sich in einem flachen Becken, dem *impluvium*. Im Atrium standen der Hausaltar für die Hausgötter (*lararium*) und die Wachsmasken der Vorfahren (*imāginēs*). Hier empfing der Hausherr jeden Morgen seine Klienten.\n\nWeiter hinten lagen das Speisezimmer (*triclīnium*), in dem man liegend aß, kleine Schlafräume (*cubicula*), die Küche (*culīna*) und – in größeren Häusern – ein von Säulen umgebener Garten, das *peristȳlium*."
+      },
+      {
+        "ueberschrift": "Die insula: Wohnen zur Miete",
+        "text": "Die meisten Stadtrömer konnten sich keine *domus* leisten. Sie wohnten in **īnsulae**, mehrstöckigen Mietshäusern – wörtlich „Inseln“, weil sie oft einen ganzen Häuserblock zwischen Straßen einnahmen. Unten lagen Läden und teurere Wohnungen, oben enge, dunkle Kammern. Fließendes Wasser oder eine Küche gab es dort meist nicht: Man holte Wasser am öffentlichen Brunnen und kaufte warmes Essen in Garküchen.\n\nDie *īnsulae* waren oft schlecht gebaut, stürzten ein oder brannten nieder. Kaiser Augustus begrenzte deshalb ihre Höhe auf etwa 70 Fuß, rund 21 Meter. Der große Brand Roms im Jahr 64 n. Chr. unter Nero zerstörte weite Teile der Stadt."
+      },
+      {
+        "ueberschrift": "Pompeji: eine Stadt, die stehen blieb",
+        "text": "Wie römische Häuser aussahen, wissen wir besonders gut aus **Pompeji**. Beim Ausbruch des Vesuvs im Jahr 79 n. Chr. wurde die Stadt unter Asche und Bimsstein begraben – und dadurch erhalten. Bei Ausgrabungen kamen ganze Häuser mit Wandmalereien, Mosaiken und Gärten zum Vorschein. Am Eingang eines Hauses liegt ein berühmtes Mosaik mit einem Hund und der Warnung *Cavē canem* – „Hüte dich vor dem Hund!“"
+      }
+    ],
+    "merkkasten": {
+      "titel": "Steinbau – ein Geschenk der Römer an das Deutsche",
+      "text": "Die Germanen bauten mit Holz, Lehm und Flechtwerk – das deutsche Wort *Wand* hängt mit *winden* zusammen. Den Steinbau lernten sie von den Römern und übernahmen dabei die Wörter gleich mit: **Mauer** (*mūrus*), **Fenster** (*fenestra*), **Ziegel** (*tēgula*), **Keller** (*cellārium*), **Kammer** (*camera*), **Pforte** (*porta*), **Küche** (*coquīna*), **Kalk** (*calx*), **Mörtel** (*mortārium*) und **Pfeiler** (*pīlārium*). Alles **Lehnwörter**, so gut eingedeutscht, dass man ihnen die Herkunft kaum noch anhört."
+    }
+  },
+  "vokabeln": [
+    {
+      "id": "domus", "lemma": "domus", "formen": "domus, domūs f. (unregelmäßig; Abl. domō)", "wortart": "Substantiv", "genus": "f",
+      "betonung": "dómus", "bedeutung": ["Haus", "Zuhause"],
+      "deutsch": [
+        { "wort": "Dom", "typ": "Lehnwort", "hinweis": "von domus Deī / domus ecclesiae: Haus Gottes, Haus der Gemeinde" },
+        { "wort": "domestiziert", "typ": "Fremdwort", "hinweis": "„ans Haus gewöhnt“: gezähmt" }
+      ],
+      "englisch": [
+        { "wort": "domestic", "typ": "Lehnwort" },
+        { "wort": "dome", "typ": "Lehnwort", "hinweis": "Kuppel, über italienisch „duomo“" }
+      ],
+      "hinweis": "domus ist feminin, obwohl es auf -us endet, und folgt teilweise der 4. Deklination (L21). Merke vorerst: domum – nach Hause, domī – zu Hause, domō – aus dem Haus / im Haus."
+    },
+    {
+      "id": "atrium", "lemma": "ātrium", "formen": "ātrium, ātriī n.", "wortart": "Substantiv", "genus": "n",
+      "betonung": "átrium", "bedeutung": ["Atrium", "Eingangshalle", "Halle"],
+      "deutsch": [{ "wort": "Atrium", "typ": "Fremdwort", "hinweis": "auch: Vorhof des Herzens; Lichthof in moderner Architektur" }],
+      "englisch": [{ "wort": "atrium", "typ": "Lehnwort" }],
+      "hinweis": "Der Überlieferung nach von āter „schwarz“: Die Halle war vom Rauch des Herdfeuers geschwärzt. Ganz sicher ist diese Herleitung nicht."
+    },
+    {
+      "id": "hortus", "lemma": "hortus", "formen": "hortus, hortī m.", "wortart": "Substantiv", "genus": "m",
+      "betonung": "hórtus", "bedeutung": ["Garten"],
+      "deutsch": [{ "wort": "Garten", "typ": "verwandt", "hinweis": "gemeinsame Wurzel: das eingehegte Stück Land" }],
+      "englisch": [
+        { "wort": "garden", "typ": "verwandt", "hinweis": "über das Französische, aber germanischen Ursprungs" },
+        { "wort": "horticulture", "typ": "Lehnwort", "hinweis": "Gartenbau" }
+      ]
+    },
+    {
+      "id": "cubiculum", "lemma": "cubiculum", "formen": "cubiculum, cubiculī n.", "wortart": "Substantiv", "genus": "n",
+      "betonung": "cubículum", "bedeutung": ["Schlafzimmer", "Zimmer"],
+      "deutsch": [],
+      "englisch": [{ "wort": "cubicle", "typ": "Lehnwort", "hinweis": "kleine Kabine, Büro-Abteil" }],
+      "hinweis": "Von cubāre „liegen“."
+    },
+    {
+      "id": "culina", "lemma": "culīna", "formen": "culīna, culīnae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "culína", "bedeutung": ["Küche"],
+      "deutsch": [{ "wort": "kulinarisch", "typ": "Fremdwort" }],
+      "englisch": [{ "wort": "culinary", "typ": "Lehnwort" }],
+      "hinweis": "Das deutsche „Küche“ stammt vom verwandten coquīna; „kochen“ von coquere – beides Lehnwörter."
+    },
+    {
+      "id": "murus", "lemma": "mūrus", "formen": "mūrus, mūrī m.", "wortart": "Substantiv", "genus": "m",
+      "betonung": "múrus", "bedeutung": ["Mauer"],
+      "deutsch": [{ "wort": "Mauer", "typ": "Lehnwort" }],
+      "englisch": [{ "wort": "mural", "typ": "Lehnwort", "hinweis": "Wandgemälde" }]
+    },
+    {
+      "id": "fenestra", "lemma": "fenestra", "formen": "fenestra, fenestrae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "fenéstra", "bedeutung": ["Fenster"],
+      "deutsch": [{ "wort": "Fenster", "typ": "Lehnwort" }],
+      "englisch": [{ "wort": "defenestration", "typ": "Lehnwort", "hinweis": "Fenstersturz – etwa der Prager Fenstersturz 1618" }]
+    },
+    {
+      "id": "tectum", "lemma": "tēctum", "formen": "tēctum, tēctī n.", "wortart": "Substantiv", "genus": "n",
+      "betonung": "téctum", "bedeutung": ["Dach", "Haus"],
+      "deutsch": [
+        { "wort": "Dach", "typ": "verwandt", "hinweis": "Lautverschiebung t → d" },
+        { "wort": "Detektiv", "typ": "Fremdwort", "hinweis": "von dē-tegere „aufdecken“ – derselben Wortfamilie (tegere: bedecken)" }
+      ],
+      "englisch": [
+        { "wort": "thatch", "typ": "verwandt", "hinweis": "Strohdach" },
+        { "wort": "protect", "typ": "Lehnwort", "hinweis": "prō-tegere: schützend bedecken" }
+      ]
+    },
+    {
+      "id": "cella", "lemma": "cella", "formen": "cella, cellae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "célla", "aussprache": "zélla", "bedeutung": ["Kammer", "Vorratsraum", "Zelle"],
+      "deutsch": [
+        { "wort": "Zelle", "typ": "Lehnwort" },
+        { "wort": "Keller", "typ": "Lehnwort", "hinweis": "von cellārium: Vorratsraum" }
+      ],
+      "englisch": [
+        { "wort": "cell", "typ": "Lehnwort" },
+        { "wort": "cellar", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "tegula", "lemma": "tēgula", "formen": "tēgula, tēgulae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "tégula", "bedeutung": ["Ziegel", "Dachziegel"],
+      "deutsch": [{ "wort": "Ziegel", "typ": "Lehnwort" }],
+      "englisch": [{ "wort": "tile", "typ": "Lehnwort", "hinweis": "schon im Altenglischen übernommen" }],
+      "hinweis": "Gehört zu tegere „bedecken“: der Ziegel deckt das Dach."
+    },
+    {
+      "id": "porta", "lemma": "porta", "formen": "porta, portae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "pórta", "bedeutung": ["Tor", "Tür", "Pforte"],
+      "deutsch": [
+        { "wort": "Pforte", "typ": "Lehnwort", "hinweis": "Lautverschiebung p → pf: früh entlehnt" },
+        { "wort": "Portal", "typ": "Fremdwort" }
+      ],
+      "englisch": [{ "wort": "portal", "typ": "Lehnwort" }],
+      "falscherFreund": "porta (Tor) ist nicht portus (Hafen) – auch wenn beide verwandt sind."
+    },
+    {
+      "id": "ianua", "lemma": "iānua", "formen": "iānua, iānuae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "iánua", "aussprache": "jánua", "bedeutung": ["Tür", "Haustür"],
+      "deutsch": [{ "wort": "Januar", "typ": "Fremdwort", "hinweis": "nach Iānus, dem Gott der Türen und Anfänge" }],
+      "englisch": [{ "wort": "janitor", "typ": "Lehnwort", "hinweis": "Hausmeister – lat. iānitor: Türhüter" }]
+    },
+    {
+      "id": "mensa", "lemma": "mēnsa", "formen": "mēnsa, mēnsae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "ménsa", "bedeutung": ["Tisch"],
+      "deutsch": [{ "wort": "Mensa", "typ": "Fremdwort", "hinweis": "Universitätskantine – der „Tisch“ der Studierenden" }],
+      "englisch": []
+    },
+    {
+      "id": "oleum", "lemma": "oleum", "formen": "oleum, oleī n.", "wortart": "Substantiv", "genus": "n",
+      "betonung": "óleum", "bedeutung": ["Öl", "Olivenöl"],
+      "deutsch": [{ "wort": "Öl", "typ": "Lehnwort" }],
+      "englisch": [{ "wort": "oil", "typ": "Lehnwort", "hinweis": "über altfranzösisch „oile“" }],
+      "hinweis": "Öl diente den Römern als Speise, Lampenbrennstoff und Seife zugleich."
+    },
+    {
+      "id": "insula", "lemma": "īnsula", "formen": "īnsula, īnsulae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "ínsula", "bedeutung": ["Insel", "Mietshaus", "Wohnblock"],
+      "deutsch": [
+        { "wort": "Insel", "typ": "Lehnwort" },
+        { "wort": "isolieren", "typ": "Fremdwort", "hinweis": "über italienisch „isola“: zur Insel machen" }
+      ],
+      "englisch": [
+        { "wort": "peninsula", "typ": "Lehnwort", "hinweis": "paene īnsula: „fast eine Insel“" },
+        { "wort": "insulate", "typ": "Lehnwort" }
+      ],
+      "falscherFreund": "In der Stadt Rom ist eine īnsula meist keine Insel, sondern ein mehrstöckiges Mietshaus."
+    },
+    {
+      "id": "vicinus", "lemma": "vīcīnus", "formen": "vīcīnus, vīcīnī m.", "wortart": "Substantiv", "genus": "m",
+      "betonung": "vicínus", "aussprache": "wizínus", "bedeutung": ["Nachbar"],
+      "deutsch": [],
+      "englisch": [{ "wort": "vicinity", "typ": "Lehnwort", "hinweis": "Nachbarschaft, Umgebung" }],
+      "hinweis": "Von vīcus: Dorf, Stadtviertel. Die Nachbarin heißt vīcīna."
+    },
+    {
+      "id": "habitare", "lemma": "habitāre", "formen": "habitō, habitās, habitat …", "wortart": "Verb",
+      "betonung": "habitáre", "bedeutung": ["wohnen", "bewohnen"],
+      "deutsch": [{ "wort": "Habitat", "typ": "Fremdwort", "hinweis": "Lebensraum" }],
+      "englisch": [
+        { "wort": "habitat", "typ": "Lehnwort" },
+        { "wort": "habitation", "typ": "Lehnwort" }
+      ],
+      "hinweis": "Verstärkte Form von habēre (L1): wo man sich dauerhaft „hat“."
+    },
+    {
+      "id": "lavare", "lemma": "lavāre", "formen": "lavō, lavās, lavat …", "wortart": "Verb",
+      "betonung": "laváre", "bedeutung": ["waschen", "baden"],
+      "deutsch": [{ "wort": "Latrine", "typ": "Fremdwort", "hinweis": "von lātrīna, zusammengezogen aus lavātrīna: Waschraum" }],
+      "englisch": [
+        { "wort": "lavatory", "typ": "Lehnwort" },
+        { "wort": "laundry", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "manere", "lemma": "manēre", "formen": "maneō, manēs, manet …", "wortart": "Verb",
+      "betonung": "manére", "bedeutung": ["bleiben", "warten"],
+      "deutsch": [{ "wort": "permanent", "typ": "Fremdwort", "hinweis": "per-manēre: durchgehend bleiben" }],
+      "englisch": [
+        { "wort": "remain", "typ": "Lehnwort" },
+        { "wort": "mansion", "typ": "Lehnwort", "hinweis": "lat. mānsiō: Aufenthalt, Unterkunft" }
+      ]
+    },
+    {
+      "id": "iacere", "lemma": "iacēre", "formen": "iaceō, iacēs, iacet …", "wortart": "Verb",
+      "betonung": "iacére", "aussprache": "jazére", "bedeutung": ["liegen"],
+      "deutsch": [],
+      "englisch": [{ "wort": "adjacent", "typ": "Lehnwort", "hinweis": "angrenzend: „daneben liegend“" }]
+    },
+    {
+      "id": "delectare", "lemma": "dēlectāre", "formen": "dēlectō, dēlectās, dēlectat …", "wortart": "Verb",
+      "betonung": "delectáre", "bedeutung": ["erfreuen", "Freude machen"],
+      "deutsch": [{ "wort": "delektieren", "typ": "Fremdwort", "hinweis": "sich an etwas delektieren: genießen" }],
+      "englisch": [{ "wort": "delight", "typ": "Lehnwort", "hinweis": "das gh kam erst später dazu – aus falscher Analogie zu light" }]
+    },
+    {
+      "id": "ornare", "lemma": "ōrnāre", "formen": "ōrnō, ōrnās, ōrnat …", "wortart": "Verb",
+      "betonung": "ornáre", "bedeutung": ["schmücken", "ausstatten"],
+      "deutsch": [{ "wort": "Ornament", "typ": "Fremdwort" }],
+      "englisch": [
+        { "wort": "ornament", "typ": "Lehnwort" },
+        { "wort": "adorn", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "servare", "lemma": "servāre", "formen": "servō, servās, servat …", "wortart": "Verb",
+      "betonung": "serváre", "bedeutung": ["retten", "bewahren", "bewachen"],
+      "deutsch": [
+        { "wort": "konservieren", "typ": "Fremdwort" },
+        { "wort": "reservieren", "typ": "Fremdwort" }
+      ],
+      "englisch": [
+        { "wort": "preserve", "typ": "Lehnwort" },
+        { "wort": "observe", "typ": "Lehnwort" }
+      ],
+      "falscherFreund": "servāre (retten, bewahren) hat nichts mit servus (Sklave) oder servieren zu tun."
+    },
+    {
+      "id": "laudare", "lemma": "laudāre", "formen": "laudō, laudās, laudat …", "wortart": "Verb",
+      "betonung": "laudáre", "bedeutung": ["loben"],
+      "deutsch": [],
+      "englisch": [
+        { "wort": "laud", "typ": "Lehnwort" },
+        { "wort": "laudable", "typ": "Lehnwort" }
+      ],
+      "hinweis": "Von laus, laudis „Lob“ – bekannt aus der Promotion: summa cum laude, „mit höchstem Lob“."
+    },
+    {
+      "id": "movere", "lemma": "movēre", "formen": "moveō, movēs, movet …", "wortart": "Verb",
+      "betonung": "movére", "bedeutung": ["bewegen", "beeindrucken"],
+      "deutsch": [
+        { "wort": "Motor", "typ": "Fremdwort", "hinweis": "lat. mōtor: Beweger" },
+        { "wort": "mobil", "typ": "Fremdwort" },
+        { "wort": "Motiv", "typ": "Fremdwort", "hinweis": "was jemanden zu etwas bewegt" }
+      ],
+      "englisch": [
+        { "wort": "move", "typ": "Lehnwort" },
+        { "wort": "motor", "typ": "Lehnwort" },
+        { "wort": "emotion", "typ": "Lehnwort", "hinweis": "ē-movēre: herausbewegen, aufwühlen" }
+      ]
+    },
+    {
+      "id": "tacere", "lemma": "tacēre", "formen": "taceō, tacēs, tacet …", "wortart": "Verb",
+      "betonung": "tacére", "aussprache": "tazére", "bedeutung": ["schweigen"],
+      "deutsch": [],
+      "englisch": [
+        { "wort": "tacit", "typ": "Lehnwort", "hinweis": "stillschweigend" },
+        { "wort": "taciturn", "typ": "Lehnwort", "hinweis": "schweigsam" }
+      ],
+      "hinweis": "In Noten steht „tacet“: Dieses Instrument schweigt."
+    },
+    {
+      "id": "in", "lemma": "in", "formen": "Präposition mit Abl. (wo?) oder Akk. (wohin?)", "wortart": "Partikel",
+      "betonung": "in", "bedeutung": ["in", "auf", "an", "nach"],
+      "deutsch": [{ "wort": "in", "typ": "verwandt" }],
+      "englisch": [{ "wort": "in", "typ": "verwandt" }]
+    },
+    {
+      "id": "cum", "lemma": "cum", "formen": "Präposition mit Ablativ", "wortart": "Partikel",
+      "betonung": "cum", "bedeutung": ["mit", "zusammen mit"],
+      "deutsch": [{ "wort": "Kombination", "typ": "Fremdwort", "hinweis": "In Zusammensetzungen wird cum zu com-, con-, co-." }],
+      "englisch": [{ "wort": "cooperate", "typ": "Lehnwort", "hinweis": "co-operārī: zusammenarbeiten" }],
+      "hinweis": "Achtung: cum steht nur bei Personen und Begleitumständen (mit wem?). „Mit einem Werkzeug“ drückt der bloße Ablativ aus."
+    },
+    {
+      "id": "ex", "lemma": "ex / ē", "formen": "Präposition mit Ablativ", "wortart": "Partikel",
+      "betonung": "ex", "bedeutung": ["aus", "von ... her"],
+      "deutsch": [{ "wort": "Ex-", "typ": "Fremdwort", "hinweis": "Ex-Freund: der „Ausgeschiedene“" }],
+      "englisch": [{ "wort": "exit", "typ": "Lehnwort", "hinweis": "lateinisch exit: „er/sie geht hinaus“ – eine Regieanweisung" }],
+      "hinweis": "ē steht nur vor Konsonanten, ex vor Vokalen und Konsonanten."
+    },
+    {
+      "id": "ab", "lemma": "ā / ab", "formen": "Präposition mit Ablativ", "wortart": "Partikel",
+      "betonung": "ab", "bedeutung": ["von", "von ... her", "weg von"],
+      "deutsch": [{ "wort": "ab", "typ": "verwandt" }],
+      "englisch": [{ "wort": "off", "typ": "verwandt" }],
+      "hinweis": "ā steht nur vor Konsonanten, ab vor Vokalen und h."
+    },
+    {
+      "id": "de", "lemma": "dē", "formen": "Präposition mit Ablativ", "wortart": "Partikel",
+      "betonung": "de", "bedeutung": ["von", "von ... herab", "über"],
+      "deutsch": [], "englisch": [],
+      "hinweis": "dē bedeutet auch „über (ein Thema)“: Caesars Bericht heißt Dē bellō Gallicō – Über den Gallischen Krieg."
+    },
+    {
+      "id": "sine", "lemma": "sine", "formen": "Präposition mit Ablativ", "wortart": "Partikel",
+      "betonung": "síne", "bedeutung": ["ohne"],
+      "deutsch": [{ "wort": "Sinekure", "typ": "Fremdwort", "hinweis": "sine cūrā: ein Amt „ohne Sorge“, also ohne Arbeit" }],
+      "englisch": [{ "wort": "sinecure", "typ": "Lehnwort" }]
+    },
+    {
+      "id": "ad", "lemma": "ad", "formen": "Präposition mit Akkusativ", "wortart": "Partikel",
+      "betonung": "ad", "bedeutung": ["zu", "an", "bei", "nach"],
+      "deutsch": [{ "wort": "ad hoc", "typ": "Fremdwort", "hinweis": "„zu diesem (Zweck)“: aus dem Augenblick heraus" }],
+      "englisch": [{ "wort": "at", "typ": "verwandt" }]
+    },
+    {
+      "id": "per", "lemma": "per", "formen": "Präposition mit Akkusativ", "wortart": "Partikel",
+      "betonung": "per", "bedeutung": ["durch", "hindurch"],
+      "deutsch": [{ "wort": "per", "typ": "Fremdwort", "hinweis": "per Post, per Du" }],
+      "englisch": [{ "wort": "percent", "typ": "Lehnwort", "hinweis": "per centum: auf hundert" }]
+    },
+    {
+      "id": "ante", "lemma": "ante", "formen": "Präposition mit Akkusativ", "wortart": "Partikel",
+      "betonung": "ánte", "bedeutung": ["vor"],
+      "deutsch": [{ "wort": "Antwort", "typ": "verwandt", "hinweis": "die Vorsilbe ant- ist verwandt mit ante: die „Gegen-Rede“" }],
+      "englisch": [{ "wort": "a.m.", "typ": "Lehnwort", "hinweis": "ante merīdiem: vor Mittag" }]
+    },
+    {
+      "id": "post", "lemma": "post", "formen": "Präposition mit Akkusativ", "wortart": "Partikel",
+      "betonung": "post", "bedeutung": ["nach", "hinter"],
+      "deutsch": [{ "wort": "Postskriptum", "typ": "Fremdwort", "hinweis": "P. S. – „nach dem Geschriebenen“" }],
+      "englisch": [{ "wort": "p.m.", "typ": "Lehnwort", "hinweis": "post merīdiem: nach Mittag" }]
+    },
+    {
+      "id": "hic-adv", "lemma": "hīc", "formen": "Adverb", "wortart": "Partikel",
+      "betonung": "hic", "bedeutung": ["hier"],
+      "deutsch": [], "englisch": [],
+      "hinweis": "Nicht verwechseln mit hic „dieser“ (kurzes i) – das kommt in Lektion 17."
+    }
+  ],
+  "grammatik": {
+    "titel": "Wo? Womit? Mit wem? – der Ablativ",
+    "abschnitte": [
+      {
+        "ueberschrift": "Ein Fall, den das Deutsche nicht hat",
+        "text": "Der **Ablativ** ist der 6. Fall des Lateinischen. Im Deutschen gibt es ihn nicht – wir übersetzen ihn meist mit einer **Präposition**: „in“, „mit“, „durch“, „von“, „aus“.\n\nDer Ablativ beantwortet vor allem diese Fragen:\n\n– **Wo?** – *in hortō*: im Garten\n– **Womit? Wodurch?** – *rosīs*: mit Rosen\n– **Mit wem?** – *cum amīcō*: mit dem Freund\n– **Woher?** – *ē culīnā*: aus der Küche",
+        "tabellen": [
+          {
+            "titel": "Der Ablativ im Vergleich",
+            "kopf": ["", "a-Dekl.", "o-Dekl. (m.)", "o-Dekl. (n.)"],
+            "zeilen": [
+              ["Nom. Sg.", "culīn-a", "hort-us", "ātri-um"],
+              ["Akk. Sg.", "culīn-am", "hort-um", "ātri-um"],
+              ["Abl. Sg.", "culīn-ā", "hort-ō", "ātri-ō"],
+              ["Nom. Pl.", "culīn-ae", "hort-ī", "ātri-a"],
+              ["Akk. Pl.", "culīn-ās", "hort-ōs", "ātri-a"],
+              ["Abl. Pl.", "culīn-īs", "hort-īs", "ātri-īs"]
+            ]
+          }
+        ]
+      },
+      {
+        "ueberschrift": "Achtung: -a oder -ā?",
+        "text": "Im Singular der a-Deklination unterscheiden sich Nominativ (*culīna*) und Ablativ (*culīnā*) nur durch die Länge des a. In vielen Texten werden die Längen nicht geschrieben – dann hilft der Zusammenhang: Steht eine Präposition wie *in*, *cum* oder *ē* davor, ist es der Ablativ."
+      },
+      {
+        "ueberschrift": "Präpositionen mit Ablativ und mit Akkusativ",
+        "text": "Jede Präposition verlangt einen bestimmten Fall. Die wichtigsten:\n\n– **mit Ablativ**: *cum* (mit), *sine* (ohne), *ā/ab* (von), *ē/ex* (aus), *dē* (von herab, über), *in* (in, auf – **wo?**)\n– **mit Akkusativ**: *ad* (zu, an), *per* (durch), *ante* (vor), *post* (nach, hinter), *in* (in, nach – **wohin?**)\n\nMerksatz für den Ablativ: „**cum, sine, ā, ē, dē** – im Ablativ stehen sie.“",
+        "beispiele": [
+          { "la": "Mārcus cum amīcīs ambulat.", "de": "Marcus geht mit (seinen) Freunden spazieren." },
+          { "la": "Dāvus ē culīnā venit.", "de": "Davus kommt aus der Küche." },
+          { "la": "Servī ad mūrum properant.", "de": "Die Sklaven eilen zur Mauer." },
+          { "la": "Aqua per tēctum fluit.", "de": "Das Wasser fließt durch das Dach." }
+        ]
+      },
+      {
+        "ueberschrift": "in: wo oder wohin?",
+        "text": "*in* kann zwei Fälle haben – genau wie im Deutschen „in dem“ (wo?) und „in den“ (wohin?):",
+        "tabellen": [
+          {
+            "kopf": ["", "Frage", "Latein", "Deutsch"],
+            "zeilen": [
+              ["in + Ablativ", "wo?", "in hortō", "im Garten"],
+              ["in + Akkusativ", "wohin?", "in hortum", "in den Garten"]
+            ]
+          }
+        ]
+      },
+      {
+        "ueberschrift": "Ablativ ohne Präposition: das Mittel",
+        "text": "Womit etwas getan wird, steht im **bloßen Ablativ** – ohne *cum*. Im Deutschen setzen wir „mit“ oder „durch“ ein. *cum* steht dagegen bei Personen: *mit wem?*",
+        "beispiele": [
+          { "la": "Ancilla mēnsam rosīs ōrnat.", "de": "Die Magd schmückt den Tisch mit Rosen." },
+          { "la": "Dōnīs amīcōs dēlectāmus.", "de": "Mit Geschenken erfreuen wir die Freunde." },
+          { "la": "Iūlia cum amīcā cēnat.", "de": "Iulia isst mit ihrer Freundin. (Person → cum)" }
+        ]
+      }
+    ]
+  },
+  "grammatikuebungen": [
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Ablativ Singular:", "zusatz": "hortus", "loesungen": ["horto"], "erklaerung": "o-Deklination: -us → -ō." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Ablativ Singular:", "zusatz": "culīna", "loesungen": ["culina"], "erklaerung": "a-Deklination: -a → -ā (die Länge musst du nicht tippen)." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Ablativ Singular:", "zusatz": "cubiculum", "loesungen": ["cubiculo"], "erklaerung": "Neutrum der o-Deklination: -um → -ō." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Ablativ Plural:", "zusatz": "fenestra", "loesungen": ["fenestris"], "erklaerung": "Ablativ Plural: immer -īs (a- und o-Deklination)." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Ablativ Plural:", "zusatz": "amīcus", "loesungen": ["amicis"], "erklaerung": "Ablativ Plural: -īs." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Übersetze ins Lateinische:", "zusatz": "im Garten", "loesungen": ["in horto"], "erklaerung": "wo? → in + Ablativ: in hortō." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Übersetze ins Lateinische:", "zusatz": "in den Garten", "loesungen": ["in hortum"], "erklaerung": "wohin? → in + Akkusativ: in hortum." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Übersetze ins Lateinische:", "zusatz": "ohne Freunde", "loesungen": ["sine amicis"], "erklaerung": "sine + Ablativ Plural." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Übersetze ins Lateinische:", "zusatz": "zur Mauer", "loesungen": ["ad murum"], "erklaerung": "ad + Akkusativ." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Übersetze ins Lateinische:", "zusatz": "aus der Küche", "loesungen": ["e culina", "ex culina"], "erklaerung": "ē/ex + Ablativ: ē culīnā." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Ergänze die Endung (ganzes Wort):", "zusatz": "Mārcus cum amīc___ (Plural) ambulat.", "platzhalter": "ganzes Wort", "loesungen": ["amicis"], "erklaerung": "cum verlangt den Ablativ: cum amīcīs." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Ergänze die Endung (ganzes Wort):", "zusatz": "Servī per ātri___ properant.", "platzhalter": "ganzes Wort", "loesungen": ["atrium"], "erklaerung": "per verlangt den Akkusativ: per ātrium." },
+    { "typ": "mc", "kategorie": "grammatik", "frage": "Welcher Fall folgt auf diese Präposition?", "zusatz": "sine", "optionen": ["Ablativ", "Akkusativ"], "loesung": 0, "fest": true },
+    { "typ": "mc", "kategorie": "grammatik", "frage": "Welcher Fall folgt auf diese Präposition?", "zusatz": "post", "optionen": ["Ablativ", "Akkusativ"], "loesung": 1, "fest": true },
+    { "typ": "mc", "kategorie": "grammatik", "frage": "Welcher Fall folgt auf diese Präposition?", "zusatz": "ab", "optionen": ["Ablativ", "Akkusativ"], "loesung": 0, "fest": true },
+    { "typ": "mc", "kategorie": "grammatik", "frage": "Welcher Fall folgt auf diese Präposition?", "zusatz": "ad", "optionen": ["Ablativ", "Akkusativ"], "loesung": 1, "fest": true },
+    { "typ": "mc", "kategorie": "grammatik", "frage": "Was bedeutet der Ausdruck?", "zusatz": "in culīnam", "optionen": ["in die Küche (wohin?)", "in der Küche (wo?)", "aus der Küche", "mit der Küche"], "loesung": 0, "fest": true, "erklaerung": "in + Akkusativ (-am) = wohin?" },
+    { "typ": "mc", "kategorie": "grammatik", "frage": "Welche Form ist ein Ablativ?", "optionen": ["mūrō", "mūrum", "mūrus", "mūrōs"], "loesung": 0, "erklaerung": "mūrō: Ablativ Singular (o-Deklination)." },
+    { "typ": "mc", "kategorie": "uebersetzung", "frage": "Wähle die richtige Übersetzung:", "zusatz": "Ancilla mēnsam rosīs ōrnat.", "optionen": ["Die Magd schmückt den Tisch mit Rosen.", "Die Magd schmückt mit dem Tisch die Rosen.", "Die Magd stellt die Rosen auf den Tisch.", "Die Mägde schmücken den Tisch mit Rosen."], "loesung": 0, "erklaerung": "rosīs: bloßer Ablativ des Mittels – womit?" },
+    { "typ": "mc", "kategorie": "uebersetzung", "frage": "Wähle die richtige Übersetzung:", "zusatz": "Quīntus sine amīcīs in cubiculō manet.", "optionen": ["Quintus bleibt ohne Freunde im Schlafzimmer.", "Quintus bleibt mit Freunden im Schlafzimmer.", "Quintus geht ohne Freunde ins Schlafzimmer.", "Die Freunde bleiben ohne Quintus im Schlafzimmer."], "loesung": 0 },
+    { "typ": "mc", "kategorie": "uebersetzung", "frage": "Wähle die richtige Übersetzung:", "zusatz": "Vīcīnī ante iānuam stant et tacent.", "optionen": ["Die Nachbarn stehen vor der Tür und schweigen.", "Der Nachbar steht vor der Tür und schweigt.", "Die Nachbarn stehen hinter der Tür und schweigen.", "Die Nachbarn treten durch die Tür und schweigen."], "loesung": 0 },
+    { "typ": "mc", "kategorie": "falscherFreund", "frage": "Was ist eine īnsula in der Stadt Rom meistens?", "optionen": ["Ein mehrstöckiges Mietshaus", "Eine Insel im Tiber", "Ein Tempel", "Ein Garten"], "loesung": 0, "erklaerung": "īnsula: wörtlich Insel – in Rom meist ein Wohnblock zwischen Straßen." },
+    { "typ": "mc", "kategorie": "falscherFreund", "frage": "Hängt servāre (retten, bewahren) mit servus (Sklave) zusammen?", "optionen": ["Nein, die Ähnlichkeit ist zufällig", "Ja, ein Sklave bewahrt das Haus", "Ja, beide kommen von servieren"], "loesung": 0, "fest": true, "erklaerung": "servāre und servus sind nicht verwandt. Von servāre kommen konservieren, reservieren, preserve." },
+    { "typ": "mc", "kategorie": "falscherFreund", "frage": "Wie hängen hortus und „Garten“ zusammen?", "optionen": ["Sie sind verwandt – gemeinsamer Vorfahr", "„Garten“ ist ein Lehnwort aus hortus", "Gar nicht"], "loesung": 0, "fest": true, "erklaerung": "Beide stammen von einem indogermanischen Wort für das eingehegte Land." }
+  ],
+  "lesetext": {
+    "titel": "In domō",
+    "einleitung": "Marcus zeigt seiner Freundin Iulia das Haus der Familie. Wörter aus früheren Lektionen erkennst du am durchgezogenen Unterstrich.",
+    "absaetze": [
+      "Mārcus et Iūlia in domō sunt. Ecce ātrium! In ātriō imāginēs sunt. Ibi etiam impluvium est: Aqua per tēctum in impluvium fluit.",
+      "Mārcus Iūliam per ātrium in hortum dūcit. In hortō statuae et rosae sunt. Iūlia rosās spectat: „Hortus mē dēlectat!“",
+      "Subitō Dāvus ē culīnā venit: „Domine, cēna parāta est!“ Mārcus: „Iūlia hīc manet et cum familiā cēnat.“",
+      "Nunc omnēs in triclīnium properant. Sed ubi Quīntus est? Quīntus sine cēnā in cubiculō iacet et dormit. Māter: „Quīntus semper dormit!“"
+    ],
+    "uebersetzung": [
+      "Marcus und Iulia sind im Haus. Sieh da, das Atrium! Im Atrium sind die Ahnenbilder. Dort ist auch das Impluvium: Das Wasser fließt durch das Dach in das Becken.",
+      "Marcus führt Iulia durch das Atrium in den Garten. Im Garten sind Statuen und Rosen. Iulia betrachtet die Rosen: „Der Garten gefällt mir (erfreut mich)!“",
+      "Plötzlich kommt Davus aus der Küche: „Herr, das Essen ist fertig!“ Marcus: „Iulia bleibt hier und isst mit der Familie.“",
+      "Jetzt eilen alle ins Speisezimmer. Aber wo ist Quintus? Quintus liegt ohne Essen im Schlafzimmer und schläft. Die Mutter: „Quintus schläft immer!“"
+    ],
+    "formen": {
+      "et": "et", "in": "in", "domo": "domus", "sunt": "esse", "atrium": "atrium", "atrio": "atrium", "ibi": "ibi", "etiam": "etiam",
+      "est": "esse", "aqua": "aqua", "per": "per", "tectum": "tectum", "hortum": "hortus", "horto": "hortus", "hortus": "hortus",
+      "statuae": "statua", "spectat": "spectare", "me": "ego", "delectat": "delectare", "subito": "subito", "e": "ex",
+      "culina": "culina", "hic": "hic-adv", "manet": "manere", "cum": "cum", "familia": "familia", "nunc": "nunc", "sed": "sed",
+      "ubi": "ubi", "sine": "sine", "cubiculo": "cubiculum", "iacet": "iacere", "mater": "mater", "semper": "semper"
+    },
+    "glossen": {
+      "marcus": "Marcus – römischer Vorname",
+      "iulia": "Iulia – Freundin von Marcus (L1)",
+      "iuliam": "Iūliam: Iulia (Akkusativ)",
+      "quintus": "Quintus – Bruder von Marcus",
+      "davus": "Davus – der Sklave der Familie",
+      "ecce": "Sieh da! Schau!",
+      "imagines": "imāginēs: Ahnenbilder (Wachsmasken der Vorfahren)",
+      "impluvium": "impluvium: Becken für Regenwasser im Atrium",
+      "fluit": "fließt",
+      "ducit": "führt",
+      "rosae": "rosa: die Rose",
+      "rosas": "rosās: die Rosen (Akkusativ)",
+      "venit": "kommt",
+      "domine": "Domine: Herr! (Anrede, Vokativ – kommt in Lektion 5)",
+      "cena": "cēna: das Essen, die Hauptmahlzeit",
+      "parata": "parāta: bereit, fertig (von parāre)",
+      "cenat": "isst, speist",
+      "omnes": "omnēs: alle",
+      "triclinium": "triclīnium: Speisezimmer",
+      "properant": "eilen",
+      "dormit": "schläft"
+    },
+    "fragen": [
+      { "typ": "mc", "frage": "Was befindet sich im Atrium?", "optionen": ["Ahnenbilder und ein Wasserbecken", "Statuen und Rosen", "Ein Bett", "Die Küche"], "loesung": 0 },
+      { "typ": "mc", "frage": "Wohin führt Marcus Iulia?", "optionen": ["In den Garten", "In die Küche", "Ins Schlafzimmer", "Auf das Forum"], "loesung": 0 },
+      { "typ": "mc", "frage": "Was meldet Davus?", "optionen": ["Dass das Essen fertig ist", "Dass Quintus schläft", "Dass Gäste kommen", "Dass es regnet"], "loesung": 0 },
+      { "typ": "mc", "frage": "Wo ist Quintus?", "optionen": ["Er liegt im Schlafzimmer und schläft.", "Er ist in der Taverne.", "Er isst mit der Familie.", "Er ist im Garten."], "loesung": 0 }
+    ]
+  },
+  "test": { "bestehenAb": 0.8 }
+}

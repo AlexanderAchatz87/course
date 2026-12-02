@@ -103,4 +103,6 @@ export interface Fortschritt {
   serie: { tage: number; letzterTag: string | null };
   lektionen: Record<string, { schritte: string[]; testBest?: number }>;
   karten: Record<string, Karte>;
+  /** Zum Ausprobieren: alle ausgearbeiteten Lektionen ohne Reihenfolge freischalten */
+  allesFrei?: boolean;
 }

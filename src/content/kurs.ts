@@ -1,5 +1,9 @@
 import type { Lektion } from '../types';
 import lektion01 from './lektion01.json';
+import lektion02 from './lektion02.json';
+import lektion03 from './lektion03.json';
+import lektion04 from './lektion04.json';
+import lektion05 from './lektion05.json';
 
 export interface LektionUebersicht {
   nummer: number;
@@ -17,6 +21,10 @@ export interface Stufe {
 /** Ausgearbeitete Lektionen. Weitere werden hier nach und nach ergänzt. */
 export const LEKTIONEN: Record<number, Lektion> = {
   1: lektion01 as Lektion,
+  2: lektion02 as Lektion,
+  3: lektion03 as Lektion,
+  4: lektion04 as Lektion,
+  5: lektion05 as Lektion,
 };
 
 export const STUFEN: Stufe[] = [

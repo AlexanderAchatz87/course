@@ -1,0 +1,534 @@
+{
+  "id": "l02",
+  "nummer": 2,
+  "titel": "Eine römische Familie",
+  "untertitel": "Akkusativ · Präsens in allen Personen · Personalpronomen",
+  "einstieg": {
+    "titel": "Pater familias, Matrona und Kinder – Familie auf Römisch",
+    "abschnitte": [
+      {
+        "ueberschrift": "Der Hausvater",
+        "text": "An der Spitze jeder römischen *familia* stand der **pater familias**, der Hausvater. Er besaß die *patria potestas*, die väterliche Gewalt: Rechtlich gehörte ihm das gesamte Vermögen, er entschied über Ehen der Kinder und – zumindest in alter Zeit und in der Theorie – sogar über Leben und Tod der Familienmitglieder. Diese Gewalt endete nicht, wenn die Kinder erwachsen wurden: Auch ein vierzigjähriger Senator stand noch unter der Gewalt seines Vaters, solange dieser lebte.\n\nZur *familia* gehörten neben Ehefrau und Kindern auch die Sklaven – erinnere dich an den „falschen Freund“ aus Lektion 1."
+      },
+      {
+        "ueberschrift": "Die Matrona",
+        "text": "Die Ehefrau eines römischen Bürgers hieß **matrona**. Politische Ämter blieben Frauen verschlossen, und rechtlich standen sie lange unter der Vormundschaft eines Mannes. Im Alltag hatte die *matrona* aber eine angesehene Stellung: Sie leitete den Haushalt, beaufsichtigte die Sklaven, erzog die Kinder und empfing Gäste – anders als im klassischen Griechenland zeigten sich römische Frauen selbstverständlich in der Öffentlichkeit."
+      },
+      {
+        "ueberschrift": "Drei Namen für einen Römer",
+        "text": "Ein vornehmer Römer trug meist drei Namen (*tria nomina*), zum Beispiel **Gaius Iulius Caesar**:\n\n– *Gaius* – der Vorname (*praenomen*). Es gab nur rund ein Dutzend gebräuchliche Vornamen, etwa Marcus, Gaius, Lucius oder Quintus („der Fünfte“).\n– *Iulius* – der Familienname (*nomen gentile*) der Sippe, der *gens Iulia*.\n– *Caesar* – ein Beiname (*cognomen*), der einen Zweig der Familie kennzeichnete.\n\nFrauen trugen meist nur die weibliche Form des Familiennamens: Die Tochter eines Iulius hieß *Iulia*, die eines Cornelius *Cornelia*. Hatte eine Familie mehrere Töchter, unterschied man sie zum Beispiel als *maior* (die Ältere) und *minor* (die Jüngere)."
+      },
+      {
+        "ueberschrift": "Vater, father, pater – die Lautverschiebung",
+        "text": "Vergleiche einmal: *pater* – **Vater** – **father**, *frāter* – **Bruder** – **brother**, *tū* – **du** – **thou**. Die Wörter sind **verwandt**: Sie stammen von denselben indogermanischen Vorfahren ab. Dass sie heute unterschiedlich klingen, liegt an der **germanischen Lautverschiebung** (auch „Grimmsches Gesetz“, nach Jacob Grimm): Vor über 2.000 Jahren veränderten die Vorfahren der germanischen Sprachen bestimmte Laute ganz regelmäßig:\n\n– **p → f/v**: *pater* → Vater, father; *piscis* → Fisch, fish; *pēs* → Fuß, foot\n– **t → th/d**: *tū* → du, thou; *trēs* → drei, three\n– **k (c) → h**: *cornū* → Horn, horn; *centum* → hundert, hundred\n\nWenn du diese Regeln kennst, entdeckst du in vielen lateinischen Wörtern plötzlich alte Bekannte. Latein hat dabei meist den älteren Lautstand bewahrt."
+      }
+    ],
+    "merkkasten": {
+      "titel": "Vorsicht, falscher Freund: consilium und Konzil",
+      "text": "*cōnsilium* heißt „Rat, Plan, Beschluss“ – davon kommt englisch *counsel*. Das deutsche **Konzil** (Kirchenversammlung) und englisch *council* stammen dagegen von einem anderen Wort: *concilium*, die Versammlung. Ein einziger Buchstabe macht den Unterschied!"
+    }
+  },
+  "vokabeln": [
+    {
+      "id": "pater", "lemma": "pater", "formen": "pater, patris m. (Deklination folgt in L11)", "wortart": "Substantiv", "genus": "m",
+      "betonung": "páter", "bedeutung": ["Vater"],
+      "deutsch": [
+        { "wort": "Vater", "typ": "verwandt", "hinweis": "germanische Lautverschiebung: p → f/v" },
+        { "wort": "Pater", "typ": "Fremdwort", "hinweis": "Ordensgeistlicher" },
+        { "wort": "Patron", "typ": "Fremdwort", "hinweis": "lat. patronus: Schutzherr" }
+      ],
+      "englisch": [
+        { "wort": "father", "typ": "verwandt" },
+        { "wort": "paternal", "typ": "Lehnwort" },
+        { "wort": "patron", "typ": "Lehnwort" }
+      ],
+      "hinweis": "pater, māter, frāter und soror gehören zur 3. Deklination, die erst in Lektion 11 kommt. Bis dahin brauchst du nur den Nominativ."
+    },
+    {
+      "id": "mater", "lemma": "māter", "formen": "māter, mātris f. (Deklination folgt in L11)", "wortart": "Substantiv", "genus": "f",
+      "betonung": "máter", "bedeutung": ["Mutter"],
+      "deutsch": [
+        { "wort": "Mutter", "typ": "verwandt" },
+        { "wort": "Matrize", "typ": "Fremdwort", "hinweis": "über französisch „matrice“ von lat. matrix" }
+      ],
+      "englisch": [
+        { "wort": "mother", "typ": "verwandt" },
+        { "wort": "maternal", "typ": "Lehnwort" },
+        { "wort": "matrix", "typ": "Lehnwort", "hinweis": "lat. matrix: Muttertier, Gebärmutter – dann: das, worin etwas entsteht" }
+      ]
+    },
+    {
+      "id": "frater", "lemma": "frāter", "formen": "frāter, frātris m. (Deklination folgt in L11)", "wortart": "Substantiv", "genus": "m",
+      "betonung": "fráter", "bedeutung": ["Bruder"],
+      "deutsch": [
+        { "wort": "Bruder", "typ": "verwandt" },
+        { "wort": "fraternisieren", "typ": "Fremdwort", "hinweis": "sich verbrüdern" }
+      ],
+      "englisch": [
+        { "wort": "brother", "typ": "verwandt" },
+        { "wort": "fraternity", "typ": "Lehnwort" },
+        { "wort": "friar", "typ": "Lehnwort", "hinweis": "Mönch, über altfranzösisch „frere“" }
+      ]
+    },
+    {
+      "id": "soror", "lemma": "soror", "formen": "soror, sorōris f. (Deklination folgt in L11)", "wortart": "Substantiv", "genus": "f",
+      "betonung": "sóror", "bedeutung": ["Schwester"],
+      "deutsch": [{ "wort": "Schwester", "typ": "verwandt", "hinweis": "gemeinsame Wurzel *swésōr" }],
+      "englisch": [
+        { "wort": "sister", "typ": "verwandt" },
+        { "wort": "sorority", "typ": "Lehnwort", "hinweis": "Studentinnenverbindung in den USA" }
+      ]
+    },
+    {
+      "id": "domina", "lemma": "domina", "formen": "domina, dominae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "dómina", "bedeutung": ["Herrin", "Hausherrin"],
+      "deutsch": [
+        { "wort": "Dame", "typ": "Fremdwort", "hinweis": "über französisch „dame“" },
+        { "wort": "Madonna", "typ": "Fremdwort", "hinweis": "italienisch „mia donna“: meine Herrin" }
+      ],
+      "englisch": [
+        { "wort": "dame", "typ": "Lehnwort" },
+        { "wort": "madam", "typ": "Lehnwort", "hinweis": "französisch „ma dame“" }
+      ],
+      "hinweis": "Weibliche Form zu dominus (L1)."
+    },
+    {
+      "id": "ancilla", "lemma": "ancilla", "formen": "ancilla, ancillae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "ancílla", "aussprache": "anzílla", "bedeutung": ["Magd", "Sklavin", "Dienerin"],
+      "deutsch": [],
+      "englisch": [{ "wort": "ancillary", "typ": "Lehnwort", "hinweis": "untergeordnet, Hilfs-" }],
+      "hinweis": "Bekannt aus der Bibel: „Ecce ancilla Dominī“ – Siehe, ich bin die Magd des Herrn (Lukas 1,38)."
+    },
+    {
+      "id": "donum", "lemma": "dōnum", "formen": "dōnum, dōnī n.", "wortart": "Substantiv", "genus": "n",
+      "betonung": "dónum", "bedeutung": ["Geschenk", "Gabe"],
+      "deutsch": [{ "wort": "Donation", "typ": "Fremdwort", "hinweis": "Schenkung" }],
+      "englisch": [
+        { "wort": "donation", "typ": "Lehnwort" },
+        { "wort": "donor", "typ": "Lehnwort" }
+      ],
+      "hinweis": "Gehört zu dare „geben“ (in dieser Lektion)."
+    },
+    {
+      "id": "nuntius", "lemma": "nūntius", "formen": "nūntius, nūntiī m.", "wortart": "Substantiv", "genus": "m",
+      "betonung": "núntius", "aussprache": "núnzius", "bedeutung": ["Bote", "Nachricht"],
+      "deutsch": [
+        { "wort": "Nuntius", "typ": "Fremdwort", "hinweis": "Botschafter des Papstes" },
+        { "wort": "Annonce", "typ": "Fremdwort", "hinweis": "über französisch, von lat. annuntiare: ankündigen" }
+      ],
+      "englisch": [
+        { "wort": "announce", "typ": "Lehnwort" },
+        { "wort": "pronounce", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "epistula", "lemma": "epistula", "formen": "epistula, epistulae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "epístula", "bedeutung": ["Brief"],
+      "deutsch": [{ "wort": "Epistel", "typ": "Lehnwort", "hinweis": "Apostelbrief; umgangssprachlich: langer, belehrender Brief" }],
+      "englisch": [{ "wort": "epistle", "typ": "Lehnwort" }],
+      "hinweis": "Ursprünglich griechisch: epistolē."
+    },
+    {
+      "id": "fabula", "lemma": "fābula", "formen": "fābula, fābulae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "fábula", "bedeutung": ["Geschichte", "Erzählung", "Fabel", "Theaterstück"],
+      "deutsch": [
+        { "wort": "Fabel", "typ": "Lehnwort" },
+        { "wort": "fabelhaft", "typ": "Lehnwort" }
+      ],
+      "englisch": [
+        { "wort": "fable", "typ": "Lehnwort" },
+        { "wort": "fabulous", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "consilium", "lemma": "cōnsilium", "formen": "cōnsilium, cōnsiliī n.", "wortart": "Substantiv", "genus": "n",
+      "betonung": "consílium", "bedeutung": ["Rat", "Plan", "Beschluss"],
+      "deutsch": [{ "wort": "Konsilium", "typ": "Fremdwort", "hinweis": "Beratung mehrerer Ärzte" }],
+      "englisch": [{ "wort": "counsel", "typ": "Lehnwort", "hinweis": "über altfranzösisch „conseil“" }],
+      "falscherFreund": "Das Konzil (englisch council) kommt nicht von cōnsilium, sondern von concilium „Versammlung“."
+    },
+    {
+      "id": "negotium", "lemma": "negōtium", "formen": "negōtium, negōtiī n.", "wortart": "Substantiv", "genus": "n",
+      "betonung": "negótium", "aussprache": "negózium", "bedeutung": ["Geschäft", "Aufgabe", "Arbeit"],
+      "deutsch": [],
+      "englisch": [{ "wort": "negotiate", "typ": "Lehnwort", "hinweis": "verhandeln – eigentlich: Geschäfte machen" }],
+      "hinweis": "Wörtlich nec-ōtium: „keine Muße“ – Arbeit ist für die Römer das Gegenteil von Freizeit."
+    },
+    {
+      "id": "otium", "lemma": "ōtium", "formen": "ōtium, ōtiī n.", "wortart": "Substantiv", "genus": "n",
+      "betonung": "ótium", "aussprache": "ózium", "bedeutung": ["Muße", "freie Zeit", "Ruhe"],
+      "deutsch": [],
+      "englisch": [{ "wort": "otiose", "typ": "Lehnwort", "hinweis": "müßig, überflüssig" }],
+      "hinweis": "Für vornehme Römer war ōtium kein Faulenzen, sondern Zeit für Bildung, Lektüre und Philosophie."
+    },
+    {
+      "id": "vita", "lemma": "vīta", "formen": "vīta, vītae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "víta", "bedeutung": ["Leben"],
+      "deutsch": [
+        { "wort": "Vita", "typ": "Fremdwort", "hinweis": "Lebenslauf" },
+        { "wort": "vital", "typ": "Fremdwort" },
+        { "wort": "Vitamin", "typ": "Fremdwort", "hinweis": "1912 gebildet aus vita und „Amin“: lebenswichtiger Stoff" }
+      ],
+      "englisch": [
+        { "wort": "vital", "typ": "Lehnwort" },
+        { "wort": "vitamin", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "cura", "lemma": "cūra", "formen": "cūra, cūrae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "cúra", "bedeutung": ["Sorge", "Pflege", "Fürsorge"],
+      "deutsch": [
+        { "wort": "Kur", "typ": "Lehnwort", "hinweis": "die Pflege der Gesundheit" },
+        { "wort": "Kurator", "typ": "Fremdwort", "hinweis": "jemand, der für etwas sorgt" }
+      ],
+      "englisch": [
+        { "wort": "cure", "typ": "Lehnwort" },
+        { "wort": "curious", "typ": "Lehnwort", "hinweis": "lat. curiosus: sorgfältig, wissbegierig" },
+        { "wort": "accurate", "typ": "Lehnwort", "hinweis": "mit Sorgfalt gemacht" }
+      ]
+    },
+    {
+      "id": "amare", "lemma": "amāre", "formen": "amō, amās, amat …", "wortart": "Verb",
+      "betonung": "amáre", "bedeutung": ["lieben"],
+      "deutsch": [{ "wort": "Amateur", "typ": "Fremdwort", "hinweis": "französisch: Liebhaber – wer etwas aus Liebe tut, nicht für Geld" }],
+      "englisch": [
+        { "wort": "amateur", "typ": "Lehnwort" },
+        { "wort": "amorous", "typ": "Lehnwort", "hinweis": "verliebt; von amor „Liebe“" }
+      ],
+      "hinweis": "Verwandt mit amīcus (L1): Der Freund ist der, den man liebt."
+    },
+    {
+      "id": "vocare", "lemma": "vocāre", "formen": "vocō, vocās, vocat …", "wortart": "Verb",
+      "betonung": "vocáre", "bedeutung": ["rufen", "nennen"],
+      "deutsch": [
+        { "wort": "Vokabel", "typ": "Fremdwort", "hinweis": "lat. vocabulum: Benennung, Wort" },
+        { "wort": "Vokal", "typ": "Fremdwort", "hinweis": "von vōx „Stimme“: der tönende Laut" }
+      ],
+      "englisch": [
+        { "wort": "vocabulary", "typ": "Lehnwort" },
+        { "wort": "vocation", "typ": "Lehnwort", "hinweis": "Berufung" },
+        { "wort": "invoke", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "exspectare", "lemma": "exspectāre", "formen": "exspectō, exspectās, exspectat …", "wortart": "Verb",
+      "betonung": "exspectáre", "bedeutung": ["erwarten", "warten"],
+      "deutsch": [],
+      "englisch": [{ "wort": "expect", "typ": "Lehnwort" }],
+      "hinweis": "ex-spectāre: „hinausschauen“ – wer wartet, hält Ausschau. spectāre kennst du aus Lektion 1."
+    },
+    {
+      "id": "respondere", "lemma": "respondēre", "formen": "respondeō, respondēs, respondet …", "wortart": "Verb",
+      "betonung": "respondére", "bedeutung": ["antworten"],
+      "deutsch": [{ "wort": "Korrespondenz", "typ": "Fremdwort", "hinweis": "Briefwechsel" }],
+      "englisch": [
+        { "wort": "respond", "typ": "Lehnwort" },
+        { "wort": "response", "typ": "Lehnwort" },
+        { "wort": "responsible", "typ": "Lehnwort", "hinweis": "wer antworten, Rechenschaft geben muss" }
+      ]
+    },
+    {
+      "id": "tenere", "lemma": "tenēre", "formen": "teneō, tenēs, tenet …", "wortart": "Verb",
+      "betonung": "tenére", "bedeutung": ["halten", "festhalten", "besitzen"],
+      "deutsch": [{ "wort": "Tenor", "typ": "Fremdwort", "hinweis": "lat. tenor: Haltung, Verlauf; in der Musik die Stimme, die die Melodie „hält“" }],
+      "englisch": [
+        { "wort": "tenant", "typ": "Lehnwort", "hinweis": "Mieter: wer ein Haus „hält“" },
+        { "wort": "contain", "typ": "Lehnwort", "hinweis": "con-tinēre: zusammenhalten" },
+        { "wort": "maintain", "typ": "Lehnwort", "hinweis": "manū tenēre: mit der Hand halten" }
+      ]
+    },
+    {
+      "id": "docere", "lemma": "docēre", "formen": "doceō, docēs, docet …", "wortart": "Verb",
+      "betonung": "docére", "aussprache": "dozére", "bedeutung": ["lehren", "unterrichten"],
+      "deutsch": [
+        { "wort": "Doktor", "typ": "Fremdwort", "hinweis": "lat. doctor: Lehrer" },
+        { "wort": "Dozent", "typ": "Fremdwort", "hinweis": "lat. docens: lehrend" },
+        { "wort": "Doktrin", "typ": "Fremdwort" }
+      ],
+      "englisch": [
+        { "wort": "doctor", "typ": "Lehnwort" },
+        { "wort": "doctrine", "typ": "Lehnwort" },
+        { "wort": "document", "typ": "Lehnwort", "hinweis": "lat. documentum: Lehre, Beweis" }
+      ]
+    },
+    {
+      "id": "monere", "lemma": "monēre", "formen": "moneō, monēs, monet …", "wortart": "Verb",
+      "betonung": "monére", "bedeutung": ["mahnen", "ermahnen", "erinnern"],
+      "deutsch": [
+        { "wort": "Monitor", "typ": "Fremdwort", "hinweis": "lat. monitor: Mahner, Aufpasser" },
+        { "wort": "Monument", "typ": "Fremdwort", "hinweis": "Denkmal – erinnert an etwas" }
+      ],
+      "englisch": [
+        { "wort": "monitor", "typ": "Lehnwort" },
+        { "wort": "monument", "typ": "Lehnwort" },
+        { "wort": "admonish", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "timere", "lemma": "timēre", "formen": "timeō, timēs, timet …", "wortart": "Verb",
+      "betonung": "timére", "bedeutung": ["fürchten", "Angst haben"],
+      "deutsch": [],
+      "englisch": [{ "wort": "timid", "typ": "Lehnwort", "hinweis": "ängstlich, schüchtern" }]
+    },
+    {
+      "id": "debere", "lemma": "dēbēre", "formen": "dēbeō, dēbēs, dēbet …", "wortart": "Verb",
+      "betonung": "debére", "bedeutung": ["müssen", "schulden", "sollen"],
+      "deutsch": [{ "wort": "Debitkarte", "typ": "Fremdwort", "hinweis": "lat. debitum: das Geschuldete" }],
+      "englisch": [
+        { "wort": "debt", "typ": "Lehnwort", "hinweis": "das stumme b wurde nachträglich nach dem Lateinischen eingefügt" },
+        { "wort": "due", "typ": "Lehnwort", "hinweis": "fällig, über altfranzösisch „deu“" }
+      ]
+    },
+    {
+      "id": "parare", "lemma": "parāre", "formen": "parō, parās, parat …", "wortart": "Verb",
+      "betonung": "paráre", "bedeutung": ["bereiten", "vorbereiten", "zubereiten"],
+      "deutsch": [
+        { "wort": "parat", "typ": "Fremdwort", "hinweis": "bereit" },
+        { "wort": "Reparatur", "typ": "Fremdwort", "hinweis": "re-parāre: wiederherstellen" }
+      ],
+      "englisch": [
+        { "wort": "prepare", "typ": "Lehnwort" },
+        { "wort": "repair", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "narrare", "lemma": "nārrāre", "formen": "nārrō, nārrās, nārrat …", "wortart": "Verb",
+      "betonung": "narráre", "bedeutung": ["erzählen"],
+      "deutsch": [{ "wort": "Narrativ", "typ": "Fremdwort", "hinweis": "sinnstiftende Erzählung" }],
+      "englisch": [
+        { "wort": "narrate", "typ": "Lehnwort" },
+        { "wort": "narrator", "typ": "Lehnwort" }
+      ],
+      "falscherFreund": "Mit dem deutschen „Narr“ hat nārrāre nichts zu tun."
+    },
+    {
+      "id": "dare", "lemma": "dare", "formen": "dō, dās, dat, damus, datis, dant", "wortart": "Verb",
+      "betonung": "dáre", "bedeutung": ["geben"],
+      "deutsch": [
+        { "wort": "Daten", "typ": "Fremdwort", "hinweis": "lat. data: das Gegebene" },
+        { "wort": "Datum", "typ": "Fremdwort", "hinweis": "Briefe endeten mit „datum Rōmae …“ – gegeben zu Rom am …" },
+        { "wort": "Dativ", "typ": "Fremdwort", "hinweis": "der „Gebe-Fall“: wem gibt man etwas?" }
+      ],
+      "englisch": [
+        { "wort": "data", "typ": "Lehnwort" },
+        { "wort": "date", "typ": "Lehnwort" }
+      ],
+      "hinweis": "Achtung: Das a ist kurz (damus, datis) – dare gehört trotzdem zur a-Konjugation."
+    },
+    {
+      "id": "errare", "lemma": "errāre", "formen": "errō, errās, errat …", "wortart": "Verb",
+      "betonung": "erráre", "bedeutung": ["irren", "umherirren", "sich irren"],
+      "deutsch": [{ "wort": "erratisch", "typ": "Fremdwort", "hinweis": "unregelmäßig, umherirrend" }],
+      "englisch": [
+        { "wort": "error", "typ": "Lehnwort" },
+        { "wort": "err", "typ": "Lehnwort" }
+      ],
+      "hinweis": "Sprichwort: Errāre hūmānum est – Irren ist menschlich."
+    },
+    {
+      "id": "ego", "lemma": "ego", "formen": "Personalpronomen; Akk. mē", "wortart": "Partikel",
+      "betonung": "égo", "bedeutung": ["ich"],
+      "deutsch": [
+        { "wort": "ich", "typ": "verwandt" },
+        { "wort": "Egoist", "typ": "Fremdwort" }
+      ],
+      "englisch": [
+        { "wort": "I", "typ": "verwandt" },
+        { "wort": "ego", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "tu", "lemma": "tū", "formen": "Personalpronomen; Akk. tē", "wortart": "Partikel",
+      "betonung": "tu", "bedeutung": ["du"],
+      "deutsch": [{ "wort": "du", "typ": "verwandt", "hinweis": "Lautverschiebung t → d" }],
+      "englisch": [{ "wort": "thou", "typ": "verwandt", "hinweis": "altes englisches „du“, Lautverschiebung t → th" }]
+    },
+    {
+      "id": "nos", "lemma": "nōs", "formen": "Personalpronomen; Akk. nōs", "wortart": "Partikel",
+      "betonung": "nos", "bedeutung": ["wir", "uns"],
+      "deutsch": [{ "wort": "uns", "typ": "verwandt" }],
+      "englisch": [{ "wort": "us", "typ": "verwandt" }]
+    },
+    {
+      "id": "vos", "lemma": "vōs", "formen": "Personalpronomen; Akk. vōs", "wortart": "Partikel",
+      "betonung": "vos", "bedeutung": ["ihr", "euch"],
+      "deutsch": [], "englisch": [],
+      "hinweis": "Lebt im Französischen weiter: vous."
+    },
+    {
+      "id": "nunc", "lemma": "nunc", "formen": "Adverb", "wortart": "Partikel",
+      "betonung": "nunc", "bedeutung": ["jetzt", "nun"],
+      "deutsch": [{ "wort": "nun", "typ": "verwandt" }],
+      "englisch": [{ "wort": "now", "typ": "verwandt" }]
+    },
+    {
+      "id": "semper", "lemma": "semper", "formen": "Adverb", "wortart": "Partikel",
+      "betonung": "sémper", "bedeutung": ["immer"],
+      "deutsch": [], "englisch": [],
+      "hinweis": "Bekannt aus Wahlsprüchen: Semper fidēlis – immer treu (Motto der US-Marines)."
+    },
+    {
+      "id": "etiam", "lemma": "etiam", "formen": "Adverb", "wortart": "Partikel",
+      "betonung": "étiam", "aussprache": "éziam", "bedeutung": ["auch", "sogar"],
+      "deutsch": [], "englisch": [],
+      "hinweis": "Aus et + iam. Kam in Lektion 1 schon als Hilfe im Lesetext vor."
+    },
+    {
+      "id": "iam", "lemma": "iam", "formen": "Adverb", "wortart": "Partikel",
+      "betonung": "iam", "aussprache": "jam", "bedeutung": ["schon", "jetzt", "bereits"],
+      "deutsch": [], "englisch": [],
+      "hinweis": "Anlautendes i vor Vokal spricht man wie „j“: iam → „jam“."
+    },
+    {
+      "id": "cur", "lemma": "cūr", "formen": "Fragewort", "wortart": "Partikel",
+      "betonung": "cur", "bedeutung": ["warum"],
+      "deutsch": [], "englisch": []
+    }
+  ],
+  "grammatik": {
+    "titel": "Wen oder was? – und wer handelt?",
+    "abschnitte": [
+      {
+        "ueberschrift": "Der Akkusativ",
+        "text": "Der **Akkusativ** (4. Fall, Frage: *Wen oder was?*) ist der Fall des **direkten Objekts** – also der Person oder Sache, auf die sich die Handlung richtet.\n\nIm Deutschen erkennst du ihn oft nur am Artikel („der Sklave“ → „den Sklaven“). Im Lateinischen trägt das Wort selbst die Akkusativ-Endung.",
+        "tabellen": [
+          {
+            "titel": "Nominativ und Akkusativ",
+            "kopf": ["", "a-Dekl.", "o-Dekl. (m.)", "o-Dekl. (n.)"],
+            "zeilen": [
+              ["Nom. Sg.", "fābul-a", "serv-us", "dōn-um"],
+              ["Akk. Sg.", "fābul-am", "serv-um", "dōn-um"],
+              ["Nom. Pl.", "fābul-ae", "serv-ī", "dōn-a"],
+              ["Akk. Pl.", "fābul-ās", "serv-ōs", "dōn-a"]
+            ]
+          }
+        ],
+        "beispiele": [
+          { "la": "Pater fābulam nārrat.", "de": "Der Vater erzählt eine Geschichte." },
+          { "la": "Dominus servōs vocat.", "de": "Der Herr ruft die Sklaven." },
+          { "la": "Ancilla dōna parat.", "de": "Die Magd bereitet Geschenke vor." }
+        ]
+      },
+      {
+        "ueberschrift": "Merkregel: Neutra",
+        "text": "Bei Neutra sind Nominativ und Akkusativ **immer gleich** – im Singular (*dōnum*) wie im Plural (*dōna*). Ob ein Neutrum Subjekt oder Objekt ist, zeigt dir dann nur der Satzzusammenhang."
+      },
+      {
+        "ueberschrift": "Endungen statt Wortstellung",
+        "text": "Weil die Endung die Rolle im Satz zeigt, ist die Wortstellung im Lateinischen viel freier als im Englischen. Die übliche Reihenfolge ist Subjekt – Objekt – Verb, aber auch das Objekt kann vorne stehen, um es zu betonen. Die Bedeutung bleibt gleich:",
+        "beispiele": [
+          { "la": "Servus dominum salūtat.", "de": "Der Sklave grüßt den Herrn." },
+          { "la": "Dominum servus salūtat.", "de": "Den Herrn grüßt der Sklave. (gleiche Bedeutung!)" },
+          { "la": "Dominus servum salūtat.", "de": "Der Herr grüßt den Sklaven." }
+        ]
+      },
+      {
+        "ueberschrift": "Das Präsens in allen Personen",
+        "text": "Bisher kanntest du die 3. Person. Jetzt kommen „ich“, „du“, „wir“ und „ihr“ dazu. Die **Personalendungen** sind bei allen Verben gleich: **-ō, -s, -t, -mus, -tis, -nt**.\n\nAchtung bei der a-Konjugation: In der 1. Person Singular verschmilzt das a mit der Endung: *voca-ō* → **vocō**. Bei der e-Konjugation bleibt das e erhalten: **moneō**.",
+        "tabellen": [
+          {
+            "titel": "Präsens",
+            "kopf": ["", "a-Konjugation", "e-Konjugation", "esse"],
+            "zeilen": [
+              ["ich", "voc-ō", "mone-ō", "sum"],
+              ["du", "vocā-s", "monē-s", "es"],
+              ["er / sie / es", "voca-t", "mone-t", "est"],
+              ["wir", "vocā-mus", "monē-mus", "sumus"],
+              ["ihr", "vocā-tis", "monē-tis", "estis"],
+              ["sie", "voca-nt", "mone-nt", "sunt"]
+            ]
+          }
+        ]
+      },
+      {
+        "ueberschrift": "Personalpronomen",
+        "text": "Weil die Endung die Person schon zeigt, braucht man *ego, tū, nōs, vōs* nur, wenn man die Person **betonen** oder einen **Gegensatz** ausdrücken will. Im Akkusativ heißen sie *mē* (mich), *tē* (dich), *nōs* (uns), *vōs* (euch).",
+        "beispiele": [
+          { "la": "Labōrō.", "de": "Ich arbeite." },
+          { "la": "Ego labōrō, tū sedēs!", "de": "Ich arbeite, (aber) du sitzt!" },
+          { "la": "Māter nōs vocat.", "de": "Die Mutter ruft uns." },
+          { "la": "Cūr mē nōn exspectās?", "de": "Warum wartest du nicht auf mich?" }
+        ]
+      }
+    ]
+  },
+  "grammatikuebungen": [
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Akkusativ Singular:", "zusatz": "fābula", "loesungen": ["fabulam"], "erklaerung": "a-Deklination: -a → -am." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Akkusativ Singular:", "zusatz": "nūntius", "loesungen": ["nuntium"], "erklaerung": "o-Deklination maskulin: -us → -um." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Akkusativ Singular:", "zusatz": "cōnsilium", "loesungen": ["consilium"], "erklaerung": "Neutrum: Akkusativ = Nominativ." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Akkusativ Plural:", "zusatz": "epistula", "loesungen": ["epistulas"], "erklaerung": "a-Deklination: Akk. Pl. auf -ās." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Akkusativ Plural:", "zusatz": "amīcus", "loesungen": ["amicos"], "erklaerung": "o-Deklination maskulin: Akk. Pl. auf -ōs." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Akkusativ Plural:", "zusatz": "dōnum", "loesungen": ["dona"], "erklaerung": "Neutrum: Akk. Pl. = Nom. Pl. auf -a." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde die 1. Person Singular (ich):", "zusatz": "vocāre", "loesungen": ["voco"], "erklaerung": "a-Konjugation: voca-ō → vocō." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde die 1. Person Singular (ich):", "zusatz": "timēre", "loesungen": ["timeo"], "erklaerung": "e-Konjugation: Das e bleibt: timeō." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde die 2. Person Singular (du):", "zusatz": "nārrāre", "loesungen": ["narras"], "erklaerung": "Endung -s: nārrās." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde die 1. Person Plural (wir):", "zusatz": "respondēre", "loesungen": ["respondemus"], "erklaerung": "Endung -mus: respondēmus." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde die 2. Person Plural (ihr):", "zusatz": "parāre", "loesungen": ["paratis"], "erklaerung": "Endung -tis: parātis." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Wie heißt „wir sind“?", "zusatz": "esse", "loesungen": ["sumus"], "erklaerung": "sum, es, est, sumus, estis, sunt." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Wie heißt „du bist“?", "zusatz": "esse", "loesungen": ["es"], "erklaerung": "sum, es, est, sumus, estis, sunt." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Ergänze die richtige Form:", "zusatz": "Ego fābulam nārr___.", "platzhalter": "ganzes Verb", "loesungen": ["narro"], "erklaerung": "ego → 1. Person Singular: nārrō." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Ergänze die richtige Form:", "zusatz": "Vōs dōna exspect___.", "platzhalter": "ganzes Verb", "loesungen": ["exspectatis"], "erklaerung": "vōs → 2. Person Plural: exspectātis." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Setze das Wort in Klammern in den Akkusativ:", "zusatz": "Dominus (servus) vocat.", "platzhalter": "nur das Wort", "loesungen": ["servum"], "erklaerung": "Wen ruft der Herr? → servum." },
+    { "typ": "mc", "kategorie": "grammatik", "frage": "Bestimme die Form:", "zusatz": "servōs", "optionen": ["Nominativ Plural", "Akkusativ Singular", "Akkusativ Plural", "Nominativ Singular"], "loesung": 2, "fest": true, "erklaerung": "-ōs ist die Endung des Akkusativ Plural (o-Deklination, maskulin)." },
+    { "typ": "mc", "kategorie": "grammatik", "frage": "Wer handelt in diesem Satz?", "zusatz": "Dominam ancilla salūtat.", "optionen": ["die Magd", "die Herrin"], "loesung": 0, "fest": true, "erklaerung": "ancilla ist Nominativ (Subjekt), dominam Akkusativ (Objekt): Die Magd grüßt die Herrin." },
+    { "typ": "mc", "kategorie": "grammatik", "frage": "Welche Person ist das?", "zusatz": "monēmus", "optionen": ["ich", "du", "wir", "ihr"], "loesung": 2, "fest": true, "erklaerung": "-mus = wir." },
+    { "typ": "mc", "kategorie": "uebersetzung", "frage": "Wähle die richtige Übersetzung:", "zusatz": "Fīlium pater vocat.", "optionen": ["Der Vater ruft den Sohn.", "Der Sohn ruft den Vater.", "Der Vater ruft die Söhne.", "Den Vater ruft der Sohn."], "loesung": 0, "erklaerung": "fīlium ist Akkusativ, pater Nominativ – auch wenn fīlium vorne steht." },
+    { "typ": "mc", "kategorie": "uebersetzung", "frage": "Wähle die richtige Übersetzung:", "zusatz": "Cūr nōs nōn exspectātis?", "optionen": ["Warum wartet ihr nicht auf uns?", "Warum warten wir nicht auf euch?", "Wir warten nicht auf euch.", "Warum erwartet ihr uns?"], "loesung": 0 },
+    { "typ": "mc", "kategorie": "uebersetzung", "frage": "Wähle die richtige Übersetzung:", "zusatz": "Māter fābulās nārrat, līberī gaudent.", "optionen": ["Die Mutter erzählt Geschichten, die Kinder freuen sich.", "Die Mutter erzählt eine Geschichte, das Kind freut sich.", "Die Kinder erzählen Geschichten, die Mutter freut sich.", "Die Mutter freut sich über die Geschichten der Kinder."], "loesung": 0 },
+    { "typ": "mc", "kategorie": "falscherFreund", "frage": "Woher stammt das deutsche Wort „Konzil“?", "optionen": ["von concilium „Versammlung“", "von cōnsilium „Rat, Plan“", "von cōnsul „Konsul“", "aus dem Griechischen"], "loesung": 0, "erklaerung": "cōnsilium (Rat) → englisch counsel; concilium (Versammlung) → Konzil, council." },
+    { "typ": "mc", "kategorie": "falscherFreund", "frage": "Warum sind „Vater“ und „pater“ verwandt, obwohl sie verschieden klingen?", "optionen": ["Wegen der germanischen Lautverschiebung p → f/v", "Weil die Germanen das Wort von den Römern übernahmen", "Das ist reiner Zufall", "Weil beide aus dem Griechischen stammen"], "loesung": 0, "fest": true, "erklaerung": "Beide stammen vom selben indogermanischen Wort ab; im Germanischen wurde p regelmäßig zu f." }
+  ],
+  "lesetext": {
+    "titel": "Familia Mārcī",
+    "einleitung": "Marcus aus Lektion 1 ist zu Hause. Wir lernen seine Familie kennen – und seinen Bruder Quintus, den du schon aus der Taverne kennst.",
+    "absaetze": [
+      "Ecce familia! Gāius pater est, Aemilia māter est. Mārcus, Quīntus et Tullia līberī sunt. Etiam servus Dāvus et ancilla Syra ibi sunt.",
+      "Pater fābulam nārrat. Mārcus et Tullia sedent et fābulam exspectant. Sed Quīntus nōn adest. Māter clāmat: „Quīnte, ubi es?“",
+      "Nunc Quīntus intrat et rosam portat. Māter: „Cūr semper errās? Nōs tē exspectāmus!“ Quīntus: „Nōn errō, māter. Dōnum parō: Rosam tibi dō.“",
+      "Aemilia rosam tenet et rīdet. Tullia: „Ego quoque rosam exspectō!“ Quīntus: „Vōs semper dōna exspectātis!“ Nunc omnēs rīdent. Dāvus et Syra cēnam parant."
+    ],
+    "uebersetzung": [
+      "Sieh da, die Familie! Gaius ist der Vater, Aemilia ist die Mutter. Marcus, Quintus und Tullia sind die Kinder. Auch der Sklave Davus und die Magd Syra sind da.",
+      "Der Vater erzählt eine Geschichte. Marcus und Tullia sitzen und warten auf die Geschichte. Aber Quintus ist nicht da. Die Mutter ruft: „Quintus, wo bist du?“",
+      "Jetzt tritt Quintus ein und trägt eine Rose. Die Mutter: „Warum treibst du dich immer herum? Wir warten auf dich!“ Quintus: „Ich treibe mich nicht herum, Mutter. Ich bereite ein Geschenk vor: Ich gebe dir eine Rose.“",
+      "Aemilia hält die Rose und lacht. Tullia: „Ich erwarte auch eine Rose!“ Quintus: „Ihr erwartet immer Geschenke!“ Jetzt lachen alle. Davus und Syra bereiten das Essen zu."
+    ],
+    "formen": {
+      "familia": "familia", "pater": "pater", "est": "esse", "mater": "mater", "et": "et", "sunt": "esse",
+      "etiam": "etiam", "servus": "servus", "ancilla": "ancilla", "ibi": "ibi", "fabulam": "fabula", "narrat": "narrare",
+      "sedent": "sedere", "exspectant": "exspectare", "sed": "sed", "non": "non", "clamat": "clamare", "ubi": "ubi", "es": "esse",
+      "nunc": "nunc", "intrat": "intrare", "portat": "portare", "cur": "cur", "semper": "semper", "erras": "errare",
+      "nos": "nos", "exspectamus": "exspectare", "erro": "errare", "donum": "donum", "paro": "parare", "do": "dare",
+      "tenet": "tenere", "ego": "ego", "exspecto": "exspectare", "vos": "vos", "dona": "donum", "exspectatis": "exspectare",
+      "parant": "parare", "te": "tu"
+    },
+    "glossen": {
+      "ecce": "Sieh da! Schau!",
+      "marci": "Mārcī: des Marcus (Genitiv – kommt in Lektion 4)",
+      "gaius": "Gaius – römischer Vorname",
+      "aemilia": "Aemilia – Frauenname (Familie der Aemilier)",
+      "marcus": "Marcus – römischer Vorname",
+      "quintus": "Quintus – römischer Vorname („der Fünfte“)",
+      "quinte": "Quīnte: Quintus! (Anrede, Vokativ – kommt in Lektion 5)",
+      "tullia": "Tullia – Frauenname (Familie der Tullier)",
+      "liberi": "līberī: die Kinder",
+      "davus": "Davus – typischer Sklavenname",
+      "syra": "Syra – „die Syrerin“, ein Sklavinnenname",
+      "adest": "ist da, ist anwesend",
+      "rosam": "rosa: die Rose",
+      "tibi": "dir (Dativ von tū – kommt in Lektion 4)",
+      "ridet": "lacht",
+      "rident": "lachen",
+      "quoque": "auch (nachgestellt)",
+      "omnes": "omnēs: alle",
+      "cenam": "cēna: das Essen, die Hauptmahlzeit"
+    },
+    "fragen": [
+      { "typ": "mc", "frage": "Wer erzählt eine Geschichte?", "optionen": ["Der Vater", "Die Mutter", "Quintus", "Die Magd Syra"], "loesung": 0 },
+      { "typ": "mc", "frage": "Was bringt Quintus mit?", "optionen": ["Eine Rose", "Einen Brief", "Wein", "Eine Statue"], "loesung": 0 },
+      { "typ": "mc", "frage": "Was sagt Tullia?", "optionen": ["Dass sie auch eine Rose erwartet", "Dass Quintus zu spät ist", "Dass sie Hunger hat", "Dass sie eine Geschichte hören will"], "loesung": 0 },
+      { "typ": "mc", "frage": "Was tun Davus und Syra am Ende?", "optionen": ["Sie bereiten das Essen zu.", "Sie erzählen eine Geschichte.", "Sie lachen.", "Sie suchen Quintus."], "loesung": 0 }
+    ]
+  },
+  "test": { "bestehenAb": 0.8 }
+}

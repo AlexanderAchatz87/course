@@ -1,0 +1,454 @@
+{
+  "id": "l04",
+  "nummer": 4,
+  "titel": "Romulus und Remus",
+  "untertitel": "Genitiv · Dativ · die a- und o-Deklination komplett",
+  "einstieg": {
+    "titel": "Von Troja nach Rom – die Gründungssage",
+    "abschnitte": [
+      {
+        "ueberschrift": "Aeneas, der Flüchtling aus Troja",
+        "text": "Die Römer führten ihre Herkunft auf **Troja** zurück. Als die Griechen die Stadt zerstörten, floh der trojanische Held **Aeneas** mit seinem Vater und seinem Sohn über das Meer. Nach langen Irrfahrten erreichte er **Latium**. Sein Sohn Ascanius gründete die Stadt **Alba Longa**. Diese Geschichte erzählt der Dichter Vergil in seinem großen Epos, der *Aeneis*."
+      },
+      {
+        "ueberschrift": "Zwillinge, ein Fluss und eine Wölfin",
+        "text": "Generationen später herrschte in Alba Longa König **Numitor**. Sein Bruder **Amulius** stürzte ihn und machte Numitors Tochter **Rhea Silvia** zur Vestalin – zur Priesterin, die nicht heiraten durfte. So sollte sie keine Nachkommen haben. Doch der Kriegsgott **Mars** zeugte mit ihr die Zwillinge **Romulus und Remus**.\n\nAmulius ließ die Kinder in einem Korb am Ufer des Tiber aussetzen. Eine **Wölfin** (*lupa*) fand und säugte sie; später zog sie der Hirte **Faustulus** mit seiner Frau Acca Larentia auf. Erwachsen geworden, stürzten die Brüder Amulius und gaben ihrem Großvater Numitor die Herrschaft zurück."
+      },
+      {
+        "ueberschrift": "Die Gründung – und ein Brudermord",
+        "text": "Die Zwillinge wollten dort, wo sie gerettet worden waren, eine eigene Stadt gründen. Wer sollte ihr den Namen geben? Die Götter sollten durch Vogelzeichen entscheiden: Remus sah sechs Geier, Romulus danach zwölf. Beide beanspruchten den Sieg. Als Romulus eine Mauer errichten ließ, sprang Remus spöttisch darüber – und Romulus erschlug ihn. So wurde die Stadt nach Romulus benannt: **Rōma**.\n\nAm ausführlichsten erzählt diese Geschichte der Geschichtsschreiber **Livius** (um Christi Geburt) im ersten Buch seines Werkes *Ab urbe conditā* – „Seit Gründung der Stadt“. Er deutet selbst an, dass manche die „Wölfin“ für eine Frau mit schlechtem Ruf hielten: *lupa* war im Lateinischen auch ein Schimpfwort."
+      }
+    ],
+    "merkkasten": {
+      "titel": "Die Kapitolinische Wölfin",
+      "text": "Die berühmte Bronzefigur der Wölfin in den Kapitolinischen Museen in Rom galt lange als etruskisches Werk aus dem 5. Jahrhundert v. Chr. Neuere Untersuchungen deuten aber darauf hin, dass sie erst im Mittelalter gegossen wurde. Sicher ist: Die beiden Zwillinge unter ihr wurden erst in der Renaissance hinzugefügt."
+    }
+  },
+  "vokabeln": [
+    {
+      "id": "lupus", "lemma": "lupus", "formen": "lupus, lupī m.", "wortart": "Substantiv", "genus": "m",
+      "betonung": "lúpus", "bedeutung": ["Wolf"],
+      "deutsch": [
+        { "wort": "Wolf", "typ": "verwandt", "hinweis": "gemeinsame Wurzel; das lateinische Wort kam vermutlich auf Umwegen aus einer Nachbarsprache" },
+        { "wort": "Lupine", "typ": "Fremdwort", "hinweis": "Pflanze, lat. lupīnus: „Wolfsbohne“" }
+      ],
+      "englisch": [
+        { "wort": "wolf", "typ": "verwandt" },
+        { "wort": "lupine", "typ": "Lehnwort" }
+      ],
+      "hinweis": "Die Wölfin heißt lupa, lupae f."
+    },
+    {
+      "id": "ripa", "lemma": "rīpa", "formen": "rīpa, rīpae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "rípa", "bedeutung": ["Ufer"],
+      "deutsch": [{ "wort": "Riviera", "typ": "Fremdwort", "hinweis": "italienisch: Küste" }],
+      "englisch": [
+        { "wort": "river", "typ": "Lehnwort", "hinweis": "über altfranzösisch „rivere“: das Ufergebiet" },
+        { "wort": "arrive", "typ": "Lehnwort", "hinweis": "ad-rīpāre: ans Ufer kommen" }
+      ]
+    },
+    {
+      "id": "silva", "lemma": "silva", "formen": "silva, silvae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "sílva", "bedeutung": ["Wald"],
+      "deutsch": [
+        { "wort": "Silvester", "typ": "Fremdwort", "hinweis": "nach Papst Silvester, dessen Name „der Waldmann“ bedeutet" },
+        { "wort": "Transsilvanien", "typ": "Fremdwort", "hinweis": "„das Land jenseits des Waldes“" }
+      ],
+      "englisch": [{ "wort": "sylvan", "typ": "Lehnwort", "hinweis": "waldig, Wald-" }]
+    },
+    {
+      "id": "fluvius", "lemma": "fluvius", "formen": "fluvius, fluviī m.", "wortart": "Substantiv", "genus": "m",
+      "betonung": "flúvius", "bedeutung": ["Fluss"],
+      "deutsch": [{ "wort": "Fluid", "typ": "Fremdwort", "hinweis": "Wortfamilie von fluere „fließen“" }],
+      "englisch": [{ "wort": "fluvial", "typ": "Lehnwort", "hinweis": "Fluss-" }]
+    },
+    {
+      "id": "regnum", "lemma": "rēgnum", "formen": "rēgnum, rēgnī n.", "wortart": "Substantiv", "genus": "n",
+      "betonung": "régnum", "bedeutung": ["Königreich", "Herrschaft", "Königsherrschaft"],
+      "deutsch": [{ "wort": "Interregnum", "typ": "Fremdwort", "hinweis": "Zwischenherrschaft, Zeit ohne Herrscher" }],
+      "englisch": [{ "wort": "reign", "typ": "Lehnwort", "hinweis": "über altfranzösisch „reigne“" }],
+      "hinweis": "Gehört zu rēx, rēgis „König“ (L11)."
+    },
+    {
+      "id": "geminus", "lemma": "geminus", "formen": "geminus, geminī m.", "wortart": "Substantiv", "genus": "m",
+      "betonung": "géminus", "bedeutung": ["Zwilling"],
+      "deutsch": [{ "wort": "Gemini", "typ": "Fremdwort", "hinweis": "Sternbild der Zwillinge" }],
+      "englisch": [{ "wort": "Gemini", "typ": "Lehnwort" }],
+      "hinweis": "Meist im Plural: geminī – die Zwillinge."
+    },
+    {
+      "id": "deus", "lemma": "deus", "formen": "deus, deī m.", "wortart": "Substantiv", "genus": "m",
+      "betonung": "déus", "bedeutung": ["Gott", "Gottheit"],
+      "deutsch": [{ "wort": "adieu", "typ": "Fremdwort", "hinweis": "französisch „à Dieu“: (ich befehle dich) Gott" }],
+      "englisch": [
+        { "wort": "deity", "typ": "Lehnwort" },
+        { "wort": "Tuesday", "typ": "verwandt", "hinweis": "Tag des germanischen Gottes Tiw – sein Name geht auf dieselbe Wurzel wie deus zurück" }
+      ],
+      "hinweis": "Die Göttin heißt dea, deae f. (L5)."
+    },
+    {
+      "id": "periculum", "lemma": "perīculum", "formen": "perīculum, perīculī n.", "wortart": "Substantiv", "genus": "n",
+      "betonung": "perículum", "bedeutung": ["Gefahr"],
+      "deutsch": [],
+      "englisch": [{ "wort": "peril", "typ": "Lehnwort", "hinweis": "über altfranzösisch „peril“" }]
+    },
+    {
+      "id": "animus", "lemma": "animus", "formen": "animus, animī m.", "wortart": "Substantiv", "genus": "m",
+      "betonung": "ánimus", "bedeutung": ["Geist", "Mut", "Sinn", "Gesinnung"],
+      "deutsch": [],
+      "englisch": [
+        { "wort": "animosity", "typ": "Lehnwort", "hinweis": "Feindseligkeit: zu viel „Mut“" },
+        { "wort": "unanimous", "typ": "Lehnwort", "hinweis": "ūnanimus: „eines Sinnes“, einstimmig" }
+      ],
+      "hinweis": "Verwandt mit anima „Seele, Atem“ – daher animieren und Animation."
+    },
+    {
+      "id": "ira", "lemma": "īra", "formen": "īra, īrae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "íra", "bedeutung": ["Zorn", "Wut"],
+      "deutsch": [],
+      "englisch": [
+        { "wort": "ire", "typ": "Lehnwort" },
+        { "wort": "irate", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "gladius", "lemma": "gladius", "formen": "gladius, gladiī m.", "wortart": "Substantiv", "genus": "m",
+      "betonung": "gládius", "bedeutung": ["Schwert"],
+      "deutsch": [
+        { "wort": "Gladiator", "typ": "Fremdwort", "hinweis": "Schwertkämpfer" },
+        { "wort": "Gladiole", "typ": "Fremdwort", "hinweis": "gladiolus: „Schwertchen“ – nach der Blattform" }
+      ],
+      "englisch": [{ "wort": "gladiator", "typ": "Lehnwort" }]
+    },
+    {
+      "id": "victoria", "lemma": "victōria", "formen": "victōria, victōriae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "victória", "bedeutung": ["Sieg"],
+      "deutsch": [{ "wort": "Viktoria", "typ": "Fremdwort", "hinweis": "Name; auch die Siegesgöttin" }],
+      "englisch": [{ "wort": "victory", "typ": "Lehnwort" }]
+    },
+    {
+      "id": "signum", "lemma": "signum", "formen": "signum, signī n.", "wortart": "Substantiv", "genus": "n",
+      "betonung": "sígnum", "bedeutung": ["Zeichen", "Merkmal", "Feldzeichen"],
+      "deutsch": [
+        { "wort": "Segen", "typ": "Lehnwort", "hinweis": "früh entlehnt: das Kreuzzeichen" },
+        { "wort": "Signal", "typ": "Fremdwort" }
+      ],
+      "englisch": [
+        { "wort": "sign", "typ": "Lehnwort" },
+        { "wort": "signal", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "auxilium", "lemma": "auxilium", "formen": "auxilium, auxiliī n.", "wortart": "Substantiv", "genus": "n",
+      "betonung": "auxílium", "bedeutung": ["Hilfe"],
+      "deutsch": [],
+      "englisch": [{ "wort": "auxiliary", "typ": "Lehnwort", "hinweis": "Hilfs- (auxiliary verb: Hilfsverb)" }],
+      "hinweis": "Im Plural auxilia auch: Hilfstruppen."
+    },
+    {
+      "id": "imperium", "lemma": "imperium", "formen": "imperium, imperiī n.", "wortart": "Substantiv", "genus": "n",
+      "betonung": "impérium", "bedeutung": ["Befehl", "Herrschaft", "Reich", "Befehlsgewalt"],
+      "deutsch": [{ "wort": "Imperium", "typ": "Fremdwort" }],
+      "englisch": [
+        { "wort": "empire", "typ": "Lehnwort", "hinweis": "über altfranzösisch" },
+        { "wort": "imperial", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "terra", "lemma": "terra", "formen": "terra, terrae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "térra", "bedeutung": ["Erde", "Land"],
+      "deutsch": [
+        { "wort": "Terrasse", "typ": "Fremdwort", "hinweis": "über französisch: aufgeschüttete Erde" },
+        { "wort": "Territorium", "typ": "Fremdwort" }
+      ],
+      "englisch": [
+        { "wort": "territory", "typ": "Lehnwort" },
+        { "wort": "terrier", "typ": "Lehnwort", "hinweis": "der Hund, der in der Erde nach Füchsen gräbt" }
+      ]
+    },
+    {
+      "id": "campus", "lemma": "campus", "formen": "campus, campī m.", "wortart": "Substantiv", "genus": "m",
+      "betonung": "cámpus", "bedeutung": ["Feld", "freier Platz"],
+      "deutsch": [
+        { "wort": "Kampf", "typ": "Lehnwort", "hinweis": "früh entlehnt: zuerst das Feld, auf dem man kämpft" },
+        { "wort": "Campus", "typ": "Fremdwort" }
+      ],
+      "englisch": [
+        { "wort": "camp", "typ": "Lehnwort" },
+        { "wort": "champion", "typ": "Lehnwort", "hinweis": "der Kämpfer auf dem Feld" }
+      ],
+      "hinweis": "Der Campus Mārtius, das Marsfeld, war in Rom Übungsplatz und Versammlungsort."
+    },
+    {
+      "id": "filia", "lemma": "fīlia", "formen": "fīlia, fīliae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "fília", "bedeutung": ["Tochter"],
+      "deutsch": [], "englisch": [],
+      "hinweis": "Weibliche Form zu fīlius (L1) – dort findest du Filiale und filial. Achtung: Dativ und Ablativ Plural lauten fīliābus, um sie von fīliīs (den Söhnen) zu unterscheiden."
+    },
+    {
+      "id": "lacrima", "lemma": "lacrima", "formen": "lacrima, lacrimae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "lácrima", "bedeutung": ["Träne"],
+      "deutsch": [{ "wort": "Zähre", "typ": "verwandt", "hinweis": "altes, poetisches Wort für Träne; Altlatein: dacruma" }],
+      "englisch": [
+        { "wort": "tear", "typ": "verwandt" },
+        { "wort": "lachrymose", "typ": "Lehnwort", "hinweis": "weinerlich" }
+      ]
+    },
+    {
+      "id": "fama", "lemma": "fāma", "formen": "fāma, fāmae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "fáma", "bedeutung": ["Gerücht", "Ruf", "Ruhm"],
+      "deutsch": [{ "wort": "famos", "typ": "Fremdwort", "hinweis": "umgangssprachlich: großartig – eigentlich „berühmt“" }],
+      "englisch": [
+        { "wort": "fame", "typ": "Lehnwort" },
+        { "wort": "famous", "typ": "Lehnwort" },
+        { "wort": "infamous", "typ": "Lehnwort", "hinweis": "berüchtigt" }
+      ]
+    },
+    {
+      "id": "necare", "lemma": "necāre", "formen": "necō, necās, necat …", "wortart": "Verb",
+      "betonung": "necáre", "aussprache": "nekáre", "bedeutung": ["töten"],
+      "deutsch": [],
+      "englisch": [{ "wort": "internecine", "typ": "Lehnwort", "hinweis": "mörderisch, sich gegenseitig vernichtend" }],
+      "hinweis": "Von nex, necis „Mord, gewaltsamer Tod“."
+    },
+    {
+      "id": "pugnare", "lemma": "pugnāre", "formen": "pugnō, pugnās, pugnat …", "wortart": "Verb",
+      "betonung": "pugnáre", "bedeutung": ["kämpfen"],
+      "deutsch": [],
+      "englisch": [{ "wort": "pugnacious", "typ": "Lehnwort", "hinweis": "streitlustig" }],
+      "hinweis": "Von pugnus „Faust“: ursprünglich der Faustkampf."
+    },
+    {
+      "id": "liberare", "lemma": "līberāre", "formen": "līberō, līberās, līberat …", "wortart": "Verb",
+      "betonung": "liberáre", "bedeutung": ["befreien"],
+      "deutsch": [{ "wort": "liberal", "typ": "Fremdwort", "hinweis": "Wortfamilie von līber „frei“" }],
+      "englisch": [{ "wort": "liberate", "typ": "Lehnwort" }]
+    },
+    {
+      "id": "superare", "lemma": "superāre", "formen": "superō, superās, superat …", "wortart": "Verb",
+      "betonung": "superáre", "bedeutung": ["übertreffen", "besiegen", "überwinden"],
+      "deutsch": [{ "wort": "super", "typ": "Fremdwort", "hinweis": "lat. super: über, darüber hinaus" }],
+      "englisch": [{ "wort": "insuperable", "typ": "Lehnwort", "hinweis": "unüberwindlich" }]
+    },
+    {
+      "id": "occupare", "lemma": "occupāre", "formen": "occupō, occupās, occupat …", "wortart": "Verb",
+      "betonung": "occupáre", "bedeutung": ["besetzen", "einnehmen", "an sich reißen"],
+      "deutsch": [{ "wort": "okkupieren", "typ": "Fremdwort" }],
+      "englisch": [{ "wort": "occupy", "typ": "Lehnwort" }]
+    },
+    {
+      "id": "aedificare", "lemma": "aedificāre", "formen": "aedificō, aedificās, aedificat …", "wortart": "Verb",
+      "betonung": "aedificáre", "aussprache": "ädifikáre", "bedeutung": ["bauen", "errichten"],
+      "deutsch": [],
+      "englisch": [
+        { "wort": "edifice", "typ": "Lehnwort", "hinweis": "Gebäude" },
+        { "wort": "edify", "typ": "Lehnwort", "hinweis": "erbauen – auch im übertragenen Sinn" }
+      ],
+      "hinweis": "Aus aedēs (Tempel, Haus) + facere (machen)."
+    },
+    {
+      "id": "iuvare", "lemma": "iuvāre", "formen": "iuvō, iuvās, iuvat …", "wortart": "Verb",
+      "betonung": "iuváre", "aussprache": "juwáre", "bedeutung": ["unterstützen", "helfen", "erfreuen"],
+      "deutsch": [{ "wort": "Adjutant", "typ": "Fremdwort", "hinweis": "Gehilfe eines Offiziers, von adiūtāre" }],
+      "englisch": [{ "wort": "aid", "typ": "Lehnwort", "hinweis": "über altfranzösisch „aidier“ von adiūtāre" }],
+      "hinweis": "iuvāre steht mit dem Akkusativ: amīcum iuvō – ich helfe dem Freund."
+    },
+    {
+      "id": "iubere", "lemma": "iubēre", "formen": "iubeō, iubēs, iubet …", "wortart": "Verb",
+      "betonung": "iubére", "aussprache": "jubére", "bedeutung": ["befehlen", "auffordern"],
+      "deutsch": [], "englisch": [],
+      "hinweis": "Mit Akkusativ und Infinitiv: Amūlius servōs geminōs necāre iubet – Amulius befiehlt den Sklaven, die Zwillinge zu töten."
+    },
+    {
+      "id": "nuntiare", "lemma": "nūntiāre", "formen": "nūntiō, nūntiās, nūntiat …", "wortart": "Verb",
+      "betonung": "nuntiáre", "aussprache": "nunziáre", "bedeutung": ["melden", "verkünden"],
+      "deutsch": [{ "wort": "denunzieren", "typ": "Fremdwort", "hinweis": "anzeigen, verraten" }],
+      "englisch": [{ "wort": "denounce", "typ": "Lehnwort" }],
+      "hinweis": "Gehört zu nūntius „Bote, Nachricht“ (L2)."
+    },
+    {
+      "id": "tum", "lemma": "tum", "formen": "Adverb", "wortart": "Partikel",
+      "betonung": "tum", "bedeutung": ["dann", "da", "damals"],
+      "deutsch": [], "englisch": []
+    },
+    {
+      "id": "deinde", "lemma": "deinde", "formen": "Adverb", "wortart": "Partikel",
+      "betonung": "déinde", "bedeutung": ["dann", "darauf", "danach"],
+      "deutsch": [], "englisch": []
+    },
+    {
+      "id": "postea", "lemma": "posteā", "formen": "Adverb", "wortart": "Partikel",
+      "betonung": "póstea", "bedeutung": ["später", "nachher"],
+      "deutsch": [], "englisch": [],
+      "hinweis": "Aus post + eā: „nach diesem“."
+    },
+    {
+      "id": "quod", "lemma": "quod", "formen": "Konjunktion", "wortart": "Partikel",
+      "betonung": "quod", "bedeutung": ["weil", "dass"],
+      "deutsch": [], "englisch": [],
+      "hinweis": "Bekannt aus der Mathematik: q. e. d. – quod erat dēmōnstrandum, „was zu beweisen war“. Dort ist quod ein Pronomen."
+    },
+    {
+      "id": "ita", "lemma": "ita", "formen": "Adverb", "wortart": "Partikel",
+      "betonung": "íta", "bedeutung": ["so", "auf diese Weise"],
+      "deutsch": [], "englisch": []
+    },
+    {
+      "id": "itaque", "lemma": "itaque", "formen": "Konjunktion", "wortart": "Partikel",
+      "betonung": "ítaque", "bedeutung": ["deshalb", "daher"],
+      "deutsch": [], "englisch": []
+    },
+    {
+      "id": "neque", "lemma": "neque", "formen": "Konjunktion", "wortart": "Partikel",
+      "betonung": "néque", "bedeutung": ["und nicht", "auch nicht", "nicht einmal"],
+      "deutsch": [], "englisch": [],
+      "hinweis": "neque … neque … = weder … noch …"
+    },
+    {
+      "id": "autem", "lemma": "autem", "formen": "Konjunktion (nachgestellt)", "wortart": "Partikel",
+      "betonung": "áutem", "bedeutung": ["aber", "jedoch"],
+      "deutsch": [], "englisch": [],
+      "hinweis": "autem steht nie am Satzanfang, sondern an zweiter Stelle: Remus autem … – Remus aber …"
+    }
+  ],
+  "grammatik": {
+    "titel": "Wessen? Wem? – Genitiv und Dativ",
+    "abschnitte": [
+      {
+        "ueberschrift": "Der Genitiv: Wessen?",
+        "text": "Der **Genitiv** (2. Fall) zeigt meist, **wem etwas gehört** oder **wozu etwas gehört**. Er steht im Lateinischen oft hinter dem Wort, das er näher bestimmt.",
+        "beispiele": [
+          { "la": "fīlia Numitōris", "de": "die Tochter des Numitor" },
+          { "la": "rīpa fluviī", "de": "das Ufer des Flusses" },
+          { "la": "īra deōrum", "de": "der Zorn der Götter" }
+        ]
+      },
+      {
+        "ueberschrift": "Der Dativ: Wem?",
+        "text": "Der **Dativ** (3. Fall) bezeichnet meist die Person, **der etwas gegeben, gesagt oder gezeigt** wird – das indirekte Objekt. Erinnerst du dich an *dare* aus Lektion 2? Der Dativ ist der „Gebe-Fall“.",
+        "beispiele": [
+          { "la": "Lupa geminīs auxilium dat.", "de": "Die Wölfin gibt den Zwillingen Hilfe." },
+          { "la": "Servus dominō nūntium nārrat.", "de": "Der Sklave erzählt dem Herrn die Nachricht." }
+        ]
+      },
+      {
+        "ueberschrift": "Die a- und o-Deklination komplett",
+        "text": "Mit Genitiv und Dativ kennst du jetzt fast alle Fälle. Nur der Vokativ (die Anrede) fehlt noch – er kommt in Lektion 5.",
+        "tabellen": [
+          {
+            "titel": "Singular",
+            "kopf": ["", "a-Dekl. (f.)", "o-Dekl. (m.)", "o-Dekl. (n.)"],
+            "zeilen": [
+              ["Nominativ", "silv-a", "lup-us", "rēgn-um"],
+              ["Genitiv", "silv-ae", "lup-ī", "rēgn-ī"],
+              ["Dativ", "silv-ae", "lup-ō", "rēgn-ō"],
+              ["Akkusativ", "silv-am", "lup-um", "rēgn-um"],
+              ["Ablativ", "silv-ā", "lup-ō", "rēgn-ō"]
+            ]
+          },
+          {
+            "titel": "Plural",
+            "kopf": ["", "a-Dekl. (f.)", "o-Dekl. (m.)", "o-Dekl. (n.)"],
+            "zeilen": [
+              ["Nominativ", "silv-ae", "lup-ī", "rēgn-a"],
+              ["Genitiv", "silv-ārum", "lup-ōrum", "rēgn-ōrum"],
+              ["Dativ", "silv-īs", "lup-īs", "rēgn-īs"],
+              ["Akkusativ", "silv-ās", "lup-ōs", "rēgn-a"],
+              ["Ablativ", "silv-īs", "lup-īs", "rēgn-īs"]
+            ]
+          }
+        ]
+      },
+      {
+        "ueberschrift": "Mehrdeutige Endungen",
+        "text": "Einige Endungen kommen mehrfach vor. Welcher Fall gemeint ist, entscheidet der Zusammenhang:\n\n– **-ae**: Genitiv Sg., Dativ Sg. oder Nominativ Pl. (a-Dekl.)\n– **-ī**: Genitiv Sg. oder Nominativ Pl. (o-Dekl., m.)\n– **-ō**: Dativ Sg. oder Ablativ Sg. (o-Dekl.)\n– **-īs**: Dativ Pl. oder Ablativ Pl. (beide Deklinationen)\n\nTipp: Frage beim Übersetzen zuerst nach dem Verb. *dare*, *nārrāre* oder *nūntiāre* verlangen oft einen Dativ (wem?). Steht ein Substantiv direkt neben einem anderen, ist es oft ein Genitiv (wessen?)."
+      },
+      {
+        "ueberschrift": "Woher kommen die Namen der Fälle?",
+        "text": "Die Fachbegriffe sind selbst Latein: **Nominativ** von *nōmināre* (nennen), **Genitiv** von *genus* (Herkunft), **Dativ** von *dare* (geben), **Akkusativ** von *accūsāre* (anklagen – eigentlich ein Übersetzungsfehler aus dem Griechischen), **Ablativ** von *auferre* (wegtragen)."
+      }
+    ]
+  },
+  "grammatikuebungen": [
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Genitiv Singular:", "zusatz": "silva", "loesungen": ["silvae"], "erklaerung": "a-Deklination: Genitiv Sg. auf -ae." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Genitiv Singular:", "zusatz": "fluvius", "loesungen": ["fluvii"], "erklaerung": "o-Deklination: Genitiv Sg. auf -ī." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Genitiv Plural:", "zusatz": "deus", "loesungen": ["deorum"], "erklaerung": "o-Deklination: Genitiv Pl. auf -ōrum." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Genitiv Plural:", "zusatz": "lacrima", "loesungen": ["lacrimarum"], "erklaerung": "a-Deklination: Genitiv Pl. auf -ārum." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Dativ Singular:", "zusatz": "lupus", "loesungen": ["lupo"], "erklaerung": "o-Deklination: Dativ Sg. auf -ō." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Dativ Singular:", "zusatz": "terra", "loesungen": ["terrae"], "erklaerung": "a-Deklination: Dativ Sg. auf -ae." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Dativ Plural:", "zusatz": "geminus", "loesungen": ["geminis"], "erklaerung": "Dativ Pl.: -īs." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Übersetze ins Lateinische:", "zusatz": "das Ufer des Flusses", "loesungen": ["ripa fluvii"], "erklaerung": "fluvius im Genitiv: rīpa fluviī." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Übersetze ins Lateinische:", "zusatz": "der Zorn der Götter", "loesungen": ["ira deorum"], "erklaerung": "deus im Genitiv Plural: īra deōrum." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Setze das Wort in Klammern in den Dativ:", "zusatz": "Lupa (geminī) auxilium dat.", "platzhalter": "nur das Wort", "loesungen": ["geminis"], "erklaerung": "Wem gibt die Wölfin Hilfe? → geminīs." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Setze das Wort in Klammern in den Genitiv:", "zusatz": "Fāma (victōria) ad Rōmam venit.", "platzhalter": "nur das Wort", "loesungen": ["victoriae"], "erklaerung": "Die Nachricht wessen? → des Sieges: victōriae." },
+    { "typ": "mc", "kategorie": "grammatik", "frage": "Welche Fälle kann diese Form sein?", "zusatz": "silvae", "optionen": ["Genitiv Sg., Dativ Sg. oder Nominativ Pl.", "nur Nominativ Plural", "Ablativ Singular", "Akkusativ Plural"], "loesung": 0, "fest": true, "erklaerung": "-ae ist dreideutig – der Zusammenhang entscheidet." },
+    { "typ": "mc", "kategorie": "grammatik", "frage": "Welche Fälle kann diese Form sein?", "zusatz": "lupō", "optionen": ["Dativ oder Ablativ Singular", "Genitiv Singular", "Nominativ Plural", "Akkusativ Singular"], "loesung": 0, "fest": true },
+    { "typ": "mc", "kategorie": "grammatik", "frage": "Bestimme die Form:", "zusatz": "rēgnōrum", "optionen": ["Genitiv Plural", "Dativ Plural", "Akkusativ Singular", "Genitiv Singular"], "loesung": 0, "fest": true },
+    { "typ": "mc", "kategorie": "grammatik", "frage": "In welchem Fall steht „geminīs“?", "zusatz": "Lupa geminīs auxilium dat.", "optionen": ["Dativ", "Ablativ", "Genitiv", "Nominativ"], "loesung": 0, "fest": true, "erklaerung": "dare verlangt einen Dativ: wem gibt sie Hilfe? – den Zwillingen." },
+    { "typ": "mc", "kategorie": "grammatik", "frage": "In welchem Fall steht „deī“?", "zusatz": "Fīlius deī in silvā est.", "optionen": ["Genitiv", "Nominativ", "Dativ", "Ablativ"], "loesung": 0, "fest": true, "erklaerung": "Der Sohn wessen? – des Gottes. Nominativ Plural ergibt hier keinen Sinn, weil fīlius schon Subjekt ist und est im Singular steht." },
+    { "typ": "mc", "kategorie": "uebersetzung", "frage": "Wähle die richtige Übersetzung:", "zusatz": "Rōmulus et Remus Numitōrī rēgnum dant.", "optionen": ["Romulus und Remus geben Numitor die Herrschaft.", "Numitor gibt Romulus und Remus die Herrschaft.", "Romulus und Remus nehmen Numitor die Herrschaft.", "Romulus und Remus herrschen über Numitor."], "loesung": 0 },
+    { "typ": "mc", "kategorie": "uebersetzung", "frage": "Wähle die richtige Übersetzung:", "zusatz": "Servī īram dominī timent.", "optionen": ["Die Sklaven fürchten den Zorn des Herrn.", "Der Herr fürchtet den Zorn der Sklaven.", "Die Sklaven fürchten den Herrn.", "Der Zorn des Herrn fürchtet die Sklaven."], "loesung": 0 },
+    { "typ": "mc", "kategorie": "uebersetzung", "frage": "Wähle die richtige Übersetzung:", "zusatz": "Fāmam victōriae populō nūntiāmus.", "optionen": ["Wir melden dem Volk die Nachricht vom Sieg.", "Das Volk meldet uns die Nachricht vom Sieg.", "Wir melden den Sieg des Volkes.", "Ihr meldet dem Volk den Sieg."], "loesung": 0 },
+    { "typ": "mc", "kategorie": "falscherFreund", "frage": "Woher stammt das deutsche Wort „Kampf“?", "optionen": ["von campus „Feld“ – früh entlehnt", "von pugnāre „kämpfen“", "Es ist rein germanisch", "von gladius „Schwert“"], "loesung": 0, "erklaerung": "campus bezeichnete das Feld; die Germanen übernahmen es für den Kampf auf dem Feld." },
+    { "typ": "mc", "kategorie": "falscherFreund", "frage": "Wie hängen lacrima und englisch „tear“ zusammen?", "optionen": ["verwandt – gemeinsamer Vorfahr", "„tear“ ist ein Lehnwort aus lacrima", "gar nicht"], "loesung": 0, "fest": true, "erklaerung": "Altlatein dacruma, englisch tear und deutsch Zähre gehen auf dasselbe indogermanische Wort zurück." },
+    { "typ": "mc", "kategorie": "falscherFreund", "frage": "Was bedeutet das englische „arrive“ wörtlich?", "optionen": ["ans Ufer kommen", "ankommen mit dem Wagen", "zum Fluss gehen", "in die Stadt einziehen"], "loesung": 0, "erklaerung": "ad + rīpa: ans Ufer kommen – das Wort stammt aus der Seefahrt." }
+  ],
+  "lesetext": {
+    "titel": "Lupa et geminī",
+    "einleitung": "Die Gründungssage Roms – frei nach Livius. Achte auf die Genitive (wessen?) und Dative (wem?).",
+    "absaetze": [
+      "Amūlius rēgnum Albae Longae occupat. Fīlia Numitōris est Rhēa Silvia. Rhēa Silvia et Mārs deus geminōs habent: Rōmulum et Remum.",
+      "Amūlius īrātus est. Itaque servōs geminōs necāre iubet. Servī autem geminōs nōn necant, sed in rīpā fluviī relinquunt.",
+      "Ibi lupa geminōs videt. Lupa geminīs auxilium dat et lacrimās puerōrum siccat. Posteā pāstor Faustulus geminōs in casam portat.",
+      "Tum Rōmulus et Remus Amūlium superant et Numitōrī rēgnum dant. Deinde in rīpā Tiberis novum oppidum aedificant. Sed geminī dē rēgnō pugnant. Rōmulus Remum necat. Itaque oppidum nōn „Rema“, sed „Rōma“ est."
+    ],
+    "uebersetzung": [
+      "Amulius reißt die Herrschaft über Alba Longa an sich. Die Tochter des Numitor ist Rhea Silvia. Rhea Silvia und der Gott Mars haben Zwillinge: Romulus und Remus.",
+      "Amulius ist zornig. Deshalb befiehlt er den Sklaven, die Zwillinge zu töten. Die Sklaven aber töten die Zwillinge nicht, sondern lassen sie am Ufer des Flusses zurück.",
+      "Dort sieht eine Wölfin die Zwillinge. Die Wölfin hilft den Zwillingen und trocknet die Tränen der Knaben. Später trägt der Hirte Faustulus die Zwillinge in seine Hütte.",
+      "Dann besiegen Romulus und Remus Amulius und geben Numitor die Herrschaft. Darauf bauen sie am Ufer des Tiber eine neue Stadt. Aber die Zwillinge kämpfen um die Herrschaft. Romulus tötet Remus. Deshalb heißt die Stadt nicht „Rema“, sondern „Roma“."
+    ],
+    "formen": {
+      "regnum": "regnum", "regno": "regnum", "occupat": "occupare", "filia": "filia", "est": "esse", "et": "et", "deus": "deus",
+      "geminos": "geminus", "geminis": "geminus", "gemini": "geminus", "habent": "habere", "itaque": "itaque", "servos": "servus",
+      "necare": "necare", "iubet": "iubere", "servi": "servus", "autem": "autem", "non": "non", "necant": "necare", "sed": "sed",
+      "in": "in", "ripa": "ripa", "fluvii": "fluvius", "ibi": "ibi", "videt": "videre", "auxilium": "auxilium",
+      "dat": "dare", "dant": "dare", "lacrimas": "lacrima", "postea": "postea", "portat": "portare", "tum": "tum", "superant": "superare",
+      "deinde": "deinde", "aedificant": "aedificare", "de": "de", "pugnant": "pugnare", "necat": "necare", "roma": "roma"
+    },
+    "glossen": {
+      "lupa": "lupa: Wölfin (weibliche Form zu lupus)",
+      "amulius": "Amulius – Bruder des Numitor, ein Usurpator",
+      "amulium": "Amūlium: Amulius (Akkusativ)",
+      "albae": "Albae Longae: von Alba Longa (Stadt in Latium, Genitiv)",
+      "longae": "Albae Longae: von Alba Longa (Stadt in Latium, Genitiv)",
+      "numitoris": "Numitōris: des Numitor (3. Deklination, Genitiv)",
+      "numitori": "Numitōrī: dem Numitor (3. Deklination, Dativ)",
+      "rhea": "Rhea Silvia – Tochter des Numitor",
+      "silvia": "Rhea Silvia – Tochter des Numitor",
+      "mars": "Mars – Gott des Krieges",
+      "romulum": "Rōmulum: Romulus (Akkusativ)",
+      "romulus": "Romulus – der Gründer Roms",
+      "remum": "Remum: Remus (Akkusativ)",
+      "remus": "Remus – Zwillingsbruder des Romulus",
+      "iratus": "īrātus: zornig (von īra)",
+      "relinquunt": "lassen zurück",
+      "puerorum": "puerōrum: der Knaben (Genitiv Plural von puer, L7)",
+      "siccat": "trocknet",
+      "pastor": "pāstor: der Hirte",
+      "faustulus": "Faustulus – ein Hirte",
+      "casam": "casa: die Hütte",
+      "tiberis": "Tiberis: des Tiber (Fluss durch Rom, Genitiv)",
+      "novum": "novum: neu (Adjektiv – kommt in Lektion 6)",
+      "oppidum": "oppidum: die Stadt",
+      "rema": "„Rema“ – so hätte die Stadt nach Remus heißen können"
+    },
+    "fragen": [
+      { "typ": "mc", "frage": "Wer ist Rhea Silvia?", "optionen": ["Die Tochter des Numitor", "Die Frau des Amulius", "Die Wölfin", "Die Frau des Hirten"], "loesung": 0 },
+      { "typ": "mc", "frage": "Was befiehlt Amulius den Sklaven?", "optionen": ["Die Zwillinge zu töten", "Die Zwillinge zu verstecken", "Eine Stadt zu bauen", "Numitor zu befreien"], "loesung": 0 },
+      { "typ": "mc", "frage": "Wem geben Romulus und Remus die Herrschaft?", "optionen": ["Ihrem Großvater Numitor", "Amulius", "Dem Hirten Faustulus", "Dem Gott Mars"], "loesung": 0 },
+      { "typ": "mc", "frage": "Warum heißt die Stadt „Roma“?", "optionen": ["Weil Romulus den Streit gewinnt und Remus tötet", "Weil der Fluss so heißt", "Weil die Wölfin so heißt", "Weil Numitor es befiehlt"], "loesung": 0 }
+    ]
+  },
+  "test": { "bestehenAb": 0.8 }
+}

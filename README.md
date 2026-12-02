@@ -23,6 +23,18 @@ Weitere Befehle:
 | `npm run build` | Typprüfung und Produktions-Build |
 | `npm run dist:mac` | Installationsdatei (`.dmg`) im Ordner `release` bauen |
 
+## Als Mac-App installieren (Start per Doppelklick)
+
+Einmalig im Projektordner ausführen:
+
+```bash
+npm run dist:mac
+```
+
+Danach liegt im Ordner `release` eine Datei `Lingua Latina-….dmg`. Doppelklick darauf öffnen und
+**Lingua Latina** in den Ordner **Programme** ziehen. Ab dann startet der Kurs wie jede andere App
+(Launchpad, Spotlight oder Dock). Nach einem Kurs-Update diese Schritte wiederholen; der Lernfortschritt bleibt erhalten.
+
 Der Lernfortschritt liegt in `~/Library/Application Support/Lingua Latina/fortschritt.json`.
 
 ## Aufbau
@@ -31,7 +43,7 @@ Der Lernfortschritt liegt in `~/Library/Application Support/Lingua Latina/fortsc
 electron/            Hauptprozess (Fenster, Speichern des Fortschritts)
 src/content/         Kursinhalte
   kurs.ts            Kursplan: 4 Stufen, 40 Lektionen
-  lektion01.json     Lektion 1 – Vokabeln, Geschichte, Grammatik, Lesetext, Übungen
+  lektionNN.json     je Lektion: Vokabeln, Geschichte, Grammatik, Lesetext, Übungen
 src/lib/             Lernlogik: Antwortprüfung, Wiederholungsplan (SM-2), Übungsgenerator
 src/components/      Oberfläche
 scripts/             Entwicklungsserver, Inhaltsprüfung

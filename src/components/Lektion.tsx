@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import type { Lektion as LektionT } from '../types';
+import type { Abschnitt, Lektion as LektionT } from '../types';
 import { useFortschritt } from '../lib/fortschritt';
 import { Text } from '../lib/format';
 import { abschlusstest, vokabeltraining } from '../lib/uebungen';
@@ -82,12 +82,7 @@ export function Lektion({ l, zurueck }: { l: LektionT; zurueck: () => void }) {
             <article className="lesetext-artikel">
               <p className="ueberzeile">Einstieg</p>
               <h1>{l.einstieg.titel}</h1>
-              {l.einstieg.abschnitte.map((a) => (
-                <section key={a.ueberschrift}>
-                  <h3>{a.ueberschrift}</h3>
-                  <Text text={a.text} />
-                </section>
-              ))}
+              {l.einstieg.abschnitte.map((a) => <AbschnittAnzeige key={a.ueberschrift} a={a} />)}
               {l.einstieg.merkkasten && (
                 <div className="merkkasten warnung-kasten">
                   <h4>{l.einstieg.merkkasten.titel}</h4>
@@ -121,24 +116,7 @@ export function Lektion({ l, zurueck }: { l: LektionT; zurueck: () => void }) {
             <article className="lesetext-artikel">
               <p className="ueberzeile">Grammatik</p>
               <h1>{l.grammatik.titel}</h1>
-              {l.grammatik.abschnitte.map((a) => (
-                <section key={a.ueberschrift}>
-                  <h3>{a.ueberschrift}</h3>
-                  <Text text={a.text} />
-                  {a.tabellen?.map((t, i) => (
-                    <table key={i} className="tabelle">
-                      {t.titel && <caption>{t.titel}</caption>}
-                      <thead><tr>{t.kopf.map((k, j) => <th key={j}>{k}</th>)}</tr></thead>
-                      <tbody>{t.zeilen.map((z, j) => <tr key={j}>{z.map((c, k) => k === 0 ? <th key={k}>{c}</th> : <td key={k} className="la">{endungHervorheben(c)}</td>)}</tr>)}</tbody>
-                    </table>
-                  ))}
-                  {a.beispiele && (
-                    <ul className="beispiele">
-                      {a.beispiele.map((b) => <li key={b.la}><span className="la">{b.la}</span><span className="de">{b.de}</span></li>)}
-                    </ul>
-                  )}
-                </section>
-              ))}
+              {l.grammatik.abschnitte.map((a) => <AbschnittAnzeige key={a.ueberschrift} a={a} endungen />)}
               <div className="knopf-reihe"><button className="knopf primaer" onClick={() => abschliessen('grammatik')}>Weiter zum Grammatiktraining →</button></div>
             </article>
           )}
@@ -180,6 +158,36 @@ export function Lektion({ l, zurueck }: { l: LektionT; zurueck: () => void }) {
         </div>
       </main>
     </div>
+  );
+}
+
+/** Ein Textabschnitt mit optionalen Tabellen und Beispielsätzen. In Grammatiktabellen werden Endungen hervorgehoben. */
+function AbschnittAnzeige({ a, endungen = false }: { a: Abschnitt; endungen?: boolean }) {
+  return (
+    <section>
+      <h3>{a.ueberschrift}</h3>
+      <Text text={a.text} />
+      {a.tabellen?.map((t, i) => (
+        <div className="tabelle-rahmen" key={i}>
+          <table className={`tabelle ${endungen ? '' : 'sachtabelle'}`}>
+            {t.titel && <caption>{t.titel}</caption>}
+            <thead><tr>{t.kopf.map((k, j) => <th key={j}>{k}</th>)}</tr></thead>
+            <tbody>
+              {t.zeilen.map((z, j) => (
+                <tr key={j}>
+                  {z.map((c, k) => (k === 0 ? <th key={k}>{c}</th> : <td key={k} className={endungen ? 'la' : ''}>{endungen ? endungHervorheben(c) : c}</td>))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      ))}
+      {a.beispiele && (
+        <ul className="beispiele">
+          {a.beispiele.map((b) => <li key={b.la}><span className="la">{b.la}</span><span className="de">{b.de}</span></li>)}
+        </ul>
+      )}
+    </section>
   );
 }
 

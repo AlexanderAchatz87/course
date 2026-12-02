@@ -47,6 +47,7 @@ interface Aktionen {
   kartenAufnehmen(ids: string[]): void;
   karteBewerten(id: string, note: 0 | 1 | 2 | 3): void;
   zuruecksetzen(): void;
+  allesFreiSetzen(wert: boolean): void;
 }
 
 const Ctx = createContext<Aktionen | null>(null);
@@ -95,6 +96,7 @@ export function FortschrittProvider({ children }: { children: ReactNode }) {
     karteBewerten: (id, note) =>
       aendern((a) => ({ ...a, xp: a.xp + 1, serie: serieAktualisieren(a), karten: { ...a.karten, [id]: bewerten(a.karten[id], note) } })),
     zuruecksetzen: () => setF(leer()),
+    allesFreiSetzen: (wert) => aendern((a) => ({ ...a, allesFrei: wert })),
   };
 
   return <Ctx.Provider value={aktionen}>{children}</Ctx.Provider>;

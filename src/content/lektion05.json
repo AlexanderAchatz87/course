@@ -1,0 +1,504 @@
+{
+  "id": "l05",
+  "nummer": 5,
+  "titel": "Die Götter auf dem Kapitol",
+  "untertitel": "Imperativ · Vokativ · Maskulina der a-Deklination",
+  "einstieg": {
+    "titel": "Iuppiter, Iuno, Minerva – die Götter der Römer",
+    "abschnitte": [
+      {
+        "ueberschrift": "Viele Götter für alle Lebenslagen",
+        "text": "Die Römer verehrten viele Götter (*deī* und *deae*). Für fast jeden Lebensbereich gab es eine zuständige Gottheit: für Krieg und Ernte, für Seefahrt und Handel, für Haus und Herd. Im Mittelpunkt der Staatsreligion stand das **Kapitol**, der heiligste der sieben Hügel Roms. Dort erhob sich der große Tempel der **Kapitolinischen Trias**: **Iuppiter**, des höchsten Gottes, seiner Gattin **Iūnō** und der Göttin der Weisheit, **Minerva**. Nach der Überlieferung wurde er 509 v. Chr. geweiht. Siegreiche Feldherren zogen im Triumphzug durch die Stadt hinauf zum Kapitol, um Iuppiter zu danken."
+      },
+      {
+        "ueberschrift": "Dō, ut dēs – ich gebe, damit du gibst",
+        "text": "Die römische Religion war vor allem eine Sache der richtigen Handlungen. Man brachte den Göttern Opfer dar – Speisen, Wein, Weihrauch oder Tiere (*victimae*) – und erwartete dafür ihre Unterstützung. Diese Haltung fasst die Formel **dō, ut dēs** zusammen: „Ich gebe, damit du (mir) gibst.“ Gebete mussten wortgetreu gesprochen werden; schon ein Versprecher konnte eine Zeremonie ungültig machen.\n\nIm eigenen Haus verehrte jede Familie ihre Schutzgeister, die **Laren** und **Penaten**. Das Feuer im Tempel der **Vesta** auf dem Forum hüteten die Vestalinnen – es durfte nie erlöschen."
+      },
+      {
+        "ueberschrift": "Griechische Götter mit römischen Namen",
+        "text": "Die Römer setzten ihre Götter mit den griechischen gleich und übernahmen viele Mythen. Viele Namen leben bis heute in unserer Sprache fort:",
+        "tabellen": [
+          {
+            "kopf": ["Römisch", "Griechisch", "Zuständig für", "Spuren heute"],
+            "zeilen": [
+              ["Iuppiter", "Zeus", "Himmel, Blitz, Staat", "Planet Jupiter; englisch jovial – „unter Jupiter geboren“: fröhlich"],
+              ["Iūnō", "Hera", "Ehe, Frauen", "Juni"],
+              ["Minerva", "Athene", "Weisheit, Handwerk", "–"],
+              ["Mārs", "Ares", "Krieg", "März; martialisch, englisch martial"],
+              ["Venus", "Aphrodite", "Liebe, Schönheit", "Planet Venus"],
+              ["Mercurius", "Hermes", "Handel, Botschaften", "Planet Merkur; englisch mercury (Quecksilber)"],
+              ["Neptūnus", "Poseidon", "Meer", "Planet Neptun"],
+              ["Vulcānus", "Hephaistos", "Feuer, Schmiede", "Vulkan, englisch volcano"],
+              ["Cerēs", "Demeter", "Getreide", "englisch cereal, deutsch Zerealien"],
+              ["Bacchus", "Dionysos", "Wein, Rausch", "Bacchanal"]
+            ]
+          }
+        ]
+      },
+      {
+        "ueberschrift": "Götter im Kalender",
+        "text": "Auch in unseren Monatsnamen stecken römische Götter: **Januar** nach Iānus, dem Gott der Türen und Anfänge (erinnere dich an *iānua*, L3), **März** nach Mars, **Juni** nach Iūnō. Juli und August ehren dagegen keine Götter, sondern Iulius Caesar und Kaiser Augustus. Und **September** bis **Dezember** heißen einfach „der siebte“ bis „der zehnte“ (*septem, octō, novem, decem*) – das römische Jahr begann ursprünglich im März.\n\nBei den Wochentagen ersetzten die Germanen die römischen Götter durch ihre eigenen – oft durch einen Gott mit ähnlichen Aufgaben:",
+        "tabellen": [
+          {
+            "kopf": ["Tag", "Latein", "Englisch", "Deutsch"],
+            "zeilen": [
+              ["Montag", "diēs Lūnae (Mond)", "Monday", "Montag – Tag des Mondes"],
+              ["Dienstag", "diēs Mārtis (Mars)", "Tuesday – Tiw, germanischer Kriegsgott", "Dienstag – nach einem germanischen Gott des Things"],
+              ["Mittwoch", "diēs Mercuriī (Merkur)", "Wednesday – Woden (Wotan)", "Mittwoch – einfach die Wochenmitte"],
+              ["Donnerstag", "diēs Iovis (Jupiter)", "Thursday – Thor", "Donnerstag – Donar, der Donnergott"],
+              ["Freitag", "diēs Veneris (Venus)", "Friday – Frigg", "Freitag – Frija, Göttin der Ehe"],
+              ["Samstag", "diēs Sāturnī (Saturn)", "Saturday – Saturn blieb!", "Samstag – vom jüdischen Sabbat"],
+              ["Sonntag", "diēs Sōlis (Sonne)", "Sunday", "Sonntag – Tag der Sonne"]
+            ]
+          }
+        ]
+      }
+    ],
+    "merkkasten": {
+      "titel": "Gott oder Planet?",
+      "text": "Dass Planeten Götternamen tragen, geht auf die Antike zurück: Die mit bloßem Auge sichtbaren Wandelsterne Merkur, Venus, Mars, Jupiter und Saturn wurden schon von den Römern nach Göttern benannt. Uranus und Neptun entdeckte man erst in der Neuzeit – und blieb bei der Tradition."
+    }
+  },
+  "vokabeln": [
+    {
+      "id": "dea", "lemma": "dea", "formen": "dea, deae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "déa", "bedeutung": ["Göttin"],
+      "deutsch": [], "englisch": [],
+      "hinweis": "Weibliche Form zu deus (L4). Dativ und Ablativ Plural: deābus – zur Unterscheidung von deīs (den Göttern)."
+    },
+    {
+      "id": "caelum", "lemma": "caelum", "formen": "caelum, caelī n.", "wortart": "Substantiv", "genus": "n",
+      "betonung": "cáelum", "aussprache": "zälum", "bedeutung": ["Himmel"],
+      "deutsch": [],
+      "englisch": [{ "wort": "celestial", "typ": "Lehnwort", "hinweis": "himmlisch" }],
+      "hinweis": "Das deutsche „Himmel“ ist nicht verwandt."
+    },
+    {
+      "id": "stella", "lemma": "stēlla", "formen": "stēlla, stēllae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "stélla", "bedeutung": ["Stern"],
+      "deutsch": [
+        { "wort": "Stern", "typ": "verwandt", "hinweis": "stēlla entstand aus *stēr-la" },
+        { "wort": "Konstellation", "typ": "Fremdwort", "hinweis": "Stellung der Sterne zueinander" }
+      ],
+      "englisch": [
+        { "wort": "star", "typ": "verwandt" },
+        { "wort": "stellar", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "luna", "lemma": "lūna", "formen": "lūna, lūnae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "lúna", "bedeutung": ["Mond"],
+      "deutsch": [{ "wort": "Laune", "typ": "Lehnwort", "hinweis": "mittelhochdeutsch „lune“: Mondphase – man glaubte, der Mond beeinflusse die Stimmung" }],
+      "englisch": [
+        { "wort": "lunar", "typ": "Lehnwort" },
+        { "wort": "lunatic", "typ": "Lehnwort", "hinweis": "wahnsinnig – „mondsüchtig“" }
+      ]
+    },
+    {
+      "id": "victima", "lemma": "victima", "formen": "victima, victimae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "víctima", "bedeutung": ["Opfertier", "Opfer"],
+      "deutsch": [],
+      "englisch": [{ "wort": "victim", "typ": "Lehnwort" }],
+      "falscherFreund": "victima ist das Opfertier im Kult. Mit victōria (Sieg) hat es nichts zu tun."
+    },
+    {
+      "id": "sacrificium", "lemma": "sacrificium", "formen": "sacrificium, sacrificiī n.", "wortart": "Substantiv", "genus": "n",
+      "betonung": "sacrifícium", "aussprache": "sakrifízium", "bedeutung": ["Opfer", "Opferhandlung"],
+      "deutsch": [{ "wort": "Sakrileg", "typ": "Fremdwort", "hinweis": "Wortfamilie von sacer „heilig“: Tempelraub, Frevel" }],
+      "englisch": [{ "wort": "sacrifice", "typ": "Lehnwort" }],
+      "hinweis": "Aus sacrum facere: „etwas Heiliges tun“."
+    },
+    {
+      "id": "forma", "lemma": "fōrma", "formen": "fōrma, fōrmae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "fórma", "bedeutung": ["Gestalt", "Form", "Schönheit"],
+      "deutsch": [
+        { "wort": "Form", "typ": "Lehnwort" },
+        { "wort": "formal", "typ": "Fremdwort" }
+      ],
+      "englisch": [
+        { "wort": "form", "typ": "Lehnwort" },
+        { "wort": "format", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "ventus", "lemma": "ventus", "formen": "ventus, ventī m.", "wortart": "Substantiv", "genus": "m",
+      "betonung": "véntus", "bedeutung": ["Wind"],
+      "deutsch": [
+        { "wort": "Wind", "typ": "verwandt" },
+        { "wort": "Ventilator", "typ": "Fremdwort" }
+      ],
+      "englisch": [
+        { "wort": "wind", "typ": "verwandt" },
+        { "wort": "ventilate", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "unda", "lemma": "unda", "formen": "unda, undae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "únda", "bedeutung": ["Welle", "Woge"],
+      "deutsch": [
+        { "wort": "Wasser", "typ": "verwandt", "hinweis": "gemeinsame Wurzel *wed- „Wasser“" },
+        { "wort": "Undine", "typ": "Fremdwort", "hinweis": "Wassergeist – von Paracelsus aus unda gebildet" }
+      ],
+      "englisch": [
+        { "wort": "water", "typ": "verwandt" },
+        { "wort": "abundant", "typ": "Lehnwort", "hinweis": "ab-undāre: überfließen, im Überfluss vorhanden sein" }
+      ]
+    },
+    {
+      "id": "nauta", "lemma": "nauta", "formen": "nauta, nautae m.", "wortart": "Substantiv", "genus": "m",
+      "betonung": "náuta", "bedeutung": ["Seemann", "Matrose"],
+      "deutsch": [
+        { "wort": "nautisch", "typ": "Fremdwort" },
+        { "wort": "Astronaut", "typ": "Fremdwort", "hinweis": "„Sternenseefahrer“ – aus dem griechischen Verwandten nautēs" }
+      ],
+      "englisch": [{ "wort": "nautical", "typ": "Lehnwort" }],
+      "hinweis": "Maskulinum der a-Deklination!"
+    },
+    {
+      "id": "poeta", "lemma": "poēta", "formen": "poēta, poētae m.", "wortart": "Substantiv", "genus": "m",
+      "betonung": "poéta", "bedeutung": ["Dichter"],
+      "deutsch": [
+        { "wort": "Poet", "typ": "Fremdwort" },
+        { "wort": "Poesie", "typ": "Fremdwort" }
+      ],
+      "englisch": [
+        { "wort": "poet", "typ": "Lehnwort" },
+        { "wort": "poetry", "typ": "Lehnwort" }
+      ],
+      "hinweis": "Maskulinum der a-Deklination; ursprünglich griechisch poiētēs: „Macher“."
+    },
+    {
+      "id": "agricola", "lemma": "agricola", "formen": "agricola, agricolae m.", "wortart": "Substantiv", "genus": "m",
+      "betonung": "agrícola", "bedeutung": ["Bauer", "Landwirt"],
+      "deutsch": [{ "wort": "Agrarwirtschaft", "typ": "Fremdwort", "hinweis": "von ager „Acker, Feld“" }],
+      "englisch": [{ "wort": "agriculture", "typ": "Lehnwort", "hinweis": "agrī cultūra: Bebauung des Feldes" }],
+      "hinweis": "Maskulinum der a-Deklination; aus ager (Feld) + colere (bebauen). ager und „Acker“ sind übrigens verwandt."
+    },
+    {
+      "id": "gratia", "lemma": "grātia", "formen": "grātia, grātiae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "grátia", "aussprache": "grázia", "bedeutung": ["Dank", "Gunst", "Beliebtheit", "Anmut"],
+      "deutsch": [
+        { "wort": "gratis", "typ": "Fremdwort", "hinweis": "grātīs: „aus Gefälligkeit“, umsonst" },
+        { "wort": "Grazie", "typ": "Fremdwort", "hinweis": "Anmut" }
+      ],
+      "englisch": [
+        { "wort": "grace", "typ": "Lehnwort" },
+        { "wort": "gratitude", "typ": "Lehnwort" }
+      ],
+      "hinweis": "Deō grātiās! – Gott sei Dank! Italienisch grazie heißt „danke“."
+    },
+    {
+      "id": "praeda", "lemma": "praeda", "formen": "praeda, praedae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "práeda", "bedeutung": ["Beute"],
+      "deutsch": [],
+      "englisch": [
+        { "wort": "prey", "typ": "Lehnwort", "hinweis": "über altfranzösisch „preie“" },
+        { "wort": "predator", "typ": "Lehnwort", "hinweis": "lat. praedātor: Plünderer" }
+      ]
+    },
+    {
+      "id": "silentium", "lemma": "silentium", "formen": "silentium, silentiī n.", "wortart": "Substantiv", "genus": "n",
+      "betonung": "siléntium", "aussprache": "silénzium", "bedeutung": ["Stille", "Schweigen"],
+      "deutsch": [{ "wort": "Silentium", "typ": "Fremdwort", "hinweis": "Ruf nach Ruhe, etwa bei Studentenverbindungen" }],
+      "englisch": [
+        { "wort": "silence", "typ": "Lehnwort" },
+        { "wort": "silent", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "fortuna", "lemma": "fortūna", "formen": "fortūna, fortūnae f.", "wortart": "Substantiv", "genus": "f",
+      "betonung": "fortúna", "bedeutung": ["Schicksal", "Glück", "Zufall"],
+      "deutsch": [{ "wort": "Fortuna", "typ": "Fremdwort", "hinweis": "die Glücksgöttin" }],
+      "englisch": [
+        { "wort": "fortune", "typ": "Lehnwort" },
+        { "wort": "fortunate", "typ": "Lehnwort" }
+      ],
+      "hinweis": "Sprichwort: Fortēs fortūna adiuvat – Den Mutigen hilft das Glück."
+    },
+    {
+      "id": "aurum", "lemma": "aurum", "formen": "aurum, aurī n.", "wortart": "Substantiv", "genus": "n",
+      "betonung": "áurum", "bedeutung": ["Gold"],
+      "deutsch": [], "englisch": [],
+      "hinweis": "Das chemische Zeichen für Gold, Au, kommt von aurum. Ebenso: Ag (argentum, Silber), Fe (ferrum, Eisen), Pb (plumbum, Blei)."
+    },
+    {
+      "id": "orare", "lemma": "ōrāre", "formen": "ōrō, ōrās, ōrat …", "wortart": "Verb",
+      "betonung": "oráre", "bedeutung": ["beten", "bitten"],
+      "deutsch": [
+        { "wort": "Orakel", "typ": "Fremdwort", "hinweis": "ōrāculum: Götterspruch" },
+        { "wort": "Oratorium", "typ": "Fremdwort", "hinweis": "Bethaus; musikalisches Werk über ein geistliches Thema" }
+      ],
+      "englisch": [
+        { "wort": "oracle", "typ": "Lehnwort" },
+        { "wort": "oration", "typ": "Lehnwort", "hinweis": "feierliche Rede" }
+      ],
+      "hinweis": "Ōrā et labōrā – Bete und arbeite: der Wahlspruch der Benediktiner."
+    },
+    {
+      "id": "rogare", "lemma": "rogāre", "formen": "rogō, rogās, rogat …", "wortart": "Verb",
+      "betonung": "rogáre", "bedeutung": ["fragen", "bitten"],
+      "deutsch": [{ "wort": "arrogant", "typ": "Fremdwort", "hinweis": "ad-rogāre: für sich beanspruchen, sich anmaßen" }],
+      "englisch": [
+        { "wort": "interrogate", "typ": "Lehnwort", "hinweis": "verhören" },
+        { "wort": "arrogant", "typ": "Lehnwort" }
+      ]
+    },
+    {
+      "id": "placare", "lemma": "plācāre", "formen": "plācō, plācās, plācat …", "wortart": "Verb",
+      "betonung": "placáre", "bedeutung": ["besänftigen", "versöhnen"],
+      "deutsch": [],
+      "englisch": [{ "wort": "placate", "typ": "Lehnwort" }],
+      "hinweis": "Verwandt mit placēre (gefallen, L1): Man besänftigt die Götter, indem man ihnen gefällt."
+    },
+    {
+      "id": "putare", "lemma": "putāre", "formen": "putō, putās, putat …", "wortart": "Verb",
+      "betonung": "putáre", "bedeutung": ["glauben", "meinen", "halten für"],
+      "deutsch": [{ "wort": "Computer", "typ": "Fremdwort", "hinweis": "über englisch, von com-putāre: zusammenrechnen" }],
+      "englisch": [
+        { "wort": "computer", "typ": "Lehnwort" },
+        { "wort": "dispute", "typ": "Lehnwort", "hinweis": "dis-putāre: erörtern, streiten" }
+      ],
+      "hinweis": "Ursprünglich hieß putāre „reinigen, zurechtschneiden“ (amputieren!), dann „im Kopf ordnen, berechnen, meinen“."
+    },
+    {
+      "id": "dubitare", "lemma": "dubitāre", "formen": "dubitō, dubitās, dubitat …", "wortart": "Verb",
+      "betonung": "dubitáre", "bedeutung": ["zweifeln", "zögern"],
+      "deutsch": [{ "wort": "dubios", "typ": "Fremdwort", "hinweis": "zweifelhaft" }],
+      "englisch": [{ "wort": "doubt", "typ": "Lehnwort", "hinweis": "über altfranzösisch „douter“; das stumme b wurde nach dem Latein eingefügt" }]
+    },
+    {
+      "id": "sperare", "lemma": "spērāre", "formen": "spērō, spērās, spērat …", "wortart": "Verb",
+      "betonung": "speráre", "bedeutung": ["hoffen", "erhoffen"],
+      "deutsch": [{ "wort": "desperat", "typ": "Fremdwort", "hinweis": "dē-spērāre: die Hoffnung aufgeben" }],
+      "englisch": [{ "wort": "desperate", "typ": "Lehnwort" }],
+      "hinweis": "Dum spīrō, spērō – Solange ich atme, hoffe ich."
+    },
+    {
+      "id": "vitare", "lemma": "vītāre", "formen": "vītō, vītās, vītat …", "wortart": "Verb",
+      "betonung": "vitáre", "bedeutung": ["meiden", "vermeiden"],
+      "deutsch": [],
+      "englisch": [{ "wort": "inevitable", "typ": "Lehnwort", "hinweis": "unvermeidlich" }],
+      "falscherFreund": "vītāre (meiden) hat nichts mit vīta (Leben, L2) zu tun."
+    },
+    {
+      "id": "imperare", "lemma": "imperāre", "formen": "imperō, imperās, imperat …", "wortart": "Verb",
+      "betonung": "imperáre", "bedeutung": ["befehlen", "herrschen"],
+      "deutsch": [{ "wort": "Imperativ", "typ": "Fremdwort", "hinweis": "die Befehlsform – Thema dieser Lektion" }],
+      "englisch": [{ "wort": "imperative", "typ": "Lehnwort" }],
+      "hinweis": "imperāre steht mit dem Dativ: servīs imperō – ich befehle den Sklaven. Gehört zu imperium (L4)."
+    },
+    {
+      "id": "parere", "lemma": "pārēre", "formen": "pāreō, pārēs, pāret …", "wortart": "Verb",
+      "betonung": "parére", "bedeutung": ["gehorchen"],
+      "deutsch": [{ "wort": "parieren", "typ": "Fremdwort", "hinweis": "gehorchen – „der Hund pariert“" }],
+      "englisch": [{ "wort": "appear", "typ": "Lehnwort", "hinweis": "ap-pārēre: erscheinen – pārēre hieß ursprünglich „sich zeigen“" }],
+      "hinweis": "pārēre steht mit dem Dativ: Servī dominō pārent – Die Sklaven gehorchen dem Herrn."
+    },
+    {
+      "id": "valere", "lemma": "valēre", "formen": "valeō, valēs, valet …", "wortart": "Verb",
+      "betonung": "valére", "bedeutung": ["gesund sein", "stark sein", "Einfluss haben"],
+      "deutsch": [
+        { "wort": "Valenz", "typ": "Fremdwort", "hinweis": "Wertigkeit" },
+        { "wort": "Rekonvaleszenz", "typ": "Fremdwort", "hinweis": "Genesung" }
+      ],
+      "englisch": [
+        { "wort": "value", "typ": "Lehnwort" },
+        { "wort": "valid", "typ": "Lehnwort" }
+      ],
+      "hinweis": "Der Abschiedsgruß Valē! / Valēte! – Leb wohl! / Lebt wohl! – ist ein Imperativ: „Sei gesund!“"
+    },
+    {
+      "id": "cavere", "lemma": "cavēre", "formen": "caveō, cavēs, cavet …", "wortart": "Verb",
+      "betonung": "cavére", "bedeutung": ["sich hüten", "Acht geben", "sich in Acht nehmen"],
+      "deutsch": [{ "wort": "Kaution", "typ": "Fremdwort", "hinweis": "lat. cautiō: Vorsicht, Sicherheit" }],
+      "englisch": [
+        { "wort": "caution", "typ": "Lehnwort" },
+        { "wort": "caveat", "typ": "Lehnwort", "hinweis": "Vorbehalt – lateinisch „er soll sich hüten“" }
+      ],
+      "hinweis": "Cavē canem! – Hüte dich vor dem Hund! (Mosaik in Pompeji)"
+    },
+    {
+      "id": "adorare", "lemma": "adōrāre", "formen": "adōrō, adōrās, adōrat …", "wortart": "Verb",
+      "betonung": "adoráre", "bedeutung": ["verehren", "anbeten"],
+      "deutsch": [],
+      "englisch": [{ "wort": "adore", "typ": "Lehnwort" }],
+      "hinweis": "ad-ōrāre: zu jemandem beten."
+    },
+    {
+      "id": "quoque", "lemma": "quoque", "formen": "Adverb (nachgestellt)", "wortart": "Partikel",
+      "betonung": "quóque", "bedeutung": ["auch"],
+      "deutsch": [], "englisch": [],
+      "hinweis": "quoque steht nach dem Wort, auf das es sich bezieht: Ego quoque – auch ich."
+    },
+    {
+      "id": "saepe", "lemma": "saepe", "formen": "Adverb", "wortart": "Partikel",
+      "betonung": "sáepe", "bedeutung": ["oft"],
+      "deutsch": [], "englisch": []
+    },
+    {
+      "id": "numquam", "lemma": "numquam", "formen": "Adverb", "wortart": "Partikel",
+      "betonung": "númquam", "bedeutung": ["niemals", "nie"],
+      "deutsch": [], "englisch": []
+    },
+    {
+      "id": "nam", "lemma": "nam", "formen": "Konjunktion", "wortart": "Partikel",
+      "betonung": "nam", "bedeutung": ["denn", "nämlich"],
+      "deutsch": [], "englisch": []
+    },
+    {
+      "id": "ecce", "lemma": "ecce", "formen": "Interjektion", "wortart": "Partikel",
+      "betonung": "écce", "aussprache": "ékze", "bedeutung": ["sieh da", "schau"],
+      "deutsch": [], "englisch": [],
+      "hinweis": "Ecce homō! – Seht, welch ein Mensch! (Pilatus über Jesus, Johannes 19,5). Kam in den Lesetexten schon als Hilfe vor."
+    },
+    {
+      "id": "bene", "lemma": "bene", "formen": "Adverb", "wortart": "Partikel",
+      "betonung": "béne", "bedeutung": ["gut"],
+      "deutsch": [{ "wort": "Benefiz", "typ": "Fremdwort", "hinweis": "Wohltätigkeitsveranstaltung – „gut getan“" }],
+      "englisch": [{ "wort": "benefit", "typ": "Lehnwort" }]
+    },
+    {
+      "id": "male", "lemma": "male", "formen": "Adverb", "wortart": "Partikel",
+      "betonung": "mále", "bedeutung": ["schlecht"],
+      "deutsch": [{ "wort": "Malheur", "typ": "Fremdwort", "hinweis": "französisch: Missgeschick, „schlechte Stunde“" }],
+      "englisch": [{ "wort": "malfunction", "typ": "Lehnwort", "hinweis": "Vorsilbe mal-: schlecht, fehlerhaft" }]
+    }
+  ],
+  "grammatik": {
+    "titel": "Befehle und Anreden",
+    "abschnitte": [
+      {
+        "ueberschrift": "Der Imperativ: Befehle und Bitten",
+        "text": "Mit dem **Imperativ** (Befehlsform) fordert man jemanden zu etwas auf. Er ist im Lateinischen besonders einfach:\n\n– **Singular** (an eine Person): der reine Präsensstamm – *vocā!* (ruf!), *monē!* (ermahne!)\n– **Plural** (an mehrere): Stamm + **-te** – *vocāte!* (ruft!), *monēte!* (ermahnt!)\n\nVon *esse* lautet der Imperativ *es!* (sei!) und *este!* (seid!).",
+        "tabellen": [
+          {
+            "titel": "Imperativ",
+            "kopf": ["", "a-Konjugation", "e-Konjugation", "esse"],
+            "zeilen": [
+              ["Infinitiv", "ōrā-re", "tacē-re", "esse"],
+              ["Singular", "ōrā", "tacē", "es"],
+              ["Plural", "ōrā-te", "tacē-te", "es-te"]
+            ]
+          }
+        ],
+        "beispiele": [
+          { "la": "Ōrā et labōrā!", "de": "Bete und arbeite!" },
+          { "la": "Cavē canem!", "de": "Hüte dich vor dem Hund!" },
+          { "la": "Valēte, amīcī!", "de": "Lebt wohl, Freunde!" },
+          { "la": "Tacē!", "de": "Schweig!" }
+        ]
+      },
+      {
+        "ueberschrift": "Verbote: nōlī / nōlīte",
+        "text": "Ein Verbot („Tu das nicht!“) drückt man mit **nōlī** (an eine Person) oder **nōlīte** (an mehrere) und dem **Infinitiv** aus. Wörtlich heißt das „Wolle nicht …!“.",
+        "beispiele": [
+          { "la": "Nōlī timēre!", "de": "Fürchte dich nicht!" },
+          { "la": "Nōlīte clāmāre!", "de": "Schreit nicht!" }
+        ]
+      },
+      {
+        "ueberschrift": "Der Vokativ: die Anrede",
+        "text": "Wenn man jemanden **anredet**, steht er im **Vokativ** (5. Fall). In den meisten Fällen sieht der Vokativ genauso aus wie der Nominativ. Es gibt nur zwei Ausnahmen – beide in der o-Deklination:\n\n– Wörter auf **-us** bekommen **-e**: *Mārcus* → *Mārce!*, *dominus* → *domine!*\n– Wörter auf **-ius** bekommen **-ī**: *Gāius* → *Gāī!*, *fīlius* → *fīlī!*\n\nDer Vokativ wird durch Kommas vom Rest des Satzes abgetrennt; oft steht die Interjektion *ō* davor: *Ō dea!*",
+        "tabellen": [
+          {
+            "titel": "Nominativ und Vokativ",
+            "kopf": ["", "Nominativ", "Vokativ"],
+            "zeilen": [
+              ["a-Dekl.", "Iūli-a", "Iūli-a"],
+              ["o-Dekl. auf -us", "Mārc-us", "Mārc-e"],
+              ["o-Dekl. auf -ius", "fīli-us", "fīl-ī"],
+              ["Plural", "amīc-ī", "amīc-ī"]
+            ]
+          }
+        ],
+        "beispiele": [
+          { "la": "Quīnte, ubi es?", "de": "Quintus, wo bist du?" },
+          { "la": "Iuppiter, familiam servā!", "de": "Jupiter, rette die Familie!" },
+          { "la": "Mī fīlī, nōlī dubitāre!", "de": "Mein Sohn, zweifle nicht!" }
+        ]
+      },
+      {
+        "ueberschrift": "Maskulina der a-Deklination",
+        "text": "Die meisten Wörter der a-Deklination sind feminin. Einige Berufs- und Personenbezeichnungen sind aber **maskulin**: *nauta* (Seemann), *poēta* (Dichter), *agricola* (Bauer). Sie werden genau wie *fābula* dekliniert. Wichtig wird das Genus erst bei den Adjektiven (Lektion 6): Es heißt *poēta bonus* – der gute Dichter – mit maskuliner Adjektivendung."
+      }
+    ]
+  },
+  "grammatikuebungen": [
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Imperativ Singular:", "zusatz": "ōrāre", "loesungen": ["ora"], "erklaerung": "Imperativ Sg. = Präsensstamm: ōrā!" },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Imperativ Singular:", "zusatz": "tacēre", "loesungen": ["tace"], "erklaerung": "Imperativ Sg. = Präsensstamm: tacē!" },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Imperativ Plural:", "zusatz": "cavēre", "loesungen": ["cavete"], "erklaerung": "Stamm + -te: cavēte!" },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Imperativ Plural:", "zusatz": "spērāre", "loesungen": ["sperate"], "erklaerung": "Stamm + -te: spērāte!" },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Imperativ Plural:", "zusatz": "esse", "loesungen": ["este"], "erklaerung": "es! – este!" },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Übersetze ins Lateinische:", "zusatz": "Fürchte dich nicht!", "loesungen": ["noli timere"], "erklaerung": "Verbot: nōlī + Infinitiv." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Übersetze ins Lateinische:", "zusatz": "Zweifelt nicht!", "loesungen": ["nolite dubitare"], "erklaerung": "Verbot an mehrere: nōlīte + Infinitiv." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Vokativ:", "zusatz": "Mārcus", "loesungen": ["marce"], "erklaerung": "-us → -e." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Vokativ:", "zusatz": "dominus", "loesungen": ["domine"], "erklaerung": "-us → -e." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Vokativ:", "zusatz": "fīlius", "loesungen": ["fili"], "erklaerung": "-ius → -ī." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Vokativ:", "zusatz": "dea", "loesungen": ["dea"], "erklaerung": "a-Deklination: Vokativ = Nominativ." },
+    { "typ": "eingabe", "kategorie": "grammatik", "frage": "Bilde den Vokativ Plural:", "zusatz": "amīcus", "loesungen": ["amici"], "erklaerung": "Im Plural ist der Vokativ immer gleich dem Nominativ." },
+    { "typ": "mc", "kategorie": "grammatik", "frage": "Was ist das für eine Form?", "zusatz": "Spectāte!", "optionen": ["Imperativ Plural", "Imperativ Singular", "2. Person Plural Präsens", "Infinitiv"], "loesung": 0, "fest": true, "erklaerung": "Stamm + -te und ein Ausrufezeichen: Schaut!" },
+    { "typ": "mc", "kategorie": "grammatik", "frage": "Welche Form ist ein Vokativ?", "optionen": ["Gāī", "Gāius", "Gāium", "Gāiō"], "loesung": 0, "erklaerung": "Wörter auf -ius bilden den Vokativ auf -ī." },
+    { "typ": "mc", "kategorie": "grammatik", "frage": "Welches Geschlecht hat nauta?", "optionen": ["maskulin", "feminin", "neutrum"], "loesung": 0, "fest": true, "erklaerung": "nauta (Seemann) ist eines der wenigen Maskulina der a-Deklination." },
+    { "typ": "mc", "kategorie": "grammatik", "frage": "Welcher Fall folgt auf pārēre (gehorchen)?", "optionen": ["Dativ", "Akkusativ", "Genitiv", "Ablativ"], "loesung": 0, "fest": true, "erklaerung": "Man gehorcht jemandem: dominō pārēre." },
+    { "typ": "mc", "kategorie": "uebersetzung", "frage": "Wähle die richtige Übersetzung:", "zusatz": "Mārce, nōlī poētam spectāre!", "optionen": ["Marcus, schau den Dichter nicht an!", "Marcus schaut den Dichter nicht an.", "Marcus, schau den Dichter an!", "Der Dichter will Marcus nicht ansehen."], "loesung": 0 },
+    { "typ": "mc", "kategorie": "uebersetzung", "frage": "Wähle die richtige Übersetzung:", "zusatz": "Nautae, deīs grātiās agite!", "optionen": ["Seeleute, sagt den Göttern Dank!", "Die Seeleute danken den Göttern.", "Seemann, danke den Göttern!", "Die Götter danken den Seeleuten."], "loesung": 0, "erklaerung": "grātiās agere: Dank sagen. agite ist ein Imperativ Plural (konsonantische Konjugation, L8)." },
+    { "typ": "mc", "kategorie": "uebersetzung", "frage": "Wähle die richtige Übersetzung:", "zusatz": "Agricolae saepe deās ōrant, nam fortūnam spērant.", "optionen": ["Die Bauern beten oft zu den Göttinnen, denn sie hoffen auf Glück.", "Der Bauer betet nie zu den Göttinnen.", "Die Göttinnen bitten die Bauern oft um Glück.", "Die Bauern beten oft, aber sie hoffen nicht auf Glück."], "loesung": 0 },
+    { "typ": "mc", "kategorie": "falscherFreund", "frage": "Was bedeutet victima?", "optionen": ["Opfertier", "Sieg", "Sieger", "Kampf"], "loesung": 0, "erklaerung": "victima (Opfertier, englisch victim) ist nicht mit victōria (Sieg) verwandt." },
+    { "typ": "mc", "kategorie": "falscherFreund", "frage": "Woher hat der Samstag im Englischen seinen Namen?", "optionen": ["vom römischen Gott Saturn", "vom germanischen Gott Thor", "vom jüdischen Sabbat", "von der Sonne"], "loesung": 0, "erklaerung": "Saturday = diēs Sāturnī. Das deutsche „Samstag“ kommt dagegen vom Sabbat." },
+    { "typ": "mc", "kategorie": "falscherFreund", "frage": "Woher stammt das deutsche Wort „Laune“?", "optionen": ["von lūna „Mond“", "von laudāre „loben“", "von lūx „Licht“", "aus dem Germanischen"], "loesung": 0, "erklaerung": "Man glaubte, die Stimmung wechsle mit den Mondphasen." }
+  ],
+  "lesetext": {
+    "titel": "In Capitōliō",
+    "einleitung": "Gaius geht mit seinen Söhnen zum Tempel des Jupiter. Achte auf die Imperative und Vokative.",
+    "absaetze": [
+      "Hodiē Gāius cum fīliīs in Capitōlium ambulat. Ibi templum Iovis stat. Turba ante templum est; sacerdōs victimam ad āram dūcit.",
+      "Gāius ōrat: „Iuppiter, familiam servā! Fīliīs fortūnam bonam dā!“ Etiam Mārcus ōrat et deōs adōrat.",
+      "Quīntus autem nōn ōrat, sed poētam spectat. Poēta clāmat: „Audīte, Rōmānī! Fābulam dē Iove et Iūnōne nārrō!“ Quīntus gaudet.",
+      "Gāius: „Quīnte, nōlī poētam spectāre! Tacē et ōrā!“ Mārcus rīdet: „Pater, Quīntus semper fābulās exspectat.“ Gāius: „Tacē, Mārce! Cavē īram deōrum!“"
+    ],
+    "uebersetzung": [
+      "Heute geht Gaius mit seinen Söhnen auf das Kapitol. Dort steht der Tempel des Jupiter. Vor dem Tempel ist eine Menschenmenge; ein Priester führt ein Opfertier zum Altar.",
+      "Gaius betet: „Jupiter, beschütze die Familie! Gib den Söhnen gutes Glück!“ Auch Marcus betet und verehrt die Götter.",
+      "Quintus aber betet nicht, sondern schaut einem Dichter zu. Der Dichter ruft: „Hört zu, Römer! Ich erzähle eine Geschichte über Jupiter und Juno!“ Quintus freut sich.",
+      "Gaius: „Quintus, schau nicht dem Dichter zu! Schweig und bete!“ Marcus lacht: „Vater, Quintus wartet immer auf Geschichten.“ Gaius: „Schweig, Marcus! Hüte dich vor dem Zorn der Götter!“"
+    ],
+    "formen": {
+      "cum": "cum", "filiis": "filius", "in": "in", "ambulat": "ambulare", "ibi": "ibi", "templum": "templum", "stat": "stare",
+      "turba": "turba", "ante": "ante", "est": "esse", "victimam": "victima", "ad": "ad", "orat": "orare", "familiam": "familia",
+      "serva": "servare", "fortunam": "fortuna", "da": "dare", "etiam": "etiam", "et": "et", "deos": "deus", "adorat": "adorare",
+      "autem": "autem", "non": "non", "sed": "sed", "poetam": "poeta", "poeta": "poeta", "spectat": "spectare", "clamat": "clamare",
+      "fabulam": "fabula", "de": "de", "narro": "narrare", "gaudet": "gaudere", "spectare": "spectare", "tace": "tacere",
+      "ora": "orare", "pater": "pater", "semper": "semper", "fabulas": "fabula", "exspectat": "exspectare", "cave": "cavere",
+      "iram": "ira", "deorum": "deus"
+    },
+    "glossen": {
+      "capitolio": "Capitōliō: auf dem Kapitol (Ablativ)",
+      "capitolium": "Capitōlium: das Kapitol, der heiligste Hügel Roms",
+      "hodie": "hodiē: heute",
+      "gaius": "Gaius – der Vater von Marcus und Quintus",
+      "iovis": "Iovis: des Jupiter (Genitiv von Iuppiter)",
+      "iove": "Iove: Jupiter (Ablativ von Iuppiter)",
+      "iuppiter": "Iuppiter: Jupiter, der höchste Gott (Vokativ = Nominativ)",
+      "iunone": "Iūnōne: Juno (Ablativ), die Gattin Jupiters",
+      "sacerdos": "sacerdōs: der Priester",
+      "aram": "āra: der Altar",
+      "ducit": "führt",
+      "bonam": "bonam: gut (Adjektiv – kommt in Lektion 6)",
+      "marcus": "Marcus – der ältere Sohn",
+      "marce": "Mārce: Marcus! (Vokativ)",
+      "quintus": "Quintus – der jüngere Sohn",
+      "quinte": "Quīnte: Quintus! (Vokativ)",
+      "audite": "audīte: hört! (Imperativ Plural von audīre, L8)",
+      "romani": "Rōmānī: Römer! (Vokativ Plural)",
+      "noli": "nōlī + Infinitiv: Verbot – „tu nicht …!“",
+      "ridet": "lacht"
+    },
+    "fragen": [
+      { "typ": "mc", "frage": "Wohin geht Gaius mit seinen Söhnen?", "optionen": ["Auf das Kapitol", "Auf das Forum", "In die Taverne", "Nach Hause"], "loesung": 0 },
+      { "typ": "mc", "frage": "Worum bittet Gaius Jupiter?", "optionen": ["Die Familie zu beschützen und den Söhnen Glück zu geben", "Um Gold", "Um einen Sieg im Krieg", "Um Regen für die Felder"], "loesung": 0 },
+      { "typ": "mc", "frage": "Was macht Quintus?", "optionen": ["Er schaut einem Dichter zu.", "Er betet.", "Er opfert ein Tier.", "Er schläft."], "loesung": 0 },
+      { "typ": "mc", "frage": "Wovor warnt der Vater Marcus?", "optionen": ["Vor dem Zorn der Götter", "Vor dem Dichter", "Vor der Menschenmenge", "Vor dem Hund"], "loesung": 0 }
+    ]
+  },
+  "test": { "bestehenAb": 0.8 }
+}

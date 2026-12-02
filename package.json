@@ -17,7 +17,9 @@
   },
   "build": {
     "appId": "local.lingua-latina",
-    "directories": { "output": "release" },
+    "directories": {
+      "output": "release"
+    },
     "productName": "Lingua Latina",
     "files": [
       "dist/**",
@@ -27,7 +29,9 @@
       "target": [
         "dmg"
       ],
-      "category": "public.app-category.education"
+      "category": "public.app-category.education",
+      "identity": "-",
+      "hardenedRuntime": false
     }
   },
   "dependencies": {

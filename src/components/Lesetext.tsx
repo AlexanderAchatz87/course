@@ -2,11 +2,15 @@ import { useState } from 'react';
 import type { Lektion } from '../types';
 import { ohneZeichen } from '../lib/text';
 import { Ablauf } from './uebungen/Ablauf';
+import { alleVokabeln } from '../content/kurs';
+
+/** Alle Vokabeln aller Lektionen: Lesetexte dürfen auf früher gelernte Wörter verweisen. */
+const VOKABELN = new Map(alleVokabeln().map((v) => [v.id, v]));
 
 function Wort({ wort, l }: { wort: string; l: Lektion }) {
   const schluessel = ohneZeichen(wort).toLowerCase();
   const lemmaId = l.lesetext.formen[schluessel];
-  const v = lemmaId ? l.vokabeln.find((x) => x.id === lemmaId) : undefined;
+  const v = lemmaId ? VOKABELN.get(lemmaId) : undefined;
   if (v) {
     return (
       <span className="wort bekannt" tabIndex={0}>
