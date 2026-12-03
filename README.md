@@ -37,6 +37,13 @@ Danach liegt im Ordner `release` eine Datei `Lingua Latina-….dmg`. Doppelklick
 
 Der Lernfortschritt liegt in `~/Library/Application Support/Lingua Latina/fortschritt.json`.
 
+## Web-Version (GitHub Pages)
+
+Bei jedem Push auf `main` baut GitHub die Web-Version und veröffentlicht sie unter
+https://alexanderachatz87.github.io/course/ (Workflow `.github/workflows/pages.yml`).
+Einmalig nötig: im Repository unter **Settings → Pages → Source** „GitHub Actions“ auswählen.
+In der Web-Version speichert der Browser den Lernfortschritt (pro Gerät und Browser).
+
 ## Aufbau
 
 ```
