@@ -267,3 +267,48 @@ h1 .wort.bekannt, h1 .wort.glosse { border-bottom-width: 2px; }
 .sachtabelle { min-width: 0; }
 .sachtabelle td { font-size: .95rem; }
 .sachtabelle tbody th { color: var(--tinte); font-family: var(--serif); font-size: 1rem; }
+
+/* Schmale Bildschirme (Handy, kleines Tablet) */
+@media (max-width: 760px) {
+  .leiste { flex-wrap: wrap; gap: 6px 12px; padding: 8px 16px; }
+  .marke-logo { font-size: 1rem; }
+  .marke-logo > span:last-child { white-space: nowrap; }
+  .navi { order: 3; width: 100%; overflow-x: auto; }
+  .navi button { padding: 6px 10px; white-space: nowrap; }
+  .statistik { gap: 10px; font-size: .82rem; }
+  .seite, .seite.schmal { padding: 24px 16px; }
+  .held { grid-template-columns: 1fr; gap: 20px; }
+  .held h1 { font-size: 1.8rem; }
+  .held-karten { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); min-width: 0; }
+  .lektionen-gitter { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+
+  .lektion { flex-direction: column; }
+  .schritte { width: auto; padding: 10px 16px 8px; border-right: 0; border-bottom: 1px solid var(--linie); overflow: visible; }
+  .zurueck { margin-bottom: 6px; }
+  .lektion-titel { font-size: 1.1rem; margin-bottom: 8px; }
+  .schritte ol { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; }
+  .schritt { width: auto; flex-shrink: 0; align-items: center; gap: 6px; padding: 6px 10px; }
+  .schritt-info, .bestwert { display: none; }
+  .schritt-titel { font-size: .85rem; white-space: nowrap; }
+  .inhalt-innen { padding: 20px 16px 60px; }
+
+  h1 { font-size: 1.6rem; }
+  .lernkarte, .aufgabe { padding: 22px 18px; }
+  .lemma { font-size: 2rem; }
+  .zusatz { font-size: 1.5rem; }
+  .optionen { grid-template-columns: 1fr; }
+  .zuordnen { gap: 10px; }
+  .zuordnen .option { padding: 10px; font-size: .95rem; }
+  .rueckmeldung { flex-direction: column; align-items: stretch; gap: 10px; }
+  .bewertung { grid-template-columns: repeat(2, 1fr); }
+  .beispiele li { grid-template-columns: 1fr; gap: 2px; }
+  .tabelle { min-width: 0; }
+  .tabelle th, .tabelle td { padding: 8px 10px; }
+  .bezug-zeile { grid-template-columns: 1fr; }
+  .bezug-hinweise { grid-column: 1; }
+  .lesetext { padding: 20px 16px; }
+  .lesetext-absatz p.la { font-size: 1.15rem; }
+  .tooltip { white-space: normal; width: max-content; max-width: 70vw; }
+  .ergebnis { padding: 28px 16px; }
+  .kbd, .taste { display: none; }
+}
